@@ -397,10 +397,6 @@
     "Active",
     "2026-11-24T02:30Z"
    ],
-   "Darnell Washington": [
-    "Active",
-    "2026-11-28T21:50Z"
-   ],
    "Darren Waller": [
     "Active",
     "2026-11-28T18:54Z"
@@ -552,10 +548,6 @@
    "Emmett Johnson": [
     "Active",
     "2026-11-27T05:04Z"
-   ],
-   "Evan Engram": [
-    "Active",
-    "2026-11-28T21:45Z"
    ],
    "Evan McPherson": [
     "Active",
@@ -1217,6 +1209,10 @@
     "Active",
     "2026-11-27T22:01Z"
    ],
+   "Nate Adkins": [
+    "Active",
+    "2026-11-23T17:28Z"
+   ],
    "Nate Boerkircher": [
     "Active",
     "2026-11-23T17:49Z"
@@ -1264,10 +1260,6 @@
    "Pat Bryant": [
     "Active",
     "2026-11-27T23:39Z"
-   ],
-   "Pat Freiermuth": [
-    "Active",
-    "2026-11-28T21:48Z"
    ],
    "Patrick Mahomes": [
     "Active",
@@ -1344,6 +1336,10 @@
    "Robert Henry Jr.": [
     "Active",
     "2026-11-24T12:38Z"
+   ],
+   "Roman Wilson": [
+    "Active",
+    "2026-11-24T02:24Z"
    ],
    "Rome Odunze": [
     "Active",
@@ -1667,6 +1663,16 @@
    ]
   },
   "injuries_gone": {
+   "Darnell Washington": [
+    "Active",
+    "2026-11-28T21:57Z",
+    "2026-11-28T21:50Z"
+   ],
+   "Evan Engram": [
+    "Active",
+    "2026-11-28T21:57Z",
+    "2026-11-28T21:45Z"
+   ],
    "Jaleel McLaughlin": [
     "Active",
     "2026-11-28T19:24Z",
@@ -1677,15 +1683,10 @@
     "2026-11-28T19:27Z",
     "2026-11-23T02:10Z"
    ],
-   "Nate Adkins": [
+   "Pat Freiermuth": [
     "Active",
-    "2026-11-28T21:55Z",
-    "2026-11-23T17:28Z"
-   ],
-   "Roman Wilson": [
-    "Active",
-    "2026-11-28T21:55Z",
-    "2026-11-24T02:24Z"
+    "2026-11-28T21:57Z",
+    "2026-11-28T21:48Z"
    ]
   },
   "news": [
