@@ -309,10 +309,6 @@
     "Questionable",
     "2026-11-26T03:09Z"
    ],
-   "Cody Schrader": [
-    "Active",
-    "2026-11-26T23:22Z"
-   ],
    "Colbie Young": [
     "Active",
     "2026-11-25T01:21Z"
@@ -1217,6 +1213,10 @@
     "Active",
     "2026-11-27T22:01Z"
    ],
+   "Nate Adkins": [
+    "Active",
+    "2026-11-23T17:28Z"
+   ],
    "Nate Boerkircher": [
     "Active",
     "2026-11-23T17:49Z"
@@ -1344,6 +1344,10 @@
    "Robert Henry Jr.": [
     "Active",
     "2026-11-24T12:38Z"
+   ],
+   "Roman Wilson": [
+    "Active",
+    "2026-11-28T21:54Z"
    ],
    "Rome Odunze": [
     "Active",
@@ -1667,6 +1671,11 @@
    ]
   },
   "injuries_gone": {
+   "Cody Schrader": [
+    "Active",
+    "2026-11-28T22:05Z",
+    "2026-11-26T23:22Z"
+   ],
    "Jaleel McLaughlin": [
     "Active",
     "2026-11-28T19:24Z",
@@ -1676,16 +1685,6 @@
     "Active",
     "2026-11-28T19:27Z",
     "2026-11-23T02:10Z"
-   ],
-   "Nate Adkins": [
-    "Active",
-    "2026-11-28T22:04Z",
-    "2026-11-23T17:28Z"
-   ],
-   "Roman Wilson": [
-    "Active",
-    "2026-11-28T22:04Z",
-    "2026-11-28T21:54Z"
    ]
   },
   "news": [
