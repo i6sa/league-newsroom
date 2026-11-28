@@ -717,10 +717,6 @@
     "Active",
     "2026-11-27T21:06Z"
    ],
-   "Jaleel McLaughlin": [
-    "Active",
-    "2026-11-16T19:00Z"
-   ],
    "Jalen Coker": [
     "Active",
     "2026-11-23T18:42Z"
@@ -1289,6 +1285,10 @@
     "Active",
     "2026-11-21T01:54Z"
    ],
+   "Quinshon Judkins": [
+    "Active",
+    "2026-11-15T23:37Z"
+   ],
    "Quintin Morris": [
     "Active",
     "2026-11-23T17:57Z"
@@ -1299,7 +1299,7 @@
    ],
    "Raheim Sanders": [
     "Active",
-    "2026-11-28T19:08Z"
+    "2026-11-28T19:09Z"
    ],
    "Rashee Rice": [
     "Active",
@@ -1666,7 +1666,13 @@
     "2026-11-24T00:51Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jaleel McLaughlin": [
+    "Active",
+    "2026-11-28T19:24Z",
+    "2026-11-16T19:00Z"
+   ]
+  },
   "news": [
    "50425853",
    "50427398",
