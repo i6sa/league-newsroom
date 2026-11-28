@@ -241,10 +241,6 @@
     "Active",
     "2026-11-24T00:22Z"
    ],
-   "Carnell Tate": [
-    "Active",
-    "2026-11-22T23:27Z"
-   ],
    "Carson Beck": [
     "Out",
     "2026-11-27T17:36Z"
@@ -1165,6 +1161,10 @@
     "Active",
     "2026-11-26T05:24Z"
    ],
+   "Matthew Wright": [
+    "Active",
+    "2026-11-28T19:15Z"
+   ],
    "Max Brosmer": [
     "Active",
     "2026-11-23T15:41Z"
@@ -1671,6 +1671,11 @@
    ]
   },
   "injuries_gone": {
+   "Carnell Tate": [
+    "Active",
+    "2026-11-28T22:32Z",
+    "2026-11-22T23:27Z"
+   ],
    "Cody Schrader": [
     "Active",
     "2026-11-28T22:07Z",
