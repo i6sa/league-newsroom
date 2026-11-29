@@ -81,6 +81,10 @@
     "Active",
     "2026-11-16T18:51Z"
    ],
+   "Austin Trammell": [
+    "Active",
+    "2026-11-29T00:53Z"
+   ],
    "Baker Mayfield": [
     "Active",
     "2026-11-23T00:01Z"
@@ -252,10 +256,6 @@
    "Carson Beck": [
     "Out",
     "2026-11-27T17:36Z"
-   ],
-   "Carter Runyon": [
-    "Active",
-    "2026-11-29T01:02Z"
    ],
    "CeeDee Lamb": [
     "Active",
@@ -664,6 +664,10 @@
    "Ja'Marr Chase": [
     "Active",
     "2026-11-24T04:39Z"
+   ],
+   "Jack Bech": [
+    "Active",
+    "2026-11-23T01:31Z"
    ],
    "Jack Endries": [
     "Active",
@@ -1687,15 +1691,15 @@
    ]
   },
   "injuries_gone": {
-   "Austin Trammell": [
-    "Active",
-    "2026-11-29T01:12Z",
-    "2026-11-29T00:53Z"
-   ],
    "Carnell Tate": [
     "Active",
     "2026-11-28T22:32Z",
     "2026-11-22T23:27Z"
+   ],
+   "Carter Runyon": [
+    "Active",
+    "2026-11-29T01:13Z",
+    "2026-11-29T01:02Z"
    ],
    "Cody Schrader": [
     "Active",
@@ -1706,11 +1710,6 @@
     "Active",
     "2026-11-29T00:56Z",
     "2026-11-16T00:06Z"
-   ],
-   "Jack Bech": [
-    "Active",
-    "2026-11-29T01:12Z",
-    "2026-11-23T01:31Z"
    ],
    "Jaleel McLaughlin": [
     "Active",
