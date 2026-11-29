@@ -257,6 +257,10 @@
     "Out",
     "2026-11-27T17:36Z"
    ],
+   "Carter Runyon": [
+    "Active",
+    "2026-11-29T01:02Z"
+   ],
    "CeeDee Lamb": [
     "Active",
     "2026-11-27T02:16Z"
@@ -664,10 +668,6 @@
    "Ja'Marr Chase": [
     "Active",
     "2026-11-24T04:39Z"
-   ],
-   "Jack Bech": [
-    "Active",
-    "2026-11-23T01:31Z"
    ],
    "Jack Endries": [
     "Active",
@@ -1696,11 +1696,6 @@
     "2026-11-28T22:32Z",
     "2026-11-22T23:27Z"
    ],
-   "Carter Runyon": [
-    "Active",
-    "2026-11-29T01:13Z",
-    "2026-11-29T01:02Z"
-   ],
    "Cody Schrader": [
     "Active",
     "2026-11-28T22:07Z",
@@ -1710,6 +1705,11 @@
     "Active",
     "2026-11-29T00:56Z",
     "2026-11-16T00:06Z"
+   ],
+   "Jack Bech": [
+    "Active",
+    "2026-11-29T01:14Z",
+    "2026-11-23T01:31Z"
    ],
    "Jaleel McLaughlin": [
     "Active",
