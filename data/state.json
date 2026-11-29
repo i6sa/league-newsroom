@@ -645,10 +645,6 @@
     "Active",
     "2026-11-24T05:06Z"
    ],
-   "Jadarian Price": [
-    "Active",
-    "2026-11-16T01:55Z"
-   ],
    "Jahan Dotson": [
     "Out",
     "2026-11-29T16:34Z"
@@ -1225,10 +1221,6 @@
     "Active",
     "2026-11-27T05:22Z"
    ],
-   "Rashid Shaheed": [
-    "Active",
-    "2026-11-16T05:27Z"
-   ],
    "Rashod Bateman": [
     "Active",
     "2026-11-26T22:03Z"
@@ -1616,6 +1608,11 @@
     "2026-11-29T16:45Z",
     "2026-11-16T17:37Z"
    ],
+   "Jadarian Price": [
+    "Active",
+    "2026-11-29T20:17Z",
+    "2026-11-16T01:55Z"
+   ],
    "Jalen Milroe": [
     "Active",
     "2026-11-29T20:14Z",
@@ -1685,6 +1682,11 @@
     "Active",
     "2026-11-29T18:47Z",
     "2026-11-23T17:57Z"
+   ],
+   "Rashid Shaheed": [
+    "Active",
+    "2026-11-29T20:17Z",
+    "2026-11-16T05:27Z"
    ],
    "Robert Henry Jr.": [
     "Active",
