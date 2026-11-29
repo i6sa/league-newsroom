@@ -421,6 +421,10 @@
     "Questionable",
     "2026-11-29T14:07Z"
    ],
+   "Derius Davis": [
+    "Questionable",
+    "2026-11-29T22:16Z"
+   ],
    "Derrick Henry": [
     "Active",
     "2026-11-27T21:01Z"
@@ -986,8 +990,8 @@
     "2026-11-25T16:51Z"
    ],
    "Luke McCaffrey": [
-    "Active",
-    "2026-11-18T16:20Z"
+    "Questionable",
+    "2026-11-29T22:13Z"
    ],
    "Luke Schoonmaker": [
     "Active",
@@ -1365,10 +1369,6 @@
     "Active",
     "2026-11-23T03:52Z"
    ],
-   "Tre' Harris": [
-    "Active",
-    "2026-11-23T01:23Z"
-   ],
    "Trevor Etienne": [
     "Active",
     "2026-11-24T02:40Z"
@@ -1383,7 +1383,7 @@
    ],
    "Treylon Burks": [
     "Questionable",
-    "2026-11-29T21:53Z"
+    "2026-11-29T21:58Z"
    ],
    "Treyton Welch": [
     "Active",
@@ -1491,7 +1491,7 @@
    ],
    "Zach Charbonnet": [
     "Questionable",
-    "2026-11-29T22:00Z"
+    "2026-11-29T22:05Z"
    ],
    "Zach Ertz": [
     "Active",
@@ -1753,6 +1753,11 @@
     "Active",
     "2026-11-29T22:01Z",
     "2026-11-27T16:32Z"
+   ],
+   "Tre' Harris": [
+    "Active",
+    "2026-11-29T22:17Z",
+    "2026-11-23T01:23Z"
    ],
    "Trey McBride": [
     "Active",
