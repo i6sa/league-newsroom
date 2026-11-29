@@ -69,6 +69,10 @@
     "Active",
     "2026-11-24T12:38Z"
    ],
+   "Audric Estime": [
+    "Active",
+    "2026-11-29T16:59Z"
+   ],
    "Austin Ekeler": [
     "Active",
     "2026-11-25T00:18Z"
@@ -288,10 +292,6 @@
    "Chris Manhertz": [
     "Active",
     "2026-11-25T16:18Z"
-   ],
-   "Chris Olave": [
-    "Active",
-    "2026-11-22T23:19Z"
    ],
    "Chris Rodriguez Jr.": [
     "Active",
@@ -1623,11 +1623,6 @@
    ]
   },
   "injuries_gone": {
-   "Audric Estime": [
-    "Active",
-    "2026-11-29T16:45Z",
-    "2026-11-22T16:43Z"
-   ],
    "CJ Donaldson": [
     "Active",
     "2026-11-29T16:50Z",
@@ -1647,6 +1642,11 @@
     "Active",
     "2026-11-29T17:00Z",
     "2026-11-23T02:13Z"
+   ],
+   "Chris Olave": [
+    "Active",
+    "2026-11-29T17:09Z",
+    "2026-11-22T23:19Z"
    ],
    "Gunnar Helm": [
     "Active",
