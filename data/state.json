@@ -41,10 +41,6 @@
     "Active",
     "2026-11-29T16:42Z"
    ],
-   "Andy Dalton": [
-    "Active",
-    "2026-11-16T17:37Z"
-   ],
    "Antonio Williams": [
     "Active",
     "2026-11-24T05:10Z"
@@ -1085,6 +1081,10 @@
     "Active",
     "2026-11-23T02:20Z"
    ],
+   "Michael Penix Jr.": [
+    "Active",
+    "2026-11-29T22:38Z"
+   ],
    "Michael Pittman Jr.": [
     "Active",
     "2026-11-28T00:54Z"
@@ -1529,6 +1529,11 @@
     "2026-11-29T19:55Z",
     "2026-11-15T19:38Z"
    ],
+   "Andy Dalton": [
+    "Active",
+    "2026-11-29T22:54Z",
+    "2026-11-16T17:37Z"
+   ],
    "Athan Kaliakmanis": [
     "Active",
     "2026-11-29T20:01Z",
@@ -1688,11 +1693,6 @@
     "Active",
     "2026-11-29T16:37Z",
     "2026-11-23T15:41Z"
-   ],
-   "Michael Penix Jr.": [
-    "Active",
-    "2026-11-29T22:51Z",
-    "2026-11-29T22:38Z"
    ],
    "Nate Boerkircher": [
     "Active",
