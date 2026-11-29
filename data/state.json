@@ -113,6 +113,10 @@
     "Out",
     "2026-11-29T16:34Z"
    ],
+   "Bijan Robinson": [
+    "Active",
+    "2026-11-15T22:00Z"
+   ],
    "Blake Corum": [
     "Active",
     "2026-11-26T04:53Z"
@@ -184,10 +188,6 @@
    "Bryce Young": [
     "Active",
     "2026-11-23T00:55Z"
-   ],
-   "C.J. Stroud": [
-    "Active",
-    "2026-11-20T04:52Z"
    ],
    "CJ Daniels": [
     "Active",
@@ -1619,10 +1619,10 @@
    ]
   },
   "injuries_gone": {
-   "Bijan Robinson": [
+   "C.J. Stroud": [
     "Active",
-    "2026-11-29T18:25Z",
-    "2026-11-15T22:00Z"
+    "2026-11-29T18:27Z",
+    "2026-11-20T04:52Z"
    ],
    "CJ Donaldson": [
     "Active",
