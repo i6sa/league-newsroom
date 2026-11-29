@@ -689,10 +689,6 @@
     "Injured Reserve",
     "2026-11-28T18:09Z"
    ],
-   "Jalen Milroe": [
-    "Active",
-    "2026-11-27T22:48Z"
-   ],
    "Jalen Nailor": [
     "Active",
     "2026-11-23T04:25Z"
@@ -1417,6 +1413,10 @@
     "Active",
     "2026-11-24T02:40Z"
    ],
+   "Trey McBride": [
+    "Active",
+    "2026-11-22T23:39Z"
+   ],
    "Trey Smack": [
     "Active",
     "2026-11-26T16:23Z"
@@ -1448,6 +1448,10 @@
    "Tylan Wallace": [
     "Active",
     "2026-11-18T02:15Z"
+   ],
+   "Tyler Allgeier": [
+    "Active",
+    "2026-11-22T23:47Z"
    ],
    "Tyler Badie": [
     "Active",
@@ -1620,6 +1624,11 @@
     "2026-11-29T16:45Z",
     "2026-11-16T17:37Z"
    ],
+   "Jalen Milroe": [
+    "Active",
+    "2026-11-29T20:11Z",
+    "2026-11-27T22:48Z"
+   ],
    "Jelani Woods": [
     "Active",
     "2026-11-29T16:39Z",
@@ -1719,16 +1728,6 @@
     "Active",
     "2026-11-29T19:54Z",
     "2026-11-22T23:30Z"
-   ],
-   "Trey McBride": [
-    "Active",
-    "2026-11-29T20:10Z",
-    "2026-11-22T23:39Z"
-   ],
-   "Tyler Allgeier": [
-    "Active",
-    "2026-11-29T20:10Z",
-    "2026-11-22T23:47Z"
    ],
    "Zach Wilson": [
     "Active",
