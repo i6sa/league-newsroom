@@ -205,10 +205,6 @@
     "Active",
     "2026-11-29T16:56Z"
    ],
-   "Cam Skattebo": [
-    "Active",
-    "2026-11-23T02:32Z"
-   ],
    "Camden Brown": [
     "Active",
     "2026-11-28T05:13Z"
@@ -417,10 +413,6 @@
     "Questionable",
     "2026-11-27T02:39Z"
    ],
-   "Deion Burks": [
-    "Active",
-    "2026-11-21T01:48Z"
-   ],
    "Denzel Boston": [
     "Questionable",
     "2026-11-29T14:07Z"
@@ -572,10 +564,6 @@
    "Greg Desrosiers Jr.": [
     "Active",
     "2026-11-23T15:44Z"
-   ],
-   "Greg Dulcich": [
-    "Active",
-    "2026-11-23T04:15Z"
    ],
    "Harold Fannin Jr.": [
     "Active",
@@ -1165,6 +1153,10 @@
     "Active",
     "2026-11-18T02:27Z"
    ],
+   "Ollie Gordon II": [
+    "Questionable",
+    "2026-11-29T20:44Z"
+   ],
    "Omar Cooper Jr.": [
     "Out",
     "2026-11-29T16:33Z"
@@ -1587,6 +1579,11 @@
     "2026-11-29T16:47Z",
     "2026-11-23T01:41Z"
    ],
+   "Cam Skattebo": [
+    "Active",
+    "2026-11-29T20:48Z",
+    "2026-11-23T02:32Z"
+   ],
    "Chimere Dike": [
     "Active",
     "2026-11-29T17:00Z",
@@ -1596,6 +1593,16 @@
     "Active",
     "2026-11-29T17:12Z",
     "2026-11-22T23:19Z"
+   ],
+   "Deion Burks": [
+    "Active",
+    "2026-11-29T20:48Z",
+    "2026-11-21T01:48Z"
+   ],
+   "Greg Dulcich": [
+    "Active",
+    "2026-11-29T20:48Z",
+    "2026-11-23T04:15Z"
    ],
    "Gunnar Helm": [
     "Active",
