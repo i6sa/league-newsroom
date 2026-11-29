@@ -69,6 +69,10 @@
     "Active",
     "2026-11-24T12:38Z"
    ],
+   "Audric Estime": [
+    "Active",
+    "2026-11-22T16:43Z"
+   ],
    "Austin Ekeler": [
     "Active",
     "2026-11-25T00:18Z"
@@ -193,14 +197,6 @@
     "Active",
     "2026-11-26T17:25Z"
    ],
-   "CJ Donaldson": [
-    "Active",
-    "2026-11-24T02:53Z"
-   ],
-   "CJ Williams": [
-    "Active",
-    "2026-11-23T15:34Z"
-   ],
    "Cade Otton": [
     "Active",
     "2026-11-23T04:18Z"
@@ -216,10 +212,6 @@
    "Caleb Williams": [
     "Questionable",
     "2026-11-26T22:41Z"
-   ],
-   "Calvin Ridley": [
-    "Active",
-    "2026-11-23T01:41Z"
    ],
    "Cam Grandy": [
     "Active",
@@ -677,6 +669,10 @@
     "Active",
     "2026-11-29T00:49Z"
    ],
+   "Jack Strand": [
+    "Active",
+    "2026-11-16T17:37Z"
+   ],
    "Jacob Cowing": [
     "Active",
     "2026-11-24T03:19Z"
@@ -925,6 +921,10 @@
     "Active",
     "2026-11-27T17:40Z"
    ],
+   "Justice Hill": [
+    "Active",
+    "2026-11-23T00:21Z"
+   ],
    "Justin Herbert": [
     "Out",
     "2026-11-27T22:24Z"
@@ -1121,6 +1121,10 @@
     "Active",
     "2026-11-26T15:16Z"
    ],
+   "Mark Andrews": [
+    "Active",
+    "2026-11-23T00:25Z"
+   ],
    "Marlin Klein": [
     "Active",
     "2026-11-20T05:24Z"
@@ -1156,10 +1160,6 @@
    "Matthew Stafford": [
     "Active",
     "2026-11-26T05:24Z"
-   ],
-   "Matthew Wright": [
-    "Active",
-    "2026-11-28T19:15Z"
    ],
    "Max Hurleman": [
     "Active",
@@ -1209,10 +1209,6 @@
     "Active",
     "2026-11-29T02:05Z"
    ],
-   "Nate Boerkircher": [
-    "Active",
-    "2026-11-23T17:49Z"
-   ],
    "Nick Kallerup": [
     "Active",
     "2026-11-26T22:22Z"
@@ -1220,6 +1216,10 @@
    "Nick Vannett": [
     "Active",
     "2026-11-29T01:20Z"
+   ],
+   "Nico Collins": [
+    "Active",
+    "2026-11-20T04:41Z"
    ],
    "Noah Fant": [
     "Active",
@@ -1397,10 +1397,6 @@
     "Out",
     "2026-11-29T16:35Z"
    ],
-   "Shane Buechele": [
-    "Active",
-    "2026-11-24T22:05Z"
-   ],
    "Simi Fehoko": [
     "Active",
     "2026-11-24T02:13Z"
@@ -1468,10 +1464,6 @@
    "Tez Johnson": [
     "Questionable",
     "2026-11-29T00:33Z"
-   ],
-   "Theo Johnson": [
-    "Active",
-    "2026-11-24T02:09Z"
    ],
    "Thomas Fidone II": [
     "Active",
@@ -1659,40 +1651,50 @@
    ]
   },
   "injuries_gone": {
-   "Audric Estime": [
+   "CJ Donaldson": [
     "Active",
-    "2026-11-29T16:42Z",
-    "2026-11-22T16:43Z"
+    "2026-11-29T16:44Z",
+    "2026-11-24T02:53Z"
    ],
-   "Jack Strand": [
+   "CJ Williams": [
     "Active",
-    "2026-11-29T16:42Z",
-    "2026-11-16T17:37Z"
+    "2026-11-29T16:44Z",
+    "2026-11-23T15:34Z"
+   ],
+   "Calvin Ridley": [
+    "Active",
+    "2026-11-29T16:44Z",
+    "2026-11-23T01:41Z"
    ],
    "Jelani Woods": [
     "Active",
     "2026-11-29T16:39Z",
     "2026-11-23T15:45Z"
    ],
-   "Justice Hill": [
+   "Matthew Wright": [
     "Active",
-    "2026-11-29T16:42Z",
-    "2026-11-23T00:21Z"
-   ],
-   "Mark Andrews": [
-    "Active",
-    "2026-11-29T16:42Z",
-    "2026-11-23T00:25Z"
+    "2026-11-29T16:44Z",
+    "2026-11-28T19:15Z"
    ],
    "Max Brosmer": [
     "Active",
     "2026-11-29T16:37Z",
     "2026-11-23T15:41Z"
    ],
-   "Nico Collins": [
+   "Nate Boerkircher": [
     "Active",
-    "2026-11-29T16:42Z",
-    "2026-11-20T04:41Z"
+    "2026-11-29T16:44Z",
+    "2026-11-23T17:49Z"
+   ],
+   "Shane Buechele": [
+    "Active",
+    "2026-11-29T16:44Z",
+    "2026-11-24T22:05Z"
+   ],
+   "Theo Johnson": [
+    "Active",
+    "2026-11-29T16:44Z",
+    "2026-11-24T02:09Z"
    ],
    "Zach Wilson": [
     "Active",
