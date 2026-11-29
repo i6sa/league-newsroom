@@ -241,6 +241,10 @@
     "Active",
     "2026-11-24T00:22Z"
    ],
+   "Carsen Ryan": [
+    "Active",
+    "2026-11-29T00:41Z"
+   ],
    "Carson Beck": [
     "Out",
     "2026-11-27T17:36Z"
@@ -448,10 +452,6 @@
    "Derrick Henry": [
     "Active",
     "2026-11-27T21:01Z"
-   ],
-   "Deshaun Watson": [
-    "Active",
-    "2026-11-16T00:06Z"
    ],
    "Devaughn Vele": [
     "Active",
@@ -1293,10 +1293,6 @@
     "Active",
     "2026-11-21T01:54Z"
    ],
-   "Quinshon Judkins": [
-    "Active",
-    "2026-11-15T23:37Z"
-   ],
    "Quintin Morris": [
     "Active",
     "2026-11-23T17:57Z"
@@ -1541,10 +1537,6 @@
     "Active",
     "2026-11-27T21:21Z"
    ],
-   "Treyton Welch": [
-    "Active",
-    "2026-11-29T00:51Z"
-   ],
    "Troy Franklin": [
     "Active",
     "2026-11-24T03:08Z"
@@ -1661,6 +1653,10 @@
     "Out",
     "2026-11-27T19:39Z"
    ],
+   "Zaire Mitchell-Paden": [
+    "Active",
+    "2026-11-29T00:39Z"
+   ],
    "Zavion Thomas": [
     "Active",
     "2026-11-24T01:35Z"
@@ -1685,6 +1681,11 @@
     "2026-11-28T22:07Z",
     "2026-11-26T23:22Z"
    ],
+   "Deshaun Watson": [
+    "Active",
+    "2026-11-29T00:56Z",
+    "2026-11-16T00:06Z"
+   ],
    "Jaleel McLaughlin": [
     "Active",
     "2026-11-28T19:24Z",
@@ -1695,10 +1696,20 @@
     "2026-11-28T19:27Z",
     "2026-11-23T02:10Z"
    ],
+   "Quinshon Judkins": [
+    "Active",
+    "2026-11-29T00:56Z",
+    "2026-11-15T23:37Z"
+   ],
    "Spencer Shrader": [
     "Active",
     "2026-11-28T23:43Z",
     "2026-11-21T01:45Z"
+   ],
+   "Treyton Welch": [
+    "Active",
+    "2026-11-29T00:56Z",
+    "2026-11-29T00:51Z"
    ]
   },
   "news": [
