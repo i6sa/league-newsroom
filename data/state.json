@@ -21,10 +21,6 @@
     "Injured Reserve",
     "2026-11-25T18:36Z"
    ],
-   "Alvin Kamara": [
-    "Active",
-    "2026-11-23T04:02Z"
-   ],
    "Amon-Ra St. Brown": [
     "Active",
     "2026-11-26T23:01Z"
@@ -837,6 +833,10 @@
     "Out",
     "2026-11-29T20:00Z"
    ],
+   "Jordyn Tyson": [
+    "Active",
+    "2026-11-29T23:13Z"
+   ],
    "Josh Allen": [
     "Active",
     "2026-11-27T04:58Z"
@@ -1533,6 +1533,11 @@
     "2026-11-29T23:18Z",
     "2026-11-23T04:31Z"
    ],
+   "Alvin Kamara": [
+    "Active",
+    "2026-11-29T23:31Z",
+    "2026-11-23T04:02Z"
+   ],
    "Andy Borregales": [
     "Active",
     "2026-11-29T19:55Z",
@@ -1642,11 +1647,6 @@
     "Active",
     "2026-11-29T16:39Z",
     "2026-11-23T15:45Z"
-   ],
-   "Jordyn Tyson": [
-    "Active",
-    "2026-11-29T23:28Z",
-    "2026-11-29T23:13Z"
    ],
    "Justice Hill": [
     "Active",
