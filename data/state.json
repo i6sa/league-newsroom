@@ -189,10 +189,6 @@
     "Active",
     "2026-11-23T00:55Z"
    ],
-   "C.J. Stroud": [
-    "Active",
-    "2026-11-20T04:52Z"
-   ],
    "CJ Daniels": [
     "Active",
     "2026-11-26T17:25Z"
@@ -917,10 +913,6 @@
     "Active",
     "2026-11-23T04:43Z"
    ],
-   "Justin Tucker": [
-    "Active",
-    "2026-11-29T18:09Z"
-   ],
    "Juwan Johnson": [
     "Out",
     "2026-11-29T16:36Z"
@@ -1413,6 +1405,10 @@
     "Active",
     "2026-11-20T05:09Z"
    ],
+   "Tanner McKee": [
+    "Active",
+    "2026-11-25T00:58Z"
+   ],
    "Taylen Green": [
     "Active",
     "2026-11-16T19:07Z"
@@ -1623,6 +1619,11 @@
    ]
   },
   "injuries_gone": {
+   "C.J. Stroud": [
+    "Active",
+    "2026-11-29T18:24Z",
+    "2026-11-20T04:52Z"
+   ],
    "CJ Donaldson": [
     "Active",
     "2026-11-29T16:50Z",
@@ -1668,6 +1669,11 @@
     "2026-11-29T16:49Z",
     "2026-11-23T15:39Z"
    ],
+   "Justin Tucker": [
+    "Active",
+    "2026-11-29T18:24Z",
+    "2026-11-29T18:09Z"
+   ],
    "Mark Andrews": [
     "Active",
     "2026-11-29T16:45Z",
@@ -1702,11 +1708,6 @@
     "Active",
     "2026-11-29T17:15Z",
     "2026-11-23T17:54Z"
-   ],
-   "Tanner McKee": [
-    "Active",
-    "2026-11-29T18:18Z",
-    "2026-11-25T00:58Z"
    ],
    "Theo Johnson": [
     "Active",
