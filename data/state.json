@@ -541,13 +541,13 @@
     "Active",
     "2026-11-29T01:07Z"
    ],
+   "Garrett Wilson": [
+    "Active",
+    "2026-11-29T22:51Z"
+   ],
    "Gavin Bartholomew": [
     "Active",
     "2026-11-24T03:12Z"
-   ],
-   "Geno Smith": [
-    "Active",
-    "2026-11-23T00:56Z"
    ],
    "George Holani": [
     "Injured Reserve",
@@ -1073,10 +1073,6 @@
     "Active",
     "2026-11-28T04:27Z"
    ],
-   "Michael Carter": [
-    "Active",
-    "2026-11-24T01:19Z"
-   ],
    "Michael Mayer": [
     "Active",
     "2026-11-23T02:20Z"
@@ -1357,6 +1353,10 @@
     "Active",
     "2026-11-28T18:56Z"
    ],
+   "Tony Pollard": [
+    "Active",
+    "2026-11-29T22:49Z"
+   ],
    "Tory Horton": [
     "Active",
     "2026-11-17T02:47Z"
@@ -1589,6 +1589,11 @@
     "2026-11-29T21:52Z",
     "2026-11-24T00:39Z"
    ],
+   "Geno Smith": [
+    "Active",
+    "2026-11-29T22:58Z",
+    "2026-11-23T00:56Z"
+   ],
    "Greg Dulcich": [
     "Active",
     "2026-11-29T20:48Z",
@@ -1693,6 +1698,11 @@
     "Active",
     "2026-11-29T16:37Z",
     "2026-11-23T15:41Z"
+   ],
+   "Michael Carter": [
+    "Active",
+    "2026-11-29T22:58Z",
+    "2026-11-24T01:19Z"
    ],
    "Nate Boerkircher": [
     "Active",
