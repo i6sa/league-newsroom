@@ -101,10 +101,6 @@
     "Active",
     "2026-11-25T01:31Z"
    ],
-   "Ben Skowronek": [
-    "Injured Reserve",
-    "2026-11-26T22:43Z"
-   ],
    "Ben Yurosek": [
     "Active",
     "2026-11-24T16:53Z"
@@ -1603,6 +1599,11 @@
    ]
   },
   "injuries_gone": {
+   "Ben Skowronek": [
+    "Injured Reserve",
+    "2026-11-29T18:52Z",
+    "2026-11-26T22:43Z"
+   ],
    "Bijan Robinson": [
     "Active",
     "2026-11-29T18:28Z",
