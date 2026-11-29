@@ -69,10 +69,6 @@
     "Active",
     "2026-11-24T12:38Z"
    ],
-   "Audric Estime": [
-    "Active",
-    "2026-11-29T16:59Z"
-   ],
    "Austin Ekeler": [
     "Active",
     "2026-11-25T00:18Z"
@@ -197,6 +193,10 @@
     "Active",
     "2026-11-26T17:25Z"
    ],
+   "CJ Williams": [
+    "Active",
+    "2026-11-29T17:02Z"
+   ],
    "Cade Otton": [
     "Active",
     "2026-11-23T04:18Z"
@@ -292,6 +292,10 @@
    "Chris Manhertz": [
     "Active",
     "2026-11-25T16:18Z"
+   ],
+   "Chris Olave": [
+    "Active",
+    "2026-11-22T23:19Z"
    ],
    "Chris Rodriguez Jr.": [
     "Active",
@@ -592,6 +596,10 @@
    "Greg Dulcich": [
     "Active",
     "2026-11-23T04:15Z"
+   ],
+   "Gunnar Helm": [
+    "Active",
+    "2026-11-23T03:51Z"
    ],
    "Harold Fannin Jr.": [
     "Active",
@@ -1405,10 +1413,6 @@
     "Active",
     "2026-11-20T05:09Z"
    ],
-   "Tanner Koziol": [
-    "Active",
-    "2026-11-23T17:54Z"
-   ],
    "Tanner McKee": [
     "Active",
     "2026-11-25T00:58Z"
@@ -1623,15 +1627,15 @@
    ]
   },
   "injuries_gone": {
+   "Audric Estime": [
+    "Active",
+    "2026-11-29T17:10Z",
+    "2026-11-29T16:59Z"
+   ],
    "CJ Donaldson": [
     "Active",
     "2026-11-29T16:50Z",
     "2026-11-24T02:53Z"
-   ],
-   "CJ Williams": [
-    "Active",
-    "2026-11-29T16:44Z",
-    "2026-11-23T15:34Z"
    ],
    "Calvin Ridley": [
     "Active",
@@ -1642,16 +1646,6 @@
     "Active",
     "2026-11-29T17:00Z",
     "2026-11-23T02:13Z"
-   ],
-   "Chris Olave": [
-    "Active",
-    "2026-11-29T17:09Z",
-    "2026-11-22T23:19Z"
-   ],
-   "Gunnar Helm": [
-    "Active",
-    "2026-11-29T17:07Z",
-    "2026-11-23T03:51Z"
    ],
    "Jack Strand": [
     "Active",
@@ -1702,6 +1696,11 @@
     "Active",
     "2026-11-29T16:47Z",
     "2026-11-24T22:05Z"
+   ],
+   "Tanner Koziol": [
+    "Active",
+    "2026-11-29T17:10Z",
+    "2026-11-23T17:54Z"
    ],
    "Theo Johnson": [
     "Active",
