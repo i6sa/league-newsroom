@@ -421,6 +421,10 @@
     "Questionable",
     "2026-11-29T14:07Z"
    ],
+   "Derius Davis": [
+    "Questionable",
+    "2026-11-29T22:16Z"
+   ],
    "Derrick Henry": [
     "Active",
     "2026-11-27T21:01Z"
@@ -448,10 +452,6 @@
    "Dohnte Meyers": [
     "Active",
     "2026-11-25T00:29Z"
-   ],
-   "Dominic Zvada": [
-    "Active",
-    "2026-11-23T05:12Z"
    ],
    "Drake London": [
     "Active",
@@ -1021,6 +1021,10 @@
     "Active",
     "2026-11-23T15:36Z"
    ],
+   "Malik Nabers": [
+    "Active",
+    "2026-11-29T22:16Z"
+   ],
    "Malik Washington": [
     "Questionable",
     "2026-11-29T21:24Z"
@@ -1365,10 +1369,6 @@
     "Active",
     "2026-11-23T03:52Z"
    ],
-   "Tre' Harris": [
-    "Active",
-    "2026-11-23T01:23Z"
-   ],
    "Trevor Etienne": [
     "Active",
     "2026-11-24T02:40Z"
@@ -1579,10 +1579,10 @@
     "2026-11-29T20:48Z",
     "2026-11-21T01:48Z"
    ],
-   "Derius Davis": [
-    "Questionable",
-    "2026-11-29T22:18Z",
-    "2026-11-29T22:16Z"
+   "Dominic Zvada": [
+    "Active",
+    "2026-11-29T22:19Z",
+    "2026-11-23T05:12Z"
    ],
    "Eddy Pineiro": [
     "Active",
@@ -1758,6 +1758,11 @@
     "Active",
     "2026-11-29T22:01Z",
     "2026-11-27T16:32Z"
+   ],
+   "Tre' Harris": [
+    "Active",
+    "2026-11-29T22:19Z",
+    "2026-11-23T01:23Z"
    ],
    "Trey McBride": [
     "Active",
