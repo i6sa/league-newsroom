@@ -63,7 +63,7 @@
    ],
    "Bam Knight": [
     "Out",
-    "2026-11-29T23:04Z"
+    "2026-11-29T23:27Z"
    ],
    "Bauer Sharp": [
     "Active",
@@ -941,6 +941,10 @@
     "Active",
     "2026-11-27T05:43Z"
    ],
+   "Kimani Vidal": [
+    "Questionable",
+    "2026-11-29T23:38Z"
+   ],
    "Kirk Cousins": [
     "Active",
     "2026-11-29T22:12Z"
@@ -1177,10 +1181,6 @@
     "Active",
     "2026-11-23T17:31Z"
    ],
-   "Quentin Johnston": [
-    "Active",
-    "2026-11-23T03:15Z"
-   ],
    "Quez Watkins": [
     "Active",
     "2026-11-21T01:54Z"
@@ -1324,10 +1324,6 @@
    "Taylen Green": [
     "Active",
     "2026-11-16T19:07Z"
-   ],
-   "Teagan Quitoriano": [
-    "Active",
-    "2026-11-23T16:31Z"
    ],
    "Ted Hurst III": [
     "Active",
@@ -1663,11 +1659,6 @@
     "2026-11-29T23:35Z",
     "2026-11-23T04:32Z"
    ],
-   "Kimani Vidal": [
-    "Active",
-    "2026-11-29T22:33Z",
-    "2026-11-23T01:29Z"
-   ],
    "Kurtis Rourke": [
     "Active",
     "2026-11-29T20:07Z",
@@ -1733,6 +1724,11 @@
     "2026-11-29T21:38Z",
     "2026-11-23T01:15Z"
    ],
+   "Quentin Johnston": [
+    "Active",
+    "2026-11-29T23:41Z",
+    "2026-11-23T03:15Z"
+   ],
    "Quintin Morris": [
     "Active",
     "2026-11-29T18:47Z",
@@ -1767,6 +1763,11 @@
     "Active",
     "2026-11-29T18:25Z",
     "2026-11-25T00:58Z"
+   ],
+   "Teagan Quitoriano": [
+    "Active",
+    "2026-11-29T23:41Z",
+    "2026-11-23T16:31Z"
    ],
    "Theo Johnson": [
     "Active",
