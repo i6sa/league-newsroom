@@ -205,6 +205,10 @@
     "Active",
     "2026-11-29T22:17Z"
    ],
+   "Cam Ward": [
+    "Active",
+    "2026-11-29T23:07Z"
+   ],
    "Camden Brown": [
     "Active",
     "2026-11-28T05:13Z"
@@ -432,6 +436,10 @@
    "Derrick Henry": [
     "Active",
     "2026-11-27T21:01Z"
+   ],
+   "Devaughn Vele": [
+    "Active",
+    "2026-11-23T01:51Z"
    ],
    "Devin Duvernay": [
     "Active",
@@ -1361,10 +1369,6 @@
     "Active",
     "2026-11-17T02:47Z"
    ],
-   "Travis Etienne Jr.": [
-    "Active",
-    "2026-11-29T23:09Z"
-   ],
    "Travis Kelce": [
     "Active",
     "2026-11-27T05:12Z"
@@ -1481,10 +1485,6 @@
     "Active",
     "2026-11-24T03:24Z"
    ],
-   "Xavier Restrepo": [
-    "Active",
-    "2026-11-24T03:17Z"
-   ],
    "Xavier Smith": [
     "Active",
     "2026-11-26T16:40Z"
@@ -1573,11 +1573,6 @@
     "2026-11-29T16:47Z",
     "2026-11-23T01:41Z"
    ],
-   "Cam Ward": [
-    "Active",
-    "2026-11-29T23:21Z",
-    "2026-11-29T23:07Z"
-   ],
    "Chimere Dike": [
     "Active",
     "2026-11-29T17:00Z",
@@ -1587,11 +1582,6 @@
     "Active",
     "2026-11-29T20:48Z",
     "2026-11-21T01:48Z"
-   ],
-   "Devaughn Vele": [
-    "Active",
-    "2026-11-29T23:21Z",
-    "2026-11-23T01:51Z"
    ],
    "Dominic Zvada": [
     "Active",
@@ -1773,6 +1763,11 @@
     "2026-11-29T16:47Z",
     "2026-11-24T02:09Z"
    ],
+   "Travis Etienne Jr.": [
+    "Active",
+    "2026-11-29T23:22Z",
+    "2026-11-29T23:09Z"
+   ],
    "Travis Hunter": [
     "Active",
     "2026-11-29T22:01Z",
@@ -1792,6 +1787,11 @@
     "Active",
     "2026-11-29T20:15Z",
     "2026-11-22T23:47Z"
+   ],
+   "Xavier Restrepo": [
+    "Active",
+    "2026-11-29T23:22Z",
+    "2026-11-24T03:17Z"
    ],
    "Zach Wilson": [
     "Active",
