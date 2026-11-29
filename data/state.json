@@ -5,10 +5,6 @@
     "Injured Reserve",
     "2026-11-28T21:12Z"
    ],
-   "AJ Barner": [
-    "Active",
-    "2026-11-16T05:29Z"
-   ],
    "AJ Dillon": [
     "Active",
     "2026-11-23T15:21Z"
@@ -1386,8 +1382,8 @@
     "2026-11-26T16:23Z"
    ],
    "Treylon Burks": [
-    "Active",
-    "2026-11-27T21:21Z"
+    "Questionable",
+    "2026-11-29T21:53Z"
    ],
    "Treyton Welch": [
     "Active",
@@ -1493,6 +1489,10 @@
     "Active",
     "2026-11-27T05:29Z"
    ],
+   "Zach Charbonnet": [
+    "Questionable",
+    "2026-11-29T22:00Z"
+   ],
    "Zach Ertz": [
     "Active",
     "2026-11-28T05:02Z"
@@ -1519,6 +1519,11 @@
    ]
   },
   "injuries_gone": {
+   "AJ Barner": [
+    "Active",
+    "2026-11-29T22:03Z",
+    "2026-11-16T05:29Z"
+   ],
    "Andy Borregales": [
     "Active",
     "2026-11-29T19:55Z",
