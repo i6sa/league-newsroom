@@ -85,10 +85,6 @@
     "Active",
     "2026-11-29T00:53Z"
    ],
-   "Baker Mayfield": [
-    "Active",
-    "2026-11-23T00:01Z"
-   ],
    "Bam Knight": [
     "Active",
     "2026-11-22T23:51Z"
@@ -1695,6 +1691,11 @@
    ]
   },
   "injuries_gone": {
+   "Baker Mayfield": [
+    "Active",
+    "2026-11-29T01:41Z",
+    "2026-11-23T00:01Z"
+   ],
    "Carnell Tate": [
     "Active",
     "2026-11-28T22:32Z",
