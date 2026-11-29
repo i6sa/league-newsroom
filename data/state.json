@@ -69,10 +69,6 @@
     "Active",
     "2026-11-24T12:38Z"
    ],
-   "Audric Estime": [
-    "Active",
-    "2026-11-22T16:43Z"
-   ],
    "Austin Ekeler": [
     "Active",
     "2026-11-25T00:18Z"
@@ -681,10 +677,6 @@
     "Active",
     "2026-11-29T00:49Z"
    ],
-   "Jack Strand": [
-    "Active",
-    "2026-11-16T17:37Z"
-   ],
    "Jacob Cowing": [
     "Active",
     "2026-11-24T03:19Z"
@@ -703,7 +695,7 @@
    ],
    "Jahan Dotson": [
     "Out",
-    "2026-11-27T19:03Z"
+    "2026-11-29T16:34Z"
    ],
    "Jahmyr Gibbs": [
     "Active",
@@ -821,10 +813,6 @@
     "Active",
     "2026-11-24T03:12Z"
    ],
-   "Jelani Woods": [
-    "Active",
-    "2026-11-23T15:45Z"
-   ],
    "Jeremiyah Love": [
     "Injured Reserve",
     "2026-11-27T18:12Z"
@@ -891,7 +879,7 @@
    ],
    "Jordan Addison": [
     "Out",
-    "2026-11-27T20:02Z"
+    "2026-11-29T16:35Z"
    ],
    "Jordan James": [
     "Active",
@@ -937,10 +925,6 @@
     "Active",
     "2026-11-27T17:40Z"
    ],
-   "Justice Hill": [
-    "Active",
-    "2026-11-23T00:21Z"
-   ],
    "Justin Herbert": [
     "Out",
     "2026-11-27T22:24Z"
@@ -955,7 +939,7 @@
    ],
    "Juwan Johnson": [
     "Out",
-    "2026-11-27T19:55Z"
+    "2026-11-29T16:36Z"
    ],
    "KC Concepcion": [
     "Active",
@@ -1137,10 +1121,6 @@
     "Active",
     "2026-11-26T15:16Z"
    ],
-   "Mark Andrews": [
-    "Active",
-    "2026-11-23T00:25Z"
-   ],
    "Marlin Klein": [
     "Active",
     "2026-11-20T05:24Z"
@@ -1176,6 +1156,10 @@
    "Matthew Stafford": [
     "Active",
     "2026-11-26T05:24Z"
+   ],
+   "Matthew Wright": [
+    "Active",
+    "2026-11-28T19:15Z"
    ],
    "Max Hurleman": [
     "Active",
@@ -1242,8 +1226,8 @@
     "2026-11-20T04:41Z"
    ],
    "Noah Fant": [
-    "Questionable",
-    "2026-11-27T20:45Z"
+    "Active",
+    "2026-11-29T16:36Z"
    ],
    "Noah Gray": [
     "Active",
@@ -1478,8 +1462,8 @@
     "2026-11-23T01:22Z"
    ],
    "Tee Higgins": [
-    "Questionable",
-    "2026-11-29T16:21Z"
+    "Out",
+    "2026-11-29T16:35Z"
    ],
    "Tetairoa McMillan": [
     "Active",
@@ -1659,7 +1643,7 @@
    ],
    "Zachariah Branch": [
     "Out",
-    "2026-11-27T19:39Z"
+    "2026-11-29T16:34Z"
    ],
    "Zaire Mitchell-Paden": [
     "Active",
@@ -1679,10 +1663,30 @@
    ]
   },
   "injuries_gone": {
-   "Matthew Wright": [
+   "Audric Estime": [
     "Active",
-    "2026-11-29T16:38Z",
-    "2026-11-28T19:15Z"
+    "2026-11-29T16:39Z",
+    "2026-11-22T16:43Z"
+   ],
+   "Jack Strand": [
+    "Active",
+    "2026-11-29T16:39Z",
+    "2026-11-16T17:37Z"
+   ],
+   "Jelani Woods": [
+    "Active",
+    "2026-11-29T16:39Z",
+    "2026-11-23T15:45Z"
+   ],
+   "Justice Hill": [
+    "Active",
+    "2026-11-29T16:39Z",
+    "2026-11-23T00:21Z"
+   ],
+   "Mark Andrews": [
+    "Active",
+    "2026-11-29T16:39Z",
+    "2026-11-23T00:25Z"
    ],
    "Max Brosmer": [
     "Active",
