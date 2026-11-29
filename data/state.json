@@ -1181,10 +1181,6 @@
     "Active",
     "2026-11-28T19:15Z"
    ],
-   "Max Brosmer": [
-    "Active",
-    "2026-11-23T15:41Z"
-   ],
    "Max Hurleman": [
     "Active",
     "2026-11-29T02:08Z"
@@ -1665,10 +1661,6 @@
     "Active",
     "2026-11-28T05:02Z"
    ],
-   "Zach Wilson": [
-    "Active",
-    "2026-11-22T16:48Z"
-   ],
    "Zachariah Branch": [
     "Out",
     "2026-11-27T19:39Z"
@@ -1690,7 +1682,18 @@
     "2026-11-29T00:57Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Max Brosmer": [
+    "Active",
+    "2026-11-29T16:37Z",
+    "2026-11-23T15:41Z"
+   ],
+   "Zach Wilson": [
+    "Active",
+    "2026-11-29T16:37Z",
+    "2026-11-22T16:48Z"
+   ]
+  },
   "news": [
    "50426656",
    "50428280",
