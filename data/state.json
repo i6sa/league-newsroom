@@ -113,10 +113,6 @@
     "Out",
     "2026-11-29T16:34Z"
    ],
-   "Bijan Robinson": [
-    "Active",
-    "2026-11-15T22:00Z"
-   ],
    "Blake Corum": [
     "Active",
     "2026-11-26T04:53Z"
@@ -1405,10 +1401,6 @@
     "Active",
     "2026-11-27T20:27Z"
    ],
-   "Tank Dell": [
-    "Active",
-    "2026-11-20T05:09Z"
-   ],
    "Taylen Green": [
     "Active",
     "2026-11-16T19:07Z"
@@ -1619,6 +1611,11 @@
    ]
   },
   "injuries_gone": {
+   "Bijan Robinson": [
+    "Active",
+    "2026-11-29T18:28Z",
+    "2026-11-15T22:00Z"
+   ],
    "C.J. Stroud": [
     "Active",
     "2026-11-29T18:27Z",
@@ -1698,6 +1695,11 @@
     "Active",
     "2026-11-29T16:47Z",
     "2026-11-24T22:05Z"
+   ],
+   "Tank Dell": [
+    "Active",
+    "2026-11-29T18:28Z",
+    "2026-11-20T05:09Z"
    ],
    "Tanner Koziol": [
     "Active",
