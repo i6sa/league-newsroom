@@ -573,10 +573,6 @@
     "Active",
     "2026-11-29T17:54Z"
    ],
-   "Harrison Wallace III": [
-    "Active",
-    "2026-11-24T00:47Z"
-   ],
    "Hunter Long": [
     "Active",
     "2026-11-29T20:16Z"
@@ -1361,6 +1357,10 @@
     "Active",
     "2026-11-29T21:51Z"
    ],
+   "Trey McBride": [
+    "Active",
+    "2026-11-30T01:28Z"
+   ],
    "Trey Smack": [
     "Active",
     "2026-11-26T16:23Z"
@@ -1471,7 +1471,7 @@
    ],
    "Zach Charbonnet": [
     "Active",
-    "2026-11-29T22:23Z"
+    "2026-11-30T01:41Z"
    ],
    "Zach Ertz": [
     "Active",
@@ -1608,6 +1608,11 @@
     "Active",
     "2026-11-29T17:12Z",
     "2026-11-23T03:51Z"
+   ],
+   "Harrison Wallace III": [
+    "Active",
+    "2026-11-30T01:46Z",
+    "2026-11-24T00:47Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1808,11 +1813,6 @@
     "Active",
     "2026-11-29T22:23Z",
     "2026-11-23T01:23Z"
-   ],
-   "Trey McBride": [
-    "Active",
-    "2026-11-30T01:45Z",
-    "2026-11-30T01:28Z"
    ],
    "Tyler Allgeier": [
     "Active",
