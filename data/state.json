@@ -17,6 +17,10 @@
     "Active",
     "2026-11-29T22:00Z"
    ],
+   "Adam Randall": [
+    "Active",
+    "2026-11-30T16:09Z"
+   ],
    "Adam Trautman": [
     "Active",
     "2026-11-29T02:10Z"
@@ -437,6 +441,10 @@
     "Active",
     "2026-11-30T15:52Z"
    ],
+   "Dillon Gabriel": [
+    "Out",
+    "2026-11-30T00:08Z"
+   ],
    "Dohnte Meyers": [
     "Active",
     "2026-11-25T00:29Z"
@@ -476,6 +484,10 @@
    "Elijah Moore": [
     "Active",
     "2026-11-27T22:33Z"
+   ],
+   "Elijah Sarratt": [
+    "Active",
+    "2026-11-30T16:09Z"
    ],
    "Emeka Egbuka": [
     "Active",
@@ -602,8 +614,8 @@
     "2026-11-29T00:49Z"
    ],
    "Jack Strand": [
-    "Out",
-    "2026-11-29T17:02Z"
+    "Active",
+    "2026-11-30T16:09Z"
    ],
    "Jacob Saylors": [
     "Active",
@@ -623,7 +635,7 @@
    ],
    "Jahan Dotson": [
     "Out",
-    "2026-11-29T16:34Z"
+    "2026-11-30T16:09Z"
    ],
    "Jahmyr Gibbs": [
     "Active",
@@ -1499,7 +1511,7 @@
    ],
    "Zachariah Branch": [
     "Out",
-    "2026-11-29T16:34Z"
+    "2026-11-30T16:09Z"
    ],
    "Zaire Mitchell-Paden": [
     "Active",
@@ -1515,11 +1527,6 @@
    ]
   },
   "injuries_gone": {
-   "Adam Randall": [
-    "Active",
-    "2026-11-30T16:13Z",
-    "2026-11-30T16:09Z"
-   ],
    "Andre Szmyt": [
     "Active",
     "2026-11-30T06:03Z",
@@ -1559,11 +1566,6 @@
     "Active",
     "2026-11-30T05:48Z",
     "2026-11-16T04:43Z"
-   ],
-   "Elijah Sarratt": [
-    "Active",
-    "2026-11-30T16:13Z",
-    "2026-11-30T16:09Z"
    ],
    "Greg Desrosiers Jr.": [
     "Active",
