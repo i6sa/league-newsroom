@@ -485,10 +485,6 @@
     "Active",
     "2026-11-28T05:07Z"
    ],
-   "Elijah Higgins": [
-    "Active",
-    "2026-11-24T02:16Z"
-   ],
    "Elijah Moore": [
     "Active",
     "2026-11-27T22:33Z"
@@ -512,10 +508,6 @@
    "Feleipe Franks": [
     "Questionable",
     "2026-11-29T00:29Z"
-   ],
-   "Fernando Mendoza": [
-    "Active",
-    "2026-11-23T02:09Z"
    ],
    "Foster Moreau": [
     "Active",
@@ -1269,6 +1261,10 @@
     "Out",
     "2026-11-29T16:35Z"
    ],
+   "Simi Fehoko": [
+    "Active",
+    "2026-11-30T02:29Z"
+   ],
    "Sione Vaki": [
     "Active",
     "2026-11-27T01:46Z"
@@ -1609,10 +1605,20 @@
     "2026-11-29T21:52Z",
     "2026-11-24T00:39Z"
    ],
+   "Elijah Higgins": [
+    "Active",
+    "2026-11-30T02:46Z",
+    "2026-11-24T02:16Z"
+   ],
    "Emari Demercado": [
     "Active",
     "2026-11-30T01:44Z",
     "2026-11-20T16:25Z"
+   ],
+   "Fernando Mendoza": [
+    "Active",
+    "2026-11-30T02:46Z",
+    "2026-11-23T02:09Z"
    ],
    "Gunnar Helm": [
     "Active",
@@ -1778,11 +1784,6 @@
     "Active",
     "2026-11-29T16:47Z",
     "2026-11-24T22:05Z"
-   ],
-   "Simi Fehoko": [
-    "Active",
-    "2026-11-30T02:44Z",
-    "2026-11-30T02:29Z"
    ],
    "Tanner Koziol": [
     "Active",
