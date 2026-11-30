@@ -25,10 +25,6 @@
     "Injured Reserve",
     "2026-11-25T18:36Z"
    ],
-   "Alvin Kamara": [
-    "Active",
-    "2026-11-30T04:22Z"
-   ],
    "Amon-Ra St. Brown": [
     "Active",
     "2026-11-26T23:01Z"
@@ -236,6 +232,10 @@
    "CeeDee Lamb": [
     "Active",
     "2026-11-27T02:16Z"
+   ],
+   "Charlie Smyth": [
+    "Active",
+    "2026-11-23T19:17Z"
    ],
    "Chase Brown": [
     "Active",
@@ -1504,6 +1504,11 @@
     "2026-11-29T22:03Z",
     "2026-11-16T05:29Z"
    ],
+   "Alvin Kamara": [
+    "Active",
+    "2026-11-30T04:37Z",
+    "2026-11-30T04:22Z"
+   ],
    "Andy Borregales": [
     "Active",
     "2026-11-29T19:55Z",
@@ -1563,11 +1568,6 @@
     "Active",
     "2026-11-30T02:42Z",
     "2026-11-24T01:54Z"
-   ],
-   "Charlie Smyth": [
-    "Active",
-    "2026-11-30T04:35Z",
-    "2026-11-23T19:17Z"
    ],
    "Chimere Dike": [
     "Active",
@@ -1744,11 +1744,6 @@
     "2026-11-29T16:44Z",
     "2026-11-28T19:15Z"
    ],
-   "Max Brosmer": [
-    "Active",
-    "2026-11-29T16:37Z",
-    "2026-11-23T15:41Z"
-   ],
    "Michael Carter": [
     "Active",
     "2026-11-29T23:03Z",
@@ -1833,11 +1828,6 @@
     "Active",
     "2026-11-29T23:27Z",
     "2026-11-24T03:17Z"
-   ],
-   "Zach Wilson": [
-    "Active",
-    "2026-11-29T16:37Z",
-    "2026-11-22T16:48Z"
    ],
    "Zavion Thomas": [
     "Active",
