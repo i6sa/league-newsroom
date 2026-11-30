@@ -9,10 +9,6 @@
     "Active",
     "2026-11-30T05:26Z"
    ],
-   "AJ Dillon": [
-    "Active",
-    "2026-11-23T15:21Z"
-   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-11-29T22:00Z"
@@ -312,6 +308,10 @@
    "Christian Watson": [
     "Questionable",
     "2026-11-30T22:04Z"
+   ],
+   "Chuba Hubbard": [
+    "Active",
+    "2026-11-23T00:39Z"
    ],
    "Colbie Young": [
     "Active",
@@ -620,6 +620,10 @@
    "Harrison Butker": [
     "Active",
     "2026-11-29T17:54Z"
+   ],
+   "Harrison Wallace III": [
+    "Questionable",
+    "2026-11-30T22:18Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1289,10 +1293,6 @@
     "Active",
     "2026-11-27T23:05Z"
    ],
-   "Reggie Virgil": [
-    "Active",
-    "2026-11-24T03:07Z"
-   ],
    "Rhamondre Stevenson": [
     "Active",
     "2026-11-30T01:13Z"
@@ -1643,6 +1643,11 @@
    ]
   },
   "injuries_gone": {
+   "AJ Dillon": [
+    "Active",
+    "2026-11-30T22:26Z",
+    "2026-11-23T15:21Z"
+   ],
    "Darnell Mooney": [
     "Active",
     "2026-11-30T15:52Z",
@@ -1662,6 +1667,11 @@
     "Active",
     "2026-11-30T17:35Z",
     "2026-11-24T03:02Z"
+   ],
+   "Reggie Virgil": [
+    "Active",
+    "2026-11-30T22:26Z",
+    "2026-11-24T03:07Z"
    ]
   },
   "news": [
