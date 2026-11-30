@@ -473,10 +473,6 @@
     "Active",
     "2026-11-25T01:12Z"
    ],
-   "Dylan Sampson": [
-    "Active",
-    "2026-11-16T04:43Z"
-   ],
    "Eli Raridon": [
     "Active",
     "2026-11-30T02:28Z"
@@ -508,6 +504,10 @@
    "Feleipe Franks": [
     "Questionable",
     "2026-11-29T00:29Z"
+   ],
+   "Fernando Mendoza": [
+    "Active",
+    "2026-11-30T05:35Z"
    ],
    "Foster Moreau": [
     "Active",
@@ -559,7 +559,7 @@
    ],
    "Harold Fannin Jr.": [
     "Active",
-    "2026-11-26T22:24Z"
+    "2026-11-30T05:39Z"
    ],
    "Harrison Butker": [
     "Active",
@@ -701,10 +701,6 @@
     "Active",
     "2026-11-28T04:29Z"
    ],
-   "Jason Myers": [
-    "Active",
-    "2026-11-17T04:01Z"
-   ],
    "Jason Sanders": [
     "Active",
     "2026-11-23T05:41Z"
@@ -748,6 +744,10 @@
    "Jeremy Ruckert": [
     "Active",
     "2026-11-25T16:29Z"
+   ],
+   "Jerry Jeudy": [
+    "Active",
+    "2026-11-30T05:40Z"
    ],
    "Jeshaun Jones": [
     "Active",
@@ -1057,6 +1057,10 @@
     "Active",
     "2026-11-28T04:27Z"
    ],
+   "Michael Mayer": [
+    "Active",
+    "2026-11-30T05:37Z"
+   ],
    "Michael Penix Jr.": [
     "Active",
     "2026-11-29T22:38Z"
@@ -1072,10 +1076,6 @@
    "Mike Gesicki": [
     "Active",
     "2026-11-30T03:51Z"
-   ],
-   "Mike Washington Jr.": [
-    "Active",
-    "2026-11-23T02:44Z"
    ],
    "Mitchell Evans": [
     "Active",
@@ -1165,6 +1165,10 @@
     "Active",
     "2026-11-30T03:27Z"
    ],
+   "Quinshon Judkins": [
+    "Active",
+    "2026-11-30T05:38Z"
+   ],
    "Rachaad White": [
     "Active",
     "2026-11-30T01:54Z"
@@ -1176,6 +1180,10 @@
    "Rashee Rice": [
     "Active",
     "2026-11-27T05:22Z"
+   ],
+   "Rashid Shaheed": [
+    "Active",
+    "2026-11-30T05:30Z"
    ],
    "Rashod Bateman": [
     "Active",
@@ -1344,10 +1352,6 @@
    "Travis Kelce": [
     "Active",
     "2026-11-27T05:12Z"
-   ],
-   "Tre Tucker": [
-    "Active",
-    "2026-11-23T03:52Z"
    ],
    "Tre' Harris": [
     "Active",
@@ -1588,6 +1592,11 @@
     "2026-11-29T22:28Z",
     "2026-11-23T05:12Z"
    ],
+   "Dylan Sampson": [
+    "Active",
+    "2026-11-30T05:48Z",
+    "2026-11-16T04:43Z"
+   ],
    "Eddy Pineiro": [
     "Active",
     "2026-11-29T22:01Z",
@@ -1612,11 +1621,6 @@
     "Active",
     "2026-11-30T01:44Z",
     "2026-11-20T16:25Z"
-   ],
-   "Fernando Mendoza": [
-    "Active",
-    "2026-11-30T05:43Z",
-    "2026-11-30T05:35Z"
    ],
    "Harrison Wallace III": [
     "Active",
@@ -1643,10 +1647,10 @@
     "2026-11-29T23:35Z",
     "2026-11-24T02:50Z"
    ],
-   "Jerry Jeudy": [
+   "Jason Myers": [
     "Active",
-    "2026-11-30T04:33Z",
-    "2026-11-16T01:53Z"
+    "2026-11-30T05:48Z",
+    "2026-11-17T04:01Z"
    ],
    "Jordan James": [
     "Active",
@@ -1713,10 +1717,10 @@
     "2026-11-29T23:03Z",
     "2026-11-24T01:19Z"
    ],
-   "Michael Mayer": [
+   "Mike Washington Jr.": [
     "Active",
-    "2026-11-30T05:18Z",
-    "2026-11-23T02:20Z"
+    "2026-11-30T05:48Z",
+    "2026-11-23T02:44Z"
    ],
    "Quez Watkins": [
     "Active",
@@ -1727,11 +1731,6 @@
     "Active",
     "2026-11-29T18:47Z",
     "2026-11-23T17:57Z"
-   ],
-   "Rashid Shaheed": [
-    "Active",
-    "2026-11-30T05:43Z",
-    "2026-11-30T05:30Z"
    ],
    "Riley Patterson": [
     "Active",
@@ -1762,6 +1761,11 @@
     "Active",
     "2026-11-30T02:03Z",
     "2026-11-17T02:47Z"
+   ],
+   "Tre Tucker": [
+    "Active",
+    "2026-11-30T05:48Z",
+    "2026-11-23T03:52Z"
    ],
    "Xavier Hutchinson": [
     "Active",
