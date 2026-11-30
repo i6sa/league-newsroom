@@ -395,7 +395,7 @@
    ],
    "David Montgomery": [
     "Active",
-    "2026-11-27T22:16Z"
+    "2026-11-30T01:33Z"
    ],
    "David Njoku": [
     "Active",
@@ -424,10 +424,6 @@
    "DeVonta Smith": [
     "Questionable",
     "2026-11-27T02:39Z"
-   ],
-   "Deebo Samuel Sr.": [
-    "Active",
-    "2026-11-30T01:32Z"
    ],
    "Denzel Boston": [
     "Out",
@@ -576,6 +572,10 @@
    "Harrison Butker": [
     "Active",
     "2026-11-29T17:54Z"
+   ],
+   "Harrison Wallace III": [
+    "Active",
+    "2026-11-24T00:47Z"
    ],
    "Hunter Long": [
     "Active",
@@ -872,10 +872,6 @@
    "Juwan Johnson": [
     "Out",
     "2026-11-29T16:36Z"
-   ],
-   "Ka'imi Fairbairn": [
-    "Active",
-    "2026-11-21T01:45Z"
    ],
    "KaVontae Turpin": [
     "Active",
@@ -1305,6 +1301,10 @@
     "Active",
     "2026-11-27T20:27Z"
    ],
+   "Tank Dell": [
+    "Active",
+    "2026-11-30T01:41Z"
+   ],
    "Ted Hurst III": [
     "Active",
     "2026-11-23T01:22Z"
@@ -1360,10 +1360,6 @@
    "Trevor Lawrence": [
     "Active",
     "2026-11-29T21:51Z"
-   ],
-   "Trey McBride": [
-    "Active",
-    "2026-11-30T01:28Z"
    ],
    "Trey Smack": [
     "Active",
@@ -1459,7 +1455,7 @@
    ],
    "Woody Marks": [
     "Active",
-    "2026-11-27T21:13Z"
+    "2026-11-30T01:36Z"
    ],
    "Xavier Legette": [
     "Active",
@@ -1568,6 +1564,11 @@
     "2026-11-29T17:00Z",
     "2026-11-23T02:13Z"
    ],
+   "Deebo Samuel Sr.": [
+    "Active",
+    "2026-11-30T01:45Z",
+    "2026-11-30T01:32Z"
+   ],
    "Deion Burks": [
     "Active",
     "2026-11-29T20:48Z",
@@ -1607,11 +1608,6 @@
     "Active",
     "2026-11-29T17:12Z",
     "2026-11-23T03:51Z"
-   ],
-   "Harrison Wallace III": [
-    "Active",
-    "2026-11-30T01:44Z",
-    "2026-11-24T00:47Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1667,6 +1663,11 @@
     "Active",
     "2026-11-30T00:01Z",
     "2026-11-16T01:18Z"
+   ],
+   "Ka'imi Fairbairn": [
+    "Active",
+    "2026-11-30T01:45Z",
+    "2026-11-21T01:45Z"
    ],
    "Kenyon Sadiq": [
     "Active",
@@ -1773,11 +1774,6 @@
     "2026-11-29T16:47Z",
     "2026-11-24T22:05Z"
    ],
-   "Tank Dell": [
-    "Active",
-    "2026-11-29T18:28Z",
-    "2026-11-20T05:09Z"
-   ],
    "Tanner Koziol": [
     "Active",
     "2026-11-29T17:15Z",
@@ -1812,6 +1808,11 @@
     "Active",
     "2026-11-29T22:23Z",
     "2026-11-23T01:23Z"
+   ],
+   "Trey McBride": [
+    "Active",
+    "2026-11-30T01:45Z",
+    "2026-11-30T01:28Z"
    ],
    "Tyler Allgeier": [
     "Active",
