@@ -17,6 +17,10 @@
     "Active",
     "2026-11-29T02:10Z"
    ],
+   "Adonai Mitchell": [
+    "Active",
+    "2026-11-29T23:58Z"
+   ],
    "Alec Pierce": [
     "Injured Reserve",
     "2026-11-25T18:36Z"
@@ -40,10 +44,6 @@
    "Ashton Dulin": [
     "Active",
     "2026-11-21T01:51Z"
-   ],
-   "Ashton Jeanty": [
-    "Active",
-    "2026-11-23T01:44Z"
    ],
    "Audric Estime": [
     "Active",
@@ -557,6 +557,10 @@
     "Active",
     "2026-11-23T15:44Z"
    ],
+   "Greg Dulcich": [
+    "Active",
+    "2026-11-29T23:57Z"
+   ],
    "Harold Fannin Jr.": [
     "Active",
     "2026-11-26T22:24Z"
@@ -580,10 +584,6 @@
    "Isaac TeSlaa": [
     "Active",
     "2026-11-28T04:38Z"
-   ],
-   "Isaiah Davis": [
-    "Active",
-    "2026-11-23T04:40Z"
    ],
    "Isaiah Likely": [
     "Active",
@@ -616,10 +616,6 @@
    "Jack Stoll": [
     "Active",
     "2026-11-29T00:49Z"
-   ],
-   "Jacob Cowing": [
-    "Active",
-    "2026-11-24T03:19Z"
    ],
    "Jacob Saylors": [
     "Active",
@@ -912,10 +908,6 @@
    "Keon Coleman": [
     "Active",
     "2026-11-27T15:15Z"
-   ],
-   "Kevin Coleman Jr.": [
-    "Active",
-    "2026-11-24T02:52Z"
    ],
    "Khalil Herbert": [
     "Active",
@@ -1504,11 +1496,6 @@
     "2026-11-29T22:03Z",
     "2026-11-16T05:29Z"
    ],
-   "Adonai Mitchell": [
-    "Active",
-    "2026-11-30T00:05Z",
-    "2026-11-29T23:58Z"
-   ],
    "Alvin Kamara": [
     "Active",
     "2026-11-29T23:31Z",
@@ -1523,6 +1510,11 @@
     "Active",
     "2026-11-29T22:54Z",
     "2026-11-16T17:37Z"
+   ],
+   "Ashton Jeanty": [
+    "Active",
+    "2026-11-30T00:07Z",
+    "2026-11-23T01:44Z"
    ],
    "Athan Kaliakmanis": [
     "Active",
@@ -1594,11 +1586,6 @@
     "2026-11-29T21:52Z",
     "2026-11-24T00:39Z"
    ],
-   "Greg Dulcich": [
-    "Active",
-    "2026-11-30T00:05Z",
-    "2026-11-29T23:57Z"
-   ],
    "Gunnar Helm": [
     "Active",
     "2026-11-29T17:12Z",
@@ -1609,10 +1596,20 @@
     "2026-11-29T19:55Z",
     "2026-11-15T19:21Z"
    ],
+   "Isaiah Davis": [
+    "Active",
+    "2026-11-30T00:07Z",
+    "2026-11-23T04:40Z"
+   ],
    "Jack Strand": [
     "Active",
     "2026-11-29T16:45Z",
     "2026-11-16T17:37Z"
+   ],
+   "Jacob Cowing": [
+    "Active",
+    "2026-11-30T00:07Z",
+    "2026-11-24T03:19Z"
    ],
    "Jadarian Price": [
     "Active",
@@ -1658,6 +1655,11 @@
     "Active",
     "2026-11-29T23:35Z",
     "2026-11-23T04:32Z"
+   ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-11-30T00:07Z",
+    "2026-11-24T02:52Z"
    ],
    "Kurtis Rourke": [
     "Active",
