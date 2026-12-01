@@ -37,6 +37,10 @@
     "Active",
     "2026-11-26T23:01Z"
    ],
+   "Andre Szmyt": [
+    "Active",
+    "2026-11-17T03:35Z"
+   ],
    "Andrei Iosivas": [
     "Active",
     "2026-11-29T23:37Z"
@@ -228,10 +232,6 @@
    "Carnell Tate": [
     "Active",
     "2026-11-29T21:43Z"
-   ],
-   "Carsen Ryan": [
-    "Active",
-    "2026-11-29T00:41Z"
    ],
    "Carson Beck": [
     "Out",
@@ -1501,6 +1501,10 @@
     "Active",
     "2026-11-30T16:27Z"
    ],
+   "Tylan Wallace": [
+    "Active",
+    "2026-11-18T02:15Z"
+   ],
    "Tyler Allgeier": [
     "Active",
     "2026-11-30T02:07Z"
@@ -1609,10 +1613,6 @@
     "Out",
     "2026-11-30T16:09Z"
    ],
-   "Zaire Mitchell-Paden": [
-    "Active",
-    "2026-11-29T00:39Z"
-   ],
    "Zay Flowers": [
     "Active",
     "2026-11-30T00:42Z"
@@ -1637,6 +1637,11 @@
     "Active",
     "2026-11-30T22:45Z",
     "2026-11-24T03:20Z"
+   ],
+   "Carsen Ryan": [
+    "Active",
+    "2026-12-01T01:28Z",
+    "2026-11-29T00:41Z"
    ],
    "Chuba Hubbard": [
     "Active",
@@ -1692,6 +1697,11 @@
     "Active",
     "2026-11-30T22:33Z",
     "2026-11-24T03:07Z"
+   ],
+   "Zaire Mitchell-Paden": [
+    "Active",
+    "2026-12-01T01:28Z",
+    "2026-11-29T00:39Z"
    ]
   },
   "news": [
