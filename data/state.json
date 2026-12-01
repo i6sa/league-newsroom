@@ -125,10 +125,6 @@
     "Active",
     "2026-11-26T17:31Z"
    ],
-   "Brayden Willis": [
-    "Active",
-    "2026-11-25T16:55Z"
-   ],
    "Breece Hall": [
     "Active",
     "2026-11-29T23:02Z"
@@ -232,6 +228,10 @@
    "Camden Brown": [
     "Active",
     "2026-11-28T05:13Z"
+   ],
+   "Cameron Dicker": [
+    "Active",
+    "2026-12-01T02:09Z"
    ],
    "Carnell Tate": [
     "Active",
@@ -505,6 +505,10 @@
     "Injured Reserve",
     "2026-12-01T00:39Z"
    ],
+   "Eddy Pineiro": [
+    "Active",
+    "2026-12-01T02:08Z"
+   ],
    "Eli Heidenreich": [
     "Active",
     "2026-11-30T16:34Z"
@@ -516,6 +520,10 @@
    "Eli Stowers": [
     "Active",
     "2026-11-28T05:07Z"
+   ],
+   "Elic Ayomanor": [
+    "Active",
+    "2026-12-01T02:16Z"
    ],
    "Elijah Moore": [
     "Active",
@@ -684,10 +692,6 @@
    "Jake Bates": [
     "Active",
     "2026-11-27T01:12Z"
-   ],
-   "Jake Browning": [
-    "Active",
-    "2026-11-26T18:51Z"
    ],
    "Jake Elliott": [
     "Active",
@@ -1642,6 +1646,11 @@
     "2026-12-01T00:09Z",
     "2026-11-26T04:53Z"
    ],
+   "Brayden Willis": [
+    "Active",
+    "2026-12-01T02:23Z",
+    "2026-11-25T16:55Z"
+   ],
    "Carsen Ryan": [
     "Active",
     "2026-12-01T01:37Z",
@@ -1691,6 +1700,11 @@
     "Active",
     "2026-11-30T20:58Z",
     "2026-11-24T02:33Z"
+   ],
+   "Jake Browning": [
+    "Active",
+    "2026-12-01T02:23Z",
+    "2026-11-26T18:51Z"
    ],
    "Josh Cuevas": [
     "Active",
