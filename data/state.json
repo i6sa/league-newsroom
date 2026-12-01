@@ -37,6 +37,10 @@
     "Active",
     "2026-11-26T23:01Z"
    ],
+   "Andre Szmyt": [
+    "Active",
+    "2026-11-17T03:35Z"
+   ],
    "Andrei Iosivas": [
     "Active",
     "2026-11-29T23:37Z"
@@ -68,10 +72,6 @@
    "Austin Hooper": [
     "Active",
     "2026-11-16T18:51Z"
-   ],
-   "Austin Trammell": [
-    "Active",
-    "2026-11-29T00:53Z"
    ],
    "Bam Knight": [
     "Doubtful",
@@ -228,10 +228,6 @@
    "Carnell Tate": [
     "Active",
     "2026-11-29T21:43Z"
-   ],
-   "Carsen Ryan": [
-    "Active",
-    "2026-11-29T00:41Z"
    ],
    "Carson Beck": [
     "Out",
@@ -408,10 +404,6 @@
    "Davis Allen": [
     "Injured Reserve",
     "2026-11-28T20:47Z"
-   ],
-   "Davon Booth": [
-    "Active",
-    "2026-11-28T23:27Z"
    ],
    "Dawson Knox": [
     "Active",
@@ -1237,6 +1229,10 @@
     "Active",
     "2026-11-30T03:27Z"
    ],
+   "Quez Watkins": [
+    "Active",
+    "2026-11-21T01:54Z"
+   ],
    "Quinshon Judkins": [
     "Active",
     "2026-11-30T05:38Z"
@@ -1501,6 +1497,10 @@
     "Active",
     "2026-11-30T16:27Z"
    ],
+   "Tylan Wallace": [
+    "Active",
+    "2026-11-18T02:15Z"
+   ],
    "Tyler Allgeier": [
     "Active",
     "2026-11-30T02:07Z"
@@ -1609,10 +1609,6 @@
     "Out",
     "2026-11-30T16:09Z"
    ],
-   "Zaire Mitchell-Paden": [
-    "Active",
-    "2026-11-29T00:39Z"
-   ],
    "Zay Flowers": [
     "Active",
     "2026-11-30T00:42Z"
@@ -1628,10 +1624,10 @@
     "2026-11-30T22:33Z",
     "2026-11-23T15:21Z"
    ],
-   "Andre Szmyt": [
+   "Austin Trammell": [
     "Active",
-    "2026-12-01T01:36Z",
-    "2026-11-17T03:35Z"
+    "2026-12-01T01:37Z",
+    "2026-11-29T00:53Z"
    ],
    "Blake Corum": [
     "Active",
@@ -1642,6 +1638,11 @@
     "Active",
     "2026-11-30T22:45Z",
     "2026-11-24T03:20Z"
+   ],
+   "Carsen Ryan": [
+    "Active",
+    "2026-12-01T01:37Z",
+    "2026-11-29T00:41Z"
    ],
    "Chuba Hubbard": [
     "Active",
@@ -1657,6 +1658,11 @@
     "Active",
     "2026-11-30T15:52Z",
     "2026-11-24T02:30Z"
+   ],
+   "Davon Booth": [
+    "Active",
+    "2026-12-01T01:37Z",
+    "2026-11-28T23:27Z"
    ],
    "Emeka Egbuka": [
     "Active",
@@ -1698,10 +1704,10 @@
     "2026-11-30T22:33Z",
     "2026-11-24T03:07Z"
    ],
-   "Tylan Wallace": [
+   "Zaire Mitchell-Paden": [
     "Active",
-    "2026-12-01T01:36Z",
-    "2026-11-18T02:15Z"
+    "2026-12-01T01:37Z",
+    "2026-11-29T00:39Z"
    ]
   },
   "news": [
