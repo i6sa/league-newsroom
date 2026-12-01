@@ -154,8 +154,8 @@
     "2026-11-29T21:02Z"
    ],
    "Brevin Jordan": [
-    "Out",
-    "2026-11-30T16:19Z"
+    "Questionable",
+    "2026-12-01T12:33Z"
    ],
    "Brevyn Spann-Ford": [
     "Active",
@@ -170,7 +170,7 @@
     "2026-12-01T12:34Z"
    ],
    "Brock Purdy": [
-    "Out",
+    "Questionable",
     "2026-11-30T21:19Z"
    ],
    "Brock Wright": [
@@ -254,7 +254,7 @@
     "2026-11-29T21:43Z"
    ],
    "Carson Beck": [
-    "Out",
+    "Questionable",
     "2026-11-30T22:06Z"
    ],
    "Carson Wentz": [
@@ -569,10 +569,6 @@
     "Active",
     "2026-12-01T02:29Z"
    ],
-   "Easton Stick": [
-    "Active",
-    "2026-12-01T12:33Z"
-   ],
    "Eddy Pineiro": [
     "Active",
     "2026-12-01T02:08Z"
@@ -700,6 +696,10 @@
    "Harrison Wallace III": [
     "Questionable",
     "2026-11-30T23:12Z"
+   ],
+   "Haynes King": [
+    "Out",
+    "2026-12-01T00:06Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1058,8 +1058,8 @@
     "2026-11-27T01:35Z"
    ],
    "Kayshon Boutte": [
-    "Out",
-    "2026-11-30T16:19Z"
+    "Questionable",
+    "2026-12-01T12:33Z"
    ],
    "Kaytron Allen": [
     "Active",
@@ -1819,6 +1819,11 @@
     "Active",
     "2026-12-01T02:07Z",
     "2026-11-24T03:15Z"
+   ],
+   "Easton Stick": [
+    "Active",
+    "2026-12-01T12:39Z",
+    "2026-12-01T12:33Z"
    ],
    "Jake Browning": [
     "Active",
