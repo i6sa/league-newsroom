@@ -657,10 +657,6 @@
     "Active",
     "2026-11-29T23:25Z"
    ],
-   "George Holani": [
-    "Injured Reserve",
-    "2026-11-23T23:11Z"
-   ],
    "George Kittle": [
     "Active",
     "2026-11-30T01:55Z"
@@ -1601,6 +1597,10 @@
     "Active",
     "2026-11-29T22:49Z"
    ],
+   "Tory Horton": [
+    "Active",
+    "2026-12-02T02:10Z"
+   ],
    "Travis Etienne Jr.": [
     "Active",
     "2026-11-29T23:09Z"
@@ -1790,6 +1790,11 @@
     "2026-12-01T18:18Z",
     "2026-11-29T01:07Z"
    ],
+   "George Holani": [
+    "Injured Reserve",
+    "2026-12-02T02:28Z",
+    "2026-11-23T23:11Z"
+   ],
    "Jaydon Blue": [
     "Active",
     "2026-12-01T22:00Z",
@@ -1819,11 +1824,6 @@
     "Active",
     "2026-12-02T02:11Z",
     "2026-11-25T17:15Z"
-   ],
-   "Tory Horton": [
-    "Active",
-    "2026-12-02T02:25Z",
-    "2026-12-02T02:10Z"
    ],
    "Will Howard": [
     "Active",
