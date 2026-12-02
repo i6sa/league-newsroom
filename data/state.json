@@ -63,7 +63,7 @@
    ],
    "Antonio Williams": [
     "Out",
-    "2026-12-02T17:39Z"
+    "2026-12-02T17:42Z"
    ],
    "Ashton Dulin": [
     "Active",
@@ -732,10 +732,6 @@
    "Isaiah Williams": [
     "Active",
     "2026-12-01T03:01Z"
-   ],
-   "Isiah Pacheco": [
-    "Injured Reserve",
-    "2026-12-02T17:43Z"
    ],
    "J.J. McCarthy": [
     "Active",
@@ -1787,6 +1783,11 @@
    ]
   },
   "injuries_gone": {
+   "Isiah Pacheco": [
+    "Injured Reserve",
+    "2026-12-02T17:56Z",
+    "2026-12-02T17:43Z"
+   ],
    "Joe Flacco": [
     "Active",
     "2026-12-02T15:53Z",
