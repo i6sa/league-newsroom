@@ -925,10 +925,6 @@
     "Questionable",
     "2026-11-30T20:26Z"
    ],
-   "Joe Flacco": [
-    "Active",
-    "2026-11-18T15:36Z"
-   ],
    "Joe Milton III": [
     "Active",
     "2026-11-27T01:48Z"
@@ -1779,6 +1775,11 @@
    ]
   },
   "injuries_gone": {
+   "Joe Flacco": [
+    "Active",
+    "2026-12-02T15:53Z",
+    "2026-11-18T15:36Z"
+   ],
    "Ko Kieft": [
     "Active",
     "2026-12-02T04:11Z",
