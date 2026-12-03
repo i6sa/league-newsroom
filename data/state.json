@@ -777,6 +777,10 @@
     "Questionable",
     "2026-12-02T19:18Z"
    ],
+   "Jake Haener": [
+    "Active",
+    "2026-12-01T22:20Z"
+   ],
    "Jake Moody": [
     "Active",
     "2026-12-01T02:11Z"
@@ -903,7 +907,7 @@
    ],
    "John FitzPatrick": [
     "Active",
-    "2026-11-28T01:45Z"
+    "2026-12-03T02:26Z"
    ],
    "John Metchie III": [
     "Active",
@@ -1685,10 +1689,6 @@
     "Active",
     "2026-11-30T01:36Z"
    ],
-   "Xavier Gipson": [
-    "Active",
-    "2026-11-30T15:33Z"
-   ],
    "Xavier Hutchinson": [
     "Active",
     "2026-12-01T03:20Z"
@@ -1780,11 +1780,6 @@
     "2026-12-03T02:08Z",
     "2026-11-27T02:33Z"
    ],
-   "Jake Haener": [
-    "Active",
-    "2026-12-03T02:29Z",
-    "2026-12-01T22:20Z"
-   ],
    "Joe Flacco": [
     "Active",
     "2026-12-02T15:53Z",
@@ -1844,6 +1839,11 @@
     "Active",
     "2026-12-02T21:33Z",
     "2026-11-29T16:47Z"
+   ],
+   "Xavier Gipson": [
+    "Active",
+    "2026-12-03T02:32Z",
+    "2026-11-30T15:33Z"
    ]
   },
   "news": [
