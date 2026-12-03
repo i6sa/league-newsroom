@@ -1521,10 +1521,6 @@
     "Active",
     "2026-12-01T04:00Z"
    ],
-   "Tommy DeVito": [
-    "Active",
-    "2026-11-30T02:15Z"
-   ],
    "Tommy Tremble": [
     "Questionable",
     "2026-12-03T20:29Z"
@@ -1740,6 +1736,11 @@
     "Active",
     "2026-12-03T22:25Z",
     "2026-11-26T05:32Z"
+   ],
+   "Tommy DeVito": [
+    "Active",
+    "2026-12-03T22:30Z",
+    "2026-11-30T02:15Z"
    ],
    "Tucker Kraft": [
     "Active",
