@@ -917,6 +917,10 @@
     "Active",
     "2026-12-02T20:29Z"
    ],
+   "Jonnu Smith": [
+    "Questionable",
+    "2026-12-03T22:18Z"
+   ],
    "Jordan Addison": [
     "Questionable",
     "2026-12-03T21:57Z"
@@ -924,10 +928,6 @@
    "Jordan James": [
     "Active",
     "2026-12-01T05:27Z"
-   ],
-   "Jordan Love": [
-    "Active",
-    "2026-11-26T05:17Z"
    ],
    "Jordan Mason": [
     "Active",
@@ -975,7 +975,7 @@
    ],
    "Justin Herbert": [
     "Questionable",
-    "2026-12-02T22:47Z"
+    "2026-12-03T22:13Z"
    ],
    "Justin Jefferson": [
     "Active",
@@ -1008,10 +1008,6 @@
    "Kaelon Black": [
     "Active",
     "2026-12-01T03:31Z"
-   ],
-   "Kaleb Johnson": [
-    "Active",
-    "2026-11-26T05:32Z"
    ],
    "Kalif Raymond": [
     "Active",
@@ -1525,10 +1521,6 @@
     "Active",
     "2026-12-01T04:00Z"
    ],
-   "Tommy DeVito": [
-    "Active",
-    "2026-11-30T02:15Z"
-   ],
    "Tommy Tremble": [
     "Questionable",
     "2026-12-03T20:29Z"
@@ -1584,10 +1576,6 @@
    "Troy Franklin": [
     "Active",
     "2026-11-29T02:00Z"
-   ],
-   "Tucker Kraft": [
-    "Active",
-    "2026-11-26T05:04Z"
    ],
    "Tutu Atwell": [
     "Active",
@@ -1738,6 +1726,26 @@
     "Active",
     "2026-12-03T15:44Z",
     "2026-11-30T02:14Z"
+   ],
+   "Jordan Love": [
+    "Active",
+    "2026-12-03T22:25Z",
+    "2026-11-26T05:17Z"
+   ],
+   "Kaleb Johnson": [
+    "Active",
+    "2026-12-03T22:25Z",
+    "2026-11-26T05:32Z"
+   ],
+   "Tommy DeVito": [
+    "Active",
+    "2026-12-03T22:25Z",
+    "2026-11-30T02:15Z"
+   ],
+   "Tucker Kraft": [
+    "Active",
+    "2026-12-03T22:25Z",
+    "2026-11-26T05:04Z"
    ]
   },
   "news": [
