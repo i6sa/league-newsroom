@@ -167,7 +167,7 @@
    ],
    "Brock Purdy": [
     "Questionable",
-    "2026-12-03T16:29Z"
+    "2026-12-03T21:42Z"
    ],
    "Brock Wright": [
     "Active",
@@ -321,10 +321,6 @@
     "Active",
     "2026-11-29T23:00Z"
    ],
-   "Christian McCaffrey": [
-    "Active",
-    "2026-11-30T01:17Z"
-   ],
    "Christian Watson": [
     "Questionable",
     "2026-12-03T18:34Z"
@@ -467,7 +463,7 @@
    ],
    "Deebo Samuel Sr.": [
     "Questionable",
-    "2026-12-02T19:46Z"
+    "2026-12-03T21:50Z"
    ],
    "Deion Burks": [
     "Active",
@@ -1239,7 +1235,7 @@
    ],
    "Mike Evans": [
     "Questionable",
-    "2026-12-02T19:33Z"
+    "2026-12-03T21:44Z"
    ],
    "Mike Gesicki": [
     "Active",
@@ -1719,6 +1715,11 @@
    ]
   },
   "injuries_gone": {
+   "Christian McCaffrey": [
+    "Active",
+    "2026-12-03T21:54Z",
+    "2026-11-30T01:17Z"
+   ],
    "Chuba Hubbard": [
     "Active",
     "2026-12-03T19:52Z",
