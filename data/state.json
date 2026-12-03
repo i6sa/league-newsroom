@@ -329,10 +329,6 @@
     "Questionable",
     "2026-12-03T18:34Z"
    ],
-   "Chuba Hubbard": [
-    "Active",
-    "2026-12-01T04:30Z"
-   ],
    "Cody White": [
     "Active",
     "2026-12-01T00:44Z"
@@ -1723,6 +1719,11 @@
    ]
   },
   "injuries_gone": {
+   "Chuba Hubbard": [
+    "Active",
+    "2026-12-03T19:52Z",
+    "2026-12-01T04:30Z"
+   ],
    "Hunter Henry": [
     "Active",
     "2026-12-03T15:44Z",
