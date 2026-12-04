@@ -337,6 +337,10 @@
     "Active",
     "2026-12-01T02:30Z"
    ],
+   "Colby Parkinson": [
+    "Active",
+    "2026-11-26T15:30Z"
+   ],
    "Cole Payton": [
     "Active",
     "2026-11-30T16:33Z"
@@ -1177,10 +1181,6 @@
     "Questionable",
     "2026-12-03T22:00Z"
    ],
-   "Matthew Stafford": [
-    "Active",
-    "2026-12-04T05:04Z"
-   ],
    "Max Brosmer": [
     "Active",
     "2026-11-30T16:29Z"
@@ -1517,10 +1517,6 @@
     "Active",
     "2026-11-30T05:15Z"
    ],
-   "Travis Kelce": [
-    "Active",
-    "2026-12-04T04:59Z"
-   ],
    "Tre Tucker": [
     "Active",
     "2026-12-01T02:37Z"
@@ -1649,6 +1645,10 @@
     "Active",
     "2026-11-26T16:40Z"
    ],
+   "Xavier Worthy": [
+    "Active",
+    "2026-11-27T05:29Z"
+   ],
    "Zach Charbonnet": [
     "Active",
     "2026-11-30T01:41Z"
@@ -1684,11 +1684,6 @@
     "Active",
     "2026-12-03T19:52Z",
     "2026-12-01T04:30Z"
-   ],
-   "Colby Parkinson": [
-    "Active",
-    "2026-12-04T05:10Z",
-    "2026-11-26T15:30Z"
    ],
    "Devin Singletary": [
     "Active",
@@ -1735,10 +1730,20 @@
     "2026-12-04T04:43Z",
     "2026-11-26T05:42Z"
    ],
+   "Matthew Stafford": [
+    "Active",
+    "2026-12-04T05:11Z",
+    "2026-12-04T05:04Z"
+   ],
    "Tommy DeVito": [
     "Active",
     "2026-12-03T22:30Z",
     "2026-11-30T02:15Z"
+   ],
+   "Travis Kelce": [
+    "Active",
+    "2026-12-04T05:11Z",
+    "2026-12-04T04:59Z"
    ],
    "Tucker Kraft": [
     "Active",
@@ -1749,11 +1754,6 @@
     "Active",
     "2026-12-03T23:56Z",
     "2026-11-30T16:27Z"
-   ],
-   "Xavier Worthy": [
-    "Active",
-    "2026-12-04T05:07Z",
-    "2026-11-27T05:29Z"
    ]
   },
   "news": [
