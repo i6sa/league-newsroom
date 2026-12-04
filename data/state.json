@@ -53,10 +53,6 @@
     "Active",
     "2026-12-01T02:04Z"
    ],
-   "Andy Dalton": [
-    "Active",
-    "2026-12-04T18:54Z"
-   ],
    "Anthony Gould": [
     "Active",
     "2026-12-01T02:23Z"
@@ -84,6 +80,10 @@
    "Austin Ekeler": [
     "Questionable",
     "2026-12-03T21:37Z"
+   ],
+   "Austin Hooper": [
+    "Active",
+    "2026-11-16T18:51Z"
    ],
    "Baker Mayfield": [
     "Active",
@@ -1675,10 +1675,10 @@
    ]
   },
   "injuries_gone": {
-   "Austin Hooper": [
+   "Andy Dalton": [
     "Active",
-    "2026-12-04T19:06Z",
-    "2026-11-16T18:51Z"
+    "2026-12-04T19:08Z",
+    "2026-12-04T18:54Z"
    ],
    "Jalen Coker": [
     "Active",
