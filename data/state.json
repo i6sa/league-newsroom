@@ -113,6 +113,10 @@
     "Active",
     "2026-11-29T21:23Z"
    ],
+   "Blake Corum": [
+    "Active",
+    "2026-12-04T04:29Z"
+   ],
    "Bo Melton": [
     "Active",
     "2026-11-26T16:08Z"
@@ -1061,10 +1065,6 @@
     "Active",
     "2026-11-29T22:12Z"
    ],
-   "Konata Mumpfield": [
-    "Active",
-    "2026-11-26T05:42Z"
-   ],
    "Kyle Monangai": [
     "Active",
     "2026-11-26T23:33Z"
@@ -1675,11 +1675,6 @@
    ]
   },
   "injuries_gone": {
-   "Blake Corum": [
-    "Active",
-    "2026-12-04T04:42Z",
-    "2026-12-04T04:29Z"
-   ],
    "Christian McCaffrey": [
     "Active",
     "2026-12-03T21:56Z",
@@ -1729,6 +1724,11 @@
     "Active",
     "2026-12-03T22:25Z",
     "2026-11-26T05:32Z"
+   ],
+   "Konata Mumpfield": [
+    "Active",
+    "2026-12-04T04:43Z",
+    "2026-11-26T05:42Z"
    ],
    "Matthew Stafford": [
     "Active",
