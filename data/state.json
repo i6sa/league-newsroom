@@ -233,10 +233,6 @@
     "Questionable",
     "2026-12-04T21:03Z"
    ],
-   "Carsen Ryan": [
-    "Active",
-    "2026-12-05T19:39Z"
-   ],
    "Carson Beck": [
     "Out",
     "2026-12-04T17:43Z"
@@ -933,10 +929,6 @@
     "Active",
     "2026-12-03T16:05Z"
    ],
-   "Josh Kelly": [
-    "Active",
-    "2026-12-05T19:33Z"
-   ],
    "Joshua Palmer": [
     "Injured Reserve",
     "2026-12-02T19:21Z"
@@ -1240,6 +1232,10 @@
    "Nick Mullens": [
     "Active",
     "2026-12-02T19:52Z"
+   ],
+   "Nico Collins": [
+    "Active",
+    "2026-11-30T01:27Z"
    ],
    "Nikko Remigio": [
     "Out",
@@ -1659,10 +1655,15 @@
    ]
   },
   "injuries_gone": {
-   "Nico Collins": [
+   "Carsen Ryan": [
     "Active",
-    "2026-12-05T19:48Z",
-    "2026-11-30T01:27Z"
+    "2026-12-05T19:49Z",
+    "2026-12-05T19:39Z"
+   ],
+   "Josh Kelly": [
+    "Active",
+    "2026-12-05T19:49Z",
+    "2026-12-05T19:33Z"
    ],
    "Travis Hunter": [
     "Active",
