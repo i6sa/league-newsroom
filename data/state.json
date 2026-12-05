@@ -493,6 +493,10 @@
     "Active",
     "2026-12-01T02:38Z"
    ],
+   "Dominic Zvada": [
+    "Active",
+    "2026-12-01T01:48Z"
+   ],
    "Dont'e Thornton Jr.": [
     "Active",
     "2026-11-30T16:24Z"
@@ -1072,10 +1076,6 @@
    "Kyren Williams": [
     "Active",
     "2026-12-04T04:43Z"
-   ],
-   "LaJohntay Wester": [
-    "Out",
-    "2026-12-04T23:26Z"
    ],
    "Lamar Jackson": [
     "Injured Reserve",
@@ -1702,11 +1702,6 @@
     "2026-12-05T02:35Z",
     "2026-11-28T16:40Z"
    ],
-   "Dominic Zvada": [
-    "Active",
-    "2026-12-05T00:28Z",
-    "2026-12-01T01:48Z"
-   ],
    "Eli Raridon": [
     "Active",
     "2026-12-04T20:14Z",
@@ -1721,6 +1716,11 @@
     "Active",
     "2026-12-04T23:27Z",
     "2026-11-29T20:20Z"
+   ],
+   "LaJohntay Wester": [
+    "Out",
+    "2026-12-05T02:41Z",
+    "2026-12-04T23:26Z"
    ],
    "Quentin Johnston": [
     "Active",
