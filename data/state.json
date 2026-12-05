@@ -397,10 +397,6 @@
     "Active",
     "2026-11-26T01:44Z"
    ],
-   "Darius Cooper": [
-    "Active",
-    "2026-11-27T02:48Z"
-   ],
    "Darnell Mooney": [
     "Active",
     "2026-12-01T03:04Z"
@@ -744,6 +740,10 @@
    "Jaleel McLaughlin": [
     "Active",
     "2026-12-01T01:00Z"
+   ],
+   "Jalen Hurts": [
+    "Injured Reserve",
+    "2026-12-05T00:32Z"
    ],
    "Jalen McMillan": [
     "Injured Reserve",
@@ -1683,6 +1683,11 @@
     "Active",
     "2026-12-05T00:40Z",
     "2026-11-27T02:05Z"
+   ],
+   "Darius Cooper": [
+    "Active",
+    "2026-12-05T00:41Z",
+    "2026-11-27T02:48Z"
    ],
    "Dominic Zvada": [
     "Active",
