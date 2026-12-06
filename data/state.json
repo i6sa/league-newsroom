@@ -565,6 +565,10 @@
     "Active",
     "2026-11-29T23:25Z"
    ],
+   "George Kittle": [
+    "Active",
+    "2026-12-06T22:34Z"
+   ],
    "George Pickens": [
     "Active",
     "2026-11-27T02:20Z"
@@ -715,7 +719,7 @@
    ],
    "Jameson Williams": [
     "Active",
-    "2026-12-06T18:29Z"
+    "2026-12-06T22:51Z"
    ],
    "Jared Goff": [
     "Active",
@@ -824,10 +828,6 @@
    "Jordan Addison": [
     "Active",
     "2026-12-06T20:00Z"
-   ],
-   "Jordan James": [
-    "Active",
-    "2026-12-01T05:27Z"
    ],
    "Jordan Mason": [
     "Active",
@@ -964,10 +964,6 @@
    "Kenyon Sadiq": [
     "Active",
     "2026-11-30T05:40Z"
-   ],
-   "Kevin Coleman Jr.": [
-    "Active",
-    "2026-12-01T04:31Z"
    ],
    "Khalil Herbert": [
     "Active",
@@ -1123,7 +1119,7 @@
    ],
    "Mike Evans": [
     "Active",
-    "2026-12-06T16:38Z"
+    "2026-12-06T22:33Z"
    ],
    "Mike Gesicki": [
     "Active",
@@ -1316,6 +1312,10 @@
    "Seth McGowan": [
     "Out",
     "2026-12-01T12:37Z"
+   ],
+   "Seydou Traore": [
+    "Questionable",
+    "2026-12-06T22:45Z"
    ],
    "Shane Buechele": [
     "Active",
@@ -1676,6 +1676,11 @@
     "2026-12-06T16:38Z",
     "2026-12-05T19:47Z"
    ],
+   "Jordan James": [
+    "Active",
+    "2026-12-06T22:53Z",
+    "2026-12-01T05:27Z"
+   ],
    "Kaelon Black": [
     "Active",
     "2026-12-06T22:08Z",
@@ -1685,6 +1690,11 @@
     "Active",
     "2026-12-06T20:02Z",
     "2026-11-27T15:15Z"
+   ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-12-06T22:53Z",
+    "2026-12-01T04:31Z"
    ],
    "Kyle Pitts Sr.": [
     "Active",
@@ -1730,11 +1740,6 @@
     "Active",
     "2026-12-06T16:52Z",
     "2026-11-26T15:56Z"
-   ],
-   "Seydou Traore": [
-    "Questionable",
-    "2026-12-06T22:51Z",
-    "2026-12-06T22:45Z"
    ],
    "Shedeur Sanders": [
     "Active",
