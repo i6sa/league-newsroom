@@ -613,10 +613,6 @@
     "Injured Reserve",
     "2026-12-05T21:21Z"
    ],
-   "J.J. McCarthy": [
-    "Active",
-    "2026-12-06T22:36Z"
-   ],
    "Ja'Kobi Lane": [
     "Active",
     "2026-12-01T02:49Z"
@@ -964,6 +960,10 @@
    "Kenyon Sadiq": [
     "Active",
     "2026-11-30T05:40Z"
+   ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-12-01T04:31Z"
    ],
    "Khalil Herbert": [
     "Active",
@@ -1313,10 +1313,6 @@
     "Out",
     "2026-12-01T12:37Z"
    ],
-   "Seydou Traore": [
-    "Questionable",
-    "2026-12-06T22:45Z"
-   ],
    "Shane Buechele": [
     "Active",
     "2026-11-30T16:21Z"
@@ -1646,6 +1642,11 @@
     "2026-12-06T20:14Z",
     "2026-12-01T12:33Z"
    ],
+   "J.J. McCarthy": [
+    "Active",
+    "2026-12-06T22:51Z",
+    "2026-12-06T22:36Z"
+   ],
    "Jack Stoll": [
     "Active",
     "2026-12-06T17:37Z",
@@ -1685,11 +1686,6 @@
     "Active",
     "2026-12-06T20:02Z",
     "2026-11-27T15:15Z"
-   ],
-   "Kevin Coleman Jr.": [
-    "Active",
-    "2026-12-06T22:50Z",
-    "2026-12-01T04:31Z"
    ],
    "Kyle Pitts Sr.": [
     "Active",
@@ -1735,6 +1731,11 @@
     "Active",
     "2026-12-06T16:52Z",
     "2026-11-26T15:56Z"
+   ],
+   "Seydou Traore": [
+    "Questionable",
+    "2026-12-06T22:51Z",
+    "2026-12-06T22:45Z"
    ],
    "Shedeur Sanders": [
     "Active",
