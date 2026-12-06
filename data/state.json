@@ -643,7 +643,7 @@
    ],
    "Hayden Large": [
     "Injured Reserve",
-    "2026-12-03T00:46Z"
+    "2026-12-06T00:42Z"
    ],
    "Haynes King": [
     "Active",
@@ -968,6 +968,10 @@
    "Juwan Johnson": [
     "Active",
     "2026-12-04T20:19Z"
+   ],
+   "K.J. Osborn": [
+    "Active",
+    "2026-12-06T00:35Z"
    ],
    "KC Concepcion": [
     "Active",
@@ -1501,10 +1505,6 @@
     "Active",
     "2026-12-04T17:49Z"
    ],
-   "Tony Pollard": [
-    "Active",
-    "2026-11-29T22:49Z"
-   ],
    "Tory Horton": [
     "Active",
     "2026-12-05T15:39Z"
@@ -1699,6 +1699,11 @@
     "Active",
     "2026-12-05T20:04Z",
     "2026-11-30T05:38Z"
+   ],
+   "Tony Pollard": [
+    "Active",
+    "2026-12-06T00:49Z",
+    "2026-11-29T22:49Z"
    ],
    "Travis Hunter": [
     "Active",
