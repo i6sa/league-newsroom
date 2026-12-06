@@ -738,8 +738,8 @@
     "2026-12-04T19:50Z"
    ],
    "Jameson Williams": [
-    "Active",
-    "2026-11-26T23:12Z"
+    "Questionable",
+    "2026-12-06T18:17Z"
    ],
    "Jared Goff": [
     "Active",
@@ -768,6 +768,10 @@
    "Jaxson Dart": [
     "Injured Reserve",
     "2026-12-05T00:19Z"
+   ],
+   "Jayden Daniels": [
+    "Questionable",
+    "2026-12-06T18:13Z"
    ],
    "Jaydn Ott": [
     "Active",
@@ -1158,7 +1162,7 @@
     "2026-11-30T05:37Z"
    ],
    "Michael Penix Jr.": [
-    "Active",
+    "Questionable",
     "2026-12-06T16:42Z"
    ],
    "Michael Pittman Jr.": [
@@ -1272,10 +1276,6 @@
    "RJ Harvey": [
     "Questionable",
     "2026-12-05T21:32Z"
-   ],
-   "Rachaad White": [
-    "Active",
-    "2026-11-30T01:54Z"
    ],
    "Raheim Sanders": [
     "Active",
@@ -1662,11 +1662,6 @@
     "2026-12-06T16:47Z",
     "2026-12-01T01:00Z"
    ],
-   "Jayden Daniels": [
-    "Questionable",
-    "2026-12-06T18:19Z",
-    "2026-12-06T18:13Z"
-   ],
    "Jimmy Horn Jr.": [
     "Active",
     "2026-12-06T16:38Z",
@@ -1676,6 +1671,11 @@
     "Active",
     "2026-12-06T16:52Z",
     "2026-11-26T15:16Z"
+   ],
+   "Rachaad White": [
+    "Active",
+    "2026-12-06T18:20Z",
+    "2026-11-30T01:54Z"
    ],
    "Robert Henry Jr.": [
     "Active",
