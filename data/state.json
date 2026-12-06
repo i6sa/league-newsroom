@@ -117,10 +117,6 @@
     "Out",
     "2026-12-04T21:23Z"
    ],
-   "Bijan Robinson": [
-    "Active",
-    "2026-11-29T21:23Z"
-   ],
    "Blake Corum": [
     "Active",
     "2026-12-04T04:29Z"
@@ -485,6 +481,10 @@
     "Active",
     "2026-12-01T20:51Z"
    ],
+   "Dillon Gabriel": [
+    "Active",
+    "2026-11-30T23:44Z"
+   ],
    "Dohnte Meyers": [
     "Active",
     "2026-12-01T02:38Z"
@@ -695,7 +695,7 @@
    ],
    "Jahan Dotson": [
     "Out",
-    "2026-12-04T20:44Z"
+    "2026-12-06T16:35Z"
    ],
    "Jahmyr Gibbs": [
     "Active",
@@ -716,6 +716,10 @@
    "Jakobi Meyers": [
     "Active",
     "2026-12-04T21:36Z"
+   ],
+   "Jaleel McLaughlin": [
+    "Active",
+    "2026-12-01T01:00Z"
    ],
    "Jalen Hurts": [
     "Injured Reserve",
@@ -1333,6 +1337,10 @@
     "Active",
     "2026-12-01T01:50Z"
    ],
+   "Robert Henry Jr.": [
+    "Active",
+    "2026-11-30T16:40Z"
+   ],
    "Roman Wilson": [
     "Active",
     "2026-11-28T21:54Z"
@@ -1404,6 +1412,10 @@
    "Shane Buechele": [
     "Active",
     "2026-11-30T16:21Z"
+   ],
+   "Shedeur Sanders": [
+    "Active",
+    "2026-11-30T19:09Z"
    ],
    "Simi Fehoko": [
     "Active",
@@ -1630,8 +1642,8 @@
     "2026-11-29T16:52Z"
    ],
    "Zachariah Branch": [
-    "Questionable",
-    "2026-12-04T21:01Z"
+    "Active",
+    "2026-12-06T16:35Z"
    ],
    "Zaire Mitchell-Paden": [
     "Active",
@@ -1647,15 +1659,15 @@
    ]
   },
   "injuries_gone": {
+   "Bijan Robinson": [
+    "Active",
+    "2026-12-06T16:43Z",
+    "2026-11-29T21:23Z"
+   ],
    "Cam Ward": [
     "Active",
     "2026-12-06T16:38Z",
     "2026-11-29T23:07Z"
-   ],
-   "Dillon Gabriel": [
-    "Active",
-    "2026-12-06T16:42Z",
-    "2026-11-30T23:44Z"
    ],
    "Easton Stick": [
     "Active",
@@ -1667,25 +1679,10 @@
     "2026-12-06T16:42Z",
     "2026-12-04T23:38Z"
    ],
-   "Jaleel McLaughlin": [
-    "Active",
-    "2026-12-06T16:42Z",
-    "2026-12-01T01:00Z"
-   ],
    "Jimmy Horn Jr.": [
     "Active",
     "2026-12-06T16:38Z",
     "2026-12-05T19:47Z"
-   ],
-   "Robert Henry Jr.": [
-    "Active",
-    "2026-12-06T16:42Z",
-    "2026-11-30T16:40Z"
-   ],
-   "Shedeur Sanders": [
-    "Active",
-    "2026-12-06T16:42Z",
-    "2026-11-30T19:09Z"
    ],
    "Taylen Green": [
     "Active",
