@@ -401,6 +401,10 @@
     "Active",
     "2026-12-04T17:46Z"
    ],
+   "Davante Adams": [
+    "Injured Reserve",
+    "2026-12-06T17:29Z"
+   ],
    "David Montgomery": [
     "Active",
     "2026-12-04T22:25Z"
@@ -652,10 +656,6 @@
    "Jack Endries": [
     "Active",
     "2026-12-01T03:11Z"
-   ],
-   "Jack Stoll": [
-    "Active",
-    "2026-11-29T00:49Z"
    ],
    "Jacob Cowing": [
     "Active",
@@ -1645,6 +1645,11 @@
     "Active",
     "2026-12-06T16:36Z",
     "2026-12-01T12:33Z"
+   ],
+   "Jack Stoll": [
+    "Active",
+    "2026-12-06T17:37Z",
+    "2026-11-29T00:49Z"
    ],
    "Jack Strand": [
     "Active",
