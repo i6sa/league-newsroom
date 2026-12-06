@@ -229,10 +229,6 @@
     "Out",
     "2026-12-04T21:21Z"
    ],
-   "Cam Ward": [
-    "Active",
-    "2026-11-29T23:07Z"
-   ],
    "Camden Brown": [
     "Active",
     "2026-12-05T21:51Z"
@@ -426,8 +422,8 @@
     "2026-12-04T22:25Z"
    ],
    "David Njoku": [
-    "Questionable",
-    "2026-12-04T21:51Z"
+    "Active",
+    "2026-12-06T16:34Z"
    ],
    "Dawson Knox": [
     "Active",
@@ -458,12 +454,12 @@
     "2026-12-02T02:52Z"
    ],
    "Denzel Boston": [
-    "Questionable",
-    "2026-12-06T15:02Z"
+    "Active",
+    "2026-12-06T16:33Z"
    ],
    "Derius Davis": [
     "Out",
-    "2026-12-05T00:15Z"
+    "2026-12-06T16:34Z"
    ],
    "Derrick Henry": [
     "Active",
@@ -488,10 +484,6 @@
    "Dillon Bell": [
     "Active",
     "2026-12-01T20:51Z"
-   ],
-   "Dillon Gabriel": [
-    "Active",
-    "2026-11-30T23:44Z"
    ],
    "Dohnte Meyers": [
     "Active",
@@ -681,10 +673,6 @@
     "Active",
     "2026-11-29T00:49Z"
    ],
-   "Jack Strand": [
-    "Active",
-    "2026-12-04T23:38Z"
-   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-02T03:06Z"
@@ -728,10 +716,6 @@
    "Jakobi Meyers": [
     "Active",
     "2026-12-04T21:36Z"
-   ],
-   "Jaleel McLaughlin": [
-    "Active",
-    "2026-12-01T01:00Z"
    ],
    "Jalen Hurts": [
     "Injured Reserve",
@@ -845,10 +829,6 @@
     "Active",
     "2026-12-04T21:37Z"
    ],
-   "Jimmy Horn Jr.": [
-    "Active",
-    "2026-12-05T19:47Z"
-   ],
    "Joe Burrow": [
     "Questionable",
     "2026-12-06T13:45Z"
@@ -950,8 +930,8 @@
     "2026-11-30T00:51Z"
    ],
    "Justin Herbert": [
-    "Questionable",
-    "2026-12-05T17:51Z"
+    "Active",
+    "2026-12-06T16:34Z"
    ],
    "Justin Jefferson": [
     "Active",
@@ -1055,7 +1035,7 @@
    ],
    "Kimani Vidal": [
     "Out",
-    "2026-12-04T21:48Z"
+    "2026-12-06T16:34Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1127,15 +1107,15 @@
    ],
    "Malachi Corley": [
     "Out",
-    "2026-12-05T00:33Z"
+    "2026-12-06T16:33Z"
    ],
    "Malik Davis": [
     "Injured Reserve",
     "2026-12-05T00:34Z"
    ],
    "Malik Nabers": [
-    "Questionable",
-    "2026-12-06T12:34Z"
+    "Active",
+    "2026-12-06T16:33Z"
    ],
    "Malik Washington": [
     "Injured Reserve",
@@ -1429,10 +1409,6 @@
     "Active",
     "2026-11-30T16:21Z"
    ],
-   "Shedeur Sanders": [
-    "Active",
-    "2026-11-30T19:09Z"
-   ],
    "Simi Fehoko": [
     "Active",
     "2026-11-30T02:29Z"
@@ -1526,8 +1502,8 @@
     "2026-12-01T02:37Z"
    ],
    "Tre' Harris": [
-    "Questionable",
-    "2026-12-04T21:50Z"
+    "Active",
+    "2026-12-06T16:34Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
@@ -1675,10 +1651,40 @@
    ]
   },
   "injuries_gone": {
+   "Cam Ward": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-11-29T23:07Z"
+   ],
+   "Dillon Gabriel": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-11-30T23:44Z"
+   ],
    "Easton Stick": [
     "Active",
     "2026-12-06T16:36Z",
     "2026-12-01T12:33Z"
+   ],
+   "Jack Strand": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-12-04T23:38Z"
+   ],
+   "Jaleel McLaughlin": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-12-01T01:00Z"
+   ],
+   "Jimmy Horn Jr.": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-12-05T19:47Z"
+   ],
+   "Shedeur Sanders": [
+    "Active",
+    "2026-12-06T16:38Z",
+    "2026-11-30T19:09Z"
    ],
    "Taylen Green": [
     "Active",
