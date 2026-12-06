@@ -109,6 +109,10 @@
     "Active",
     "2026-12-02T02:03Z"
    ],
+   "Beaux Collins": [
+    "Questionable",
+    "2026-12-06T19:12Z"
+   ],
    "Ben Sinnott": [
     "Active",
     "2026-12-02T02:51Z"
@@ -483,7 +487,7 @@
    ],
    "Drake London": [
     "Active",
-    "2026-12-06T18:43Z"
+    "2026-12-06T18:57Z"
    ],
    "Drake Maye": [
     "Out",
@@ -1020,10 +1024,6 @@
    "Kyle Monangai": [
     "Active",
     "2026-11-26T23:33Z"
-   ],
-   "Kyle Pitts Sr.": [
-    "Active",
-    "2026-11-29T22:30Z"
    ],
    "Kyle Williams": [
     "Active",
@@ -1673,6 +1673,11 @@
     "Active",
     "2026-12-06T16:38Z",
     "2026-12-05T19:47Z"
+   ],
+   "Kyle Pitts Sr.": [
+    "Active",
+    "2026-12-06T19:14Z",
+    "2026-11-29T22:30Z"
    ],
    "MarShawn Lloyd": [
     "Active",
