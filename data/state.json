@@ -49,10 +49,6 @@
     "Active",
     "2026-11-26T23:01Z"
    ],
-   "Andre Szmyt": [
-    "Active",
-    "2026-12-01T02:05Z"
-   ],
    "Andrei Iosivas": [
     "Active",
     "2026-11-29T23:37Z"
@@ -1090,8 +1086,8 @@
     "2026-12-01T02:21Z"
    ],
    "Matthew Golden": [
-    "Active",
-    "2026-12-06T16:57Z"
+    "Questionable",
+    "2026-12-06T20:50Z"
    ],
    "Matthew Stafford": [
     "Questionable",
@@ -1216,6 +1212,10 @@
    "Qadir Ismail": [
     "Active",
     "2026-12-06T00:48Z"
+   ],
+   "Quinshon Judkins": [
+    "Questionable",
+    "2026-12-06T20:50Z"
    ],
    "Quintin Morris": [
     "Active",
@@ -1539,6 +1539,11 @@
    ]
   },
   "injuries_gone": {
+   "Andre Szmyt": [
+    "Active",
+    "2026-12-06T20:52Z",
+    "2026-12-01T02:05Z"
+   ],
    "Bijan Robinson": [
     "Active",
     "2026-12-06T16:43Z",
