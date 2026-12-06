@@ -253,6 +253,10 @@
     "Active",
     "2026-11-29T01:02Z"
    ],
+   "Case Keenum": [
+    "Active",
+    "2026-11-30T16:11Z"
+   ],
    "CeeDee Lamb": [
     "Active",
     "2026-11-27T02:16Z"
@@ -297,10 +301,6 @@
     "Active",
     "2026-11-29T01:48Z"
    ],
-   "Chris Brooks": [
-    "Active",
-    "2026-11-26T15:44Z"
-   ],
    "Chris Godwin Jr.": [
     "Active",
     "2026-12-01T05:30Z"
@@ -314,8 +314,8 @@
     "2026-12-04T22:01Z"
    ],
    "Christian Watson": [
-    "Questionable",
-    "2026-12-05T17:48Z"
+    "Active",
+    "2026-12-06T16:42Z"
    ],
    "Cody White": [
     "Active",
@@ -397,6 +397,10 @@
     "Active",
     "2026-11-26T01:44Z"
    ],
+   "Darnell Mooney": [
+    "Active",
+    "2026-12-01T03:04Z"
+   ],
    "Darnell Washington": [
     "Active",
     "2026-11-28T21:50Z"
@@ -431,7 +435,7 @@
    ],
    "Deebo Samuel Sr.": [
     "Out",
-    "2026-12-04T21:12Z"
+    "2026-12-06T16:41Z"
    ],
    "Deion Burks": [
     "Active",
@@ -846,8 +850,8 @@
     "2026-12-06T11:37Z"
    ],
    "Jonnu Smith": [
-    "Questionable",
-    "2026-12-05T01:19Z"
+    "Active",
+    "2026-12-06T16:44Z"
    ],
    "Jordan Addison": [
     "Questionable",
@@ -1078,8 +1082,8 @@
     "2026-11-26T23:42Z"
    ],
    "Mac Jones": [
-    "Questionable",
-    "2026-12-05T01:54Z"
+    "Active",
+    "2026-12-06T16:43Z"
    ],
    "Mack Hollins": [
     "Active",
@@ -1104,10 +1108,6 @@
    "Malik Willis": [
     "Injured Reserve",
     "2026-12-04T16:34Z"
-   ],
-   "MarShawn Lloyd": [
-    "Active",
-    "2026-11-26T15:16Z"
    ],
    "Marcus Mariota": [
     "Active",
@@ -1175,7 +1175,7 @@
    ],
    "Mike Evans": [
     "Active",
-    "2026-12-06T16:34Z"
+    "2026-12-06T16:38Z"
    ],
    "Mike Gesicki": [
     "Active",
@@ -1365,10 +1365,6 @@
     "Active",
     "2026-12-04T21:08Z"
    ],
-   "Savion Williams": [
-    "Active",
-    "2026-11-26T15:56Z"
-   ],
    "Sean Clifford": [
     "Active",
     "2026-12-05T21:59Z"
@@ -1452,6 +1448,10 @@
    "Theo Wease Jr.": [
     "Active",
     "2026-12-06T00:26Z"
+   ],
+   "Thomas Fidone II": [
+    "Active",
+    "2026-12-01T04:00Z"
    ],
    "Tommy Tremble": [
     "Active",
@@ -1633,15 +1633,10 @@
     "2026-12-06T16:38Z",
     "2026-11-29T23:07Z"
    ],
-   "Case Keenum": [
+   "Chris Brooks": [
     "Active",
-    "2026-12-06T16:49Z",
-    "2026-11-30T16:11Z"
-   ],
-   "Darnell Mooney": [
-    "Active",
-    "2026-12-06T16:51Z",
-    "2026-12-01T03:04Z"
+    "2026-12-06T16:52Z",
+    "2026-11-26T15:44Z"
    ],
    "Dillon Gabriel": [
     "Active",
@@ -1678,10 +1673,20 @@
     "2026-12-06T16:38Z",
     "2026-12-05T19:47Z"
    ],
+   "MarShawn Lloyd": [
+    "Active",
+    "2026-12-06T16:52Z",
+    "2026-11-26T15:16Z"
+   ],
    "Robert Henry Jr.": [
     "Active",
     "2026-12-06T16:44Z",
     "2026-11-30T16:40Z"
+   ],
+   "Savion Williams": [
+    "Active",
+    "2026-12-06T16:52Z",
+    "2026-11-26T15:56Z"
    ],
    "Shedeur Sanders": [
     "Active",
@@ -1692,11 +1697,6 @@
     "Active",
     "2026-12-06T16:35Z",
     "2026-11-30T16:13Z"
-   ],
-   "Thomas Fidone II": [
-    "Active",
-    "2026-12-06T16:51Z",
-    "2026-12-01T04:00Z"
    ]
   },
   "news": [
