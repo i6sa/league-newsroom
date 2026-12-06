@@ -33,10 +33,6 @@
     "Active",
     "2026-11-30T04:22Z"
    ],
-   "Amar Johnson": [
-    "Active",
-    "2026-12-06T00:30Z"
-   ],
    "Ameer Abdullah": [
     "Active",
     "2026-12-05T00:23Z"
@@ -1675,6 +1671,11 @@
    ]
   },
   "injuries_gone": {
+   "Amar Johnson": [
+    "Active",
+    "2026-12-06T00:46Z",
+    "2026-12-06T00:30Z"
+   ],
    "DJ Uiagalelei": [
     "Active",
     "2026-12-06T00:33Z",
