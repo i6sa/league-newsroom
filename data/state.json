@@ -277,10 +277,6 @@
     "Active",
     "2026-12-02T01:55Z"
    ],
-   "Chig Okonkwo": [
-    "Active",
-    "2026-12-06T22:01Z"
-   ],
    "Chimere Dike": [
     "Injured Reserve",
     "2026-12-05T21:15Z"
@@ -489,6 +485,10 @@
     "Active",
     "2026-12-01T03:23Z"
    ],
+   "Drew Stevens": [
+    "Active",
+    "2026-12-01T01:55Z"
+   ],
    "Dyami Brown": [
     "Active",
     "2026-12-05T21:28Z"
@@ -611,7 +611,7 @@
    ],
    "Ja'Marr Chase": [
     "Active",
-    "2026-11-29T23:21Z"
+    "2026-12-06T21:57Z"
    ],
    "Jack Bech": [
     "Active",
@@ -1574,6 +1574,11 @@
     "2026-12-06T21:45Z",
     "2026-12-01T03:47Z"
    ],
+   "Chig Okonkwo": [
+    "Active",
+    "2026-12-06T22:13Z",
+    "2026-12-06T22:01Z"
+   ],
    "Chris Bell": [
     "Active",
     "2026-12-06T20:04Z",
@@ -1608,11 +1613,6 @@
     "Active",
     "2026-12-06T16:44Z",
     "2026-11-30T23:44Z"
-   ],
-   "Drew Stevens": [
-    "Active",
-    "2026-12-06T22:07Z",
-    "2026-12-01T01:55Z"
    ],
    "Dylan Sampson": [
     "Active",
