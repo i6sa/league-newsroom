@@ -345,10 +345,6 @@
     "Active",
     "2026-12-05T01:49Z"
    ],
-   "Cole Payton": [
-    "Active",
-    "2026-12-07T16:44Z"
-   ],
    "Colston Loveland": [
     "Out",
     "2026-12-07T16:10Z"
@@ -1489,10 +1485,6 @@
     "Active",
     "2026-12-02T01:48Z"
    ],
-   "Theo Johnson": [
-    "Active",
-    "2026-12-07T16:43Z"
-   ],
    "Theo Wease Jr.": [
     "Active",
     "2026-12-06T00:26Z"
@@ -1683,6 +1675,11 @@
    ]
   },
   "injuries_gone": {
+   "Cole Payton": [
+    "Active",
+    "2026-12-07T16:51Z",
+    "2026-12-07T16:44Z"
+   ],
    "Emari Demercado": [
     "Active",
     "2026-12-07T05:04Z",
@@ -1697,6 +1694,11 @@
     "Active",
     "2026-12-07T05:08Z",
     "2026-11-28T21:54Z"
+   ],
+   "Theo Johnson": [
+    "Active",
+    "2026-12-07T16:51Z",
+    "2026-12-07T16:43Z"
    ],
    "Zach Charbonnet": [
     "Active",
