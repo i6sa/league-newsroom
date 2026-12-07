@@ -309,10 +309,6 @@
     "Active",
     "2026-12-07T04:00Z"
    ],
-   "Chris Boswell": [
-    "Active",
-    "2026-11-29T01:48Z"
-   ],
    "Chris Godwin Jr.": [
     "Active",
     "2026-12-07T00:03Z"
@@ -616,6 +612,10 @@
    "George Pickens": [
     "Active",
     "2026-11-27T02:20Z"
+   ],
+   "Germie Bernard": [
+    "Active",
+    "2026-12-07T17:05Z"
    ],
    "Grant Calcaterra": [
     "Active",
@@ -1703,6 +1703,11 @@
    ]
   },
   "injuries_gone": {
+   "Chris Boswell": [
+    "Active",
+    "2026-12-07T17:12Z",
+    "2026-11-29T01:48Z"
+   ],
    "Marlin Klein": [
     "Active",
     "2026-12-07T05:17Z",
