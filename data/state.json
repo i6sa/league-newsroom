@@ -133,6 +133,10 @@
     "Active",
     "2026-12-04T04:29Z"
    ],
+   "Bo Melton": [
+    "Active",
+    "2026-12-06T23:51Z"
+   ],
    "Bo Nix": [
     "Active",
     "2026-11-27T23:31Z"
@@ -469,10 +473,6 @@
     "Out",
     "2026-12-06T20:00Z"
    ],
-   "Drew Allar": [
-    "Active",
-    "2026-11-30T16:34Z"
-   ],
    "Drew Lock": [
     "Injured Reserve",
     "2026-12-04T19:38Z"
@@ -496,10 +496,6 @@
    "Efton Chism III": [
     "Active",
     "2026-12-01T05:21Z"
-   ],
-   "Eli Heidenreich": [
-    "Active",
-    "2026-11-30T16:34Z"
    ],
    "Eli Stowers": [
     "Active",
@@ -905,10 +901,6 @@
     "Out",
     "2026-12-04T23:55Z"
    ],
-   "Kaden Wetjen": [
-    "Active",
-    "2026-11-30T16:34Z"
-   ],
    "Kalif Raymond": [
     "Active",
     "2026-11-27T01:35Z"
@@ -920,10 +912,6 @@
    "Ke'Shawn Williams": [
     "Active",
     "2026-12-01T21:22Z"
-   ],
-   "KeAndre Lambert-Smith": [
-    "Active",
-    "2026-12-01T02:46Z"
    ],
    "Keaton Mitchell": [
     "Active",
@@ -1205,6 +1193,10 @@
     "Active",
     "2026-12-06T00:48Z"
    ],
+   "Quentin Johnston": [
+    "Active",
+    "2026-12-06T23:59Z"
+   ],
    "Quinshon Judkins": [
     "Active",
     "2026-12-06T21:07Z"
@@ -1309,6 +1301,10 @@
     "Active",
     "2026-11-30T16:21Z"
    ],
+   "Shedeur Sanders": [
+    "Active",
+    "2026-12-06T23:48Z"
+   ],
    "Sione Vaki": [
     "Active",
     "2026-11-27T01:46Z"
@@ -1405,10 +1401,6 @@
     "Active",
     "2026-12-06T23:27Z"
    ],
-   "Trey Smack": [
-    "Active",
-    "2026-11-26T16:23Z"
-   ],
    "Treylon Burks": [
     "Active",
     "2026-12-06T21:57Z"
@@ -1424,10 +1416,6 @@
    "Ty Johnson": [
     "Active",
     "2026-11-27T22:54Z"
-   ],
-   "Tylan Wallace": [
-    "Active",
-    "2026-12-01T03:39Z"
    ],
    "Tyler Allgeier": [
     "Active",
@@ -1552,11 +1540,6 @@
     "2026-12-06T20:59Z",
     "2026-12-01T02:05Z"
    ],
-   "Bo Melton": [
-    "Active",
-    "2026-12-06T18:35Z",
-    "2026-11-26T16:08Z"
-   ],
    "Bryce Young": [
     "Active",
     "2026-12-06T20:19Z",
@@ -1622,6 +1605,11 @@
     "2026-12-06T16:44Z",
     "2026-11-30T23:44Z"
    ],
+   "Drew Allar": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-11-30T16:34Z"
+   ],
    "Drew Stevens": [
     "Active",
     "2026-12-06T22:14Z",
@@ -1636,6 +1624,11 @@
     "Active",
     "2026-12-06T18:22Z",
     "2026-12-01T02:08Z"
+   ],
+   "Eli Heidenreich": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-11-30T16:34Z"
    ],
    "Gunnar Helm": [
     "Active",
@@ -1687,6 +1680,11 @@
     "2026-12-06T23:29Z",
     "2026-11-29T21:36Z"
    ],
+   "Kaden Wetjen": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-11-30T16:34Z"
+   ],
    "Kaelon Black": [
     "Active",
     "2026-12-06T22:08Z",
@@ -1696,6 +1694,11 @@
     "Active",
     "2026-12-06T23:38Z",
     "2026-12-01T04:34Z"
+   ],
+   "KeAndre Lambert-Smith": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-12-01T02:46Z"
    ],
    "Keon Coleman": [
     "Active",
@@ -1762,11 +1765,6 @@
     "2026-12-06T16:52Z",
     "2026-11-26T15:56Z"
    ],
-   "Shedeur Sanders": [
-    "Active",
-    "2026-12-07T00:03Z",
-    "2026-12-06T23:48Z"
-   ],
    "Simi Fehoko": [
     "Active",
     "2026-12-06T19:51Z",
@@ -1791,6 +1789,16 @@
     "Active",
     "2026-12-06T16:54Z",
     "2026-12-01T04:00Z"
+   ],
+   "Trey Smack": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-11-26T16:23Z"
+   ],
+   "Tylan Wallace": [
+    "Active",
+    "2026-12-07T00:06Z",
+    "2026-12-01T03:39Z"
    ]
   },
   "news": [
