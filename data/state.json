@@ -921,10 +921,6 @@
     "Active",
     "2026-12-06T23:58Z"
    ],
-   "Ka'imi Fairbairn": [
-    "Active",
-    "2026-12-01T01:32Z"
-   ],
    "KaVontae Turpin": [
     "Out",
     "2026-12-04T23:55Z"
@@ -1156,6 +1152,10 @@
    "Nick Mullens": [
     "Active",
     "2026-12-02T19:52Z"
+   ],
+   "Nico Collins": [
+    "Active",
+    "2026-12-07T04:18Z"
    ],
    "Nikko Remigio": [
     "Out",
@@ -1734,6 +1734,11 @@
     "2026-12-06T22:53Z",
     "2026-12-01T05:27Z"
    ],
+   "Ka'imi Fairbairn": [
+    "Active",
+    "2026-12-07T04:34Z",
+    "2026-12-01T01:32Z"
+   ],
    "Kaden Wetjen": [
     "Active",
     "2026-12-07T00:06Z",
@@ -1808,11 +1813,6 @@
     "Active",
     "2026-12-06T22:23Z",
     "2026-11-30T16:26Z"
-   ],
-   "Nico Collins": [
-    "Active",
-    "2026-12-07T04:33Z",
-    "2026-12-07T04:18Z"
    ],
    "Olamide Zaccheaus": [
     "Active",
