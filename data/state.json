@@ -325,10 +325,6 @@
     "Active",
     "2026-12-05T22:04Z"
    ],
-   "Corey Kiner": [
-    "Active",
-    "2026-12-01T02:54Z"
-   ],
    "Courtland Sutton": [
     "Active",
     "2026-11-27T23:31Z"
@@ -905,10 +901,6 @@
     "Out",
     "2026-12-04T23:55Z"
    ],
-   "Kalif Raymond": [
-    "Active",
-    "2026-11-27T01:35Z"
-   ],
    "Kayshon Boutte": [
     "Out",
     "2026-12-06T23:56Z"
@@ -1016,6 +1008,10 @@
    "Luke Schoonmaker": [
     "Active",
     "2026-11-28T05:17Z"
+   ],
+   "Luther Burden III": [
+    "Active",
+    "2026-12-07T01:15Z"
    ],
    "Mac Jones": [
     "Active",
@@ -1373,6 +1369,10 @@
     "Active",
     "2026-12-06T00:26Z"
    ],
+   "Tommy DeVito": [
+    "Active",
+    "2026-12-07T01:19Z"
+   ],
    "Tommy Tremble": [
     "Active",
     "2026-12-04T17:49Z"
@@ -1611,6 +1611,11 @@
     "2026-12-06T19:39Z",
     "2026-11-30T16:33Z"
    ],
+   "Corey Kiner": [
+    "Active",
+    "2026-12-07T01:24Z",
+    "2026-12-01T02:54Z"
+   ],
    "Dallen Bentley": [
     "Active",
     "2026-12-06T19:36Z",
@@ -1711,6 +1716,11 @@
     "2026-12-06T22:08Z",
     "2026-12-01T03:31Z"
    ],
+   "Kalif Raymond": [
+    "Active",
+    "2026-12-07T01:24Z",
+    "2026-11-27T01:35Z"
+   ],
    "Kaytron Allen": [
     "Active",
     "2026-12-06T23:38Z",
@@ -1735,11 +1745,6 @@
     "Active",
     "2026-12-06T19:36Z",
     "2026-11-30T16:16Z"
-   ],
-   "Luther Burden III": [
-    "Active",
-    "2026-12-06T23:23Z",
-    "2026-11-26T23:42Z"
    ],
    "MarShawn Lloyd": [
     "Active",
