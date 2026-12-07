@@ -403,7 +403,7 @@
    ],
    "David Montgomery": [
     "Active",
-    "2026-12-04T22:25Z"
+    "2026-12-07T04:22Z"
    ],
    "David Njoku": [
     "Active",
@@ -921,10 +921,6 @@
     "Active",
     "2026-12-06T23:58Z"
    ],
-   "Ka'imi Fairbairn": [
-    "Active",
-    "2026-12-01T01:32Z"
-   ],
    "KaVontae Turpin": [
     "Out",
     "2026-12-04T23:55Z"
@@ -1156,6 +1152,10 @@
    "Nick Mullens": [
     "Active",
     "2026-12-02T19:52Z"
+   ],
+   "Nico Collins": [
+    "Active",
+    "2026-12-07T04:18Z"
    ],
    "Nikko Remigio": [
     "Out",
@@ -1733,6 +1733,11 @@
     "Active",
     "2026-12-06T22:53Z",
     "2026-12-01T05:27Z"
+   ],
+   "Ka'imi Fairbairn": [
+    "Active",
+    "2026-12-07T04:32Z",
+    "2026-12-01T01:32Z"
    ],
    "Kaden Wetjen": [
     "Active",
