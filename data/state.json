@@ -333,10 +333,6 @@
     "Active",
     "2026-12-07T01:23Z"
    ],
-   "Cody White": [
-    "Active",
-    "2026-12-01T00:44Z"
-   ],
    "Colbie Young": [
     "Active",
     "2026-12-01T02:30Z"
@@ -911,7 +907,7 @@
    ],
    "Jordan Addison": [
     "Questionable",
-    "2026-12-07T01:54Z"
+    "2026-12-07T23:22Z"
    ],
    "Jordan Love": [
     "Active",
@@ -1665,10 +1661,6 @@
     "Out",
     "2026-12-01T12:37Z"
    ],
-   "Will Reichard": [
-    "Active",
-    "2026-12-01T02:04Z"
-   ],
    "Will Shipley": [
     "Active",
     "2026-12-07T17:53Z"
@@ -1724,6 +1716,11 @@
     "2026-12-07T17:12Z",
     "2026-11-29T01:48Z"
    ],
+   "Cody White": [
+    "Active",
+    "2026-12-07T23:36Z",
+    "2026-12-01T00:44Z"
+   ],
    "Devin Singletary": [
     "Active",
     "2026-12-07T22:25Z",
@@ -1748,6 +1745,11 @@
     "Active",
     "2026-12-07T17:29Z",
     "2026-12-02T02:32Z"
+   ],
+   "Will Reichard": [
+    "Active",
+    "2026-12-07T23:36Z",
+    "2026-12-01T02:04Z"
    ],
    "Zach Charbonnet": [
     "Active",
