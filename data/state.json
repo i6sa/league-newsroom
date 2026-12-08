@@ -177,10 +177,6 @@
     "Active",
     "2026-12-06T21:52Z"
    ],
-   "Brock Wright": [
-    "Active",
-    "2026-11-28T04:41Z"
-   ],
    "Bryce Lance": [
     "Active",
     "2026-12-02T02:24Z"
@@ -469,6 +465,10 @@
     "Injured Reserve",
     "2026-12-02T19:36Z"
    ],
+   "DeAndre Carter": [
+    "Active",
+    "2026-12-08T17:26Z"
+   ],
    "DeMario Douglas": [
     "Questionable",
     "2026-12-07T23:54Z"
@@ -752,10 +752,6 @@
    "Jacob Cowing": [
     "Active",
     "2026-12-02T03:06Z"
-   ],
-   "Jacob Saylors": [
-    "Active",
-    "2026-11-28T04:35Z"
    ],
    "Jacoby Brissett": [
     "Active",
@@ -1553,6 +1549,10 @@
     "Active",
     "2026-12-08T03:47Z"
    ],
+   "Tay Martin": [
+    "Active",
+    "2026-12-08T17:17Z"
+   ],
    "Taylen Green": [
     "Active",
     "2026-12-07T16:13Z"
@@ -1775,6 +1775,16 @@
    ]
   },
   "injuries_gone": {
+   "Brock Wright": [
+    "Active",
+    "2026-12-08T17:35Z",
+    "2026-11-28T04:41Z"
+   ],
+   "Jacob Saylors": [
+    "Active",
+    "2026-12-08T17:35Z",
+    "2026-11-28T04:35Z"
+   ],
    "Jalen Milroe": [
     "Active",
     "2026-12-08T05:44Z",
