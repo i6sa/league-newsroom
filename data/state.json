@@ -5,6 +5,10 @@
     "Injured Reserve",
     "2026-12-03T15:32Z"
    ],
+   "AJ Barner": [
+    "Active",
+    "2026-11-30T05:26Z"
+   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-07T01:35Z"
@@ -136,10 +140,6 @@
    "Braelon Allen": [
     "Active",
     "2026-11-29T23:03Z"
-   ],
-   "Brandon Aubrey": [
-    "Active",
-    "2026-11-27T02:39Z"
    ],
    "Brandon McManus": [
     "Active",
@@ -276,6 +276,10 @@
    "Case Keenum": [
     "Active",
     "2026-12-07T16:10Z"
+   ],
+   "CeeDee Lamb": [
+    "Active",
+    "2026-12-08T04:46Z"
    ],
    "Chad Ryland": [
     "Active",
@@ -832,10 +836,6 @@
    "Jason Sanders": [
     "Active",
     "2026-12-01T01:54Z"
-   ],
-   "Jaxon Smith-Njigba": [
-    "Active",
-    "2026-12-08T04:39Z"
    ],
    "Jaxson Dart": [
     "Injured Reserve",
@@ -1735,11 +1735,6 @@
    ]
   },
   "injuries_gone": {
-   "AJ Barner": [
-    "Active",
-    "2026-12-08T04:47Z",
-    "2026-11-30T05:26Z"
-   ],
    "AJ Dillon": [
     "Active",
     "2026-12-08T00:44Z",
@@ -1755,10 +1750,10 @@
     "2026-12-08T04:06Z",
     "2026-12-01T04:39Z"
    ],
-   "CeeDee Lamb": [
+   "Brandon Aubrey": [
     "Active",
-    "2026-12-08T00:29Z",
-    "2026-11-27T02:16Z"
+    "2026-12-08T04:50Z",
+    "2026-11-27T02:39Z"
    ],
    "Cody White": [
     "Active",
@@ -1814,6 +1809,11 @@
     "Active",
     "2026-12-08T00:29Z",
     "2026-11-27T02:13Z"
+   ],
+   "Jaxon Smith-Njigba": [
+    "Active",
+    "2026-12-08T04:50Z",
+    "2026-12-08T04:39Z"
    ],
    "Jeremy Ruckert": [
     "Active",
