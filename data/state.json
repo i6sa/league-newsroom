@@ -9,10 +9,6 @@
     "Active",
     "2026-11-30T05:26Z"
    ],
-   "AJ Dillon": [
-    "Active",
-    "2026-12-06T01:21Z"
-   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-07T01:35Z"
@@ -36,10 +32,6 @@
    "Alvin Kamara": [
     "Active",
     "2026-11-30T04:22Z"
-   ],
-   "Amar Johnson": [
-    "Active",
-    "2026-12-06T00:30Z"
    ],
    "Ameer Abdullah": [
     "Active",
@@ -609,6 +601,10 @@
     "Active",
     "2026-12-07T17:05Z"
    ],
+   "Grant Calcaterra": [
+    "Active",
+    "2026-11-30T16:33Z"
+   ],
    "Greg Dulcich": [
     "Active",
     "2026-12-07T17:51Z"
@@ -993,6 +989,10 @@
     "Active",
     "2026-12-01T21:22Z"
    ],
+   "KeAndre Lambert-Smith": [
+    "Active",
+    "2026-12-01T02:46Z"
+   ],
    "Keaton Mitchell": [
     "Active",
     "2026-12-07T16:55Z"
@@ -1293,10 +1293,6 @@
     "Active",
     "2026-11-23T17:31Z"
    ],
-   "Phil Mafah": [
-    "Active",
-    "2026-12-06T01:48Z"
-   ],
    "Quentin Johnston": [
     "Active",
     "2026-12-06T23:59Z"
@@ -1396,6 +1392,10 @@
    "Saquon Barkley": [
     "Active",
     "2026-12-07T01:37Z"
+   ],
+   "Sean Clifford": [
+    "Active",
+    "2026-12-05T21:59Z"
    ],
    "Sean Tucker": [
     "Active",
@@ -1675,6 +1675,16 @@
    ]
   },
   "injuries_gone": {
+   "AJ Dillon": [
+    "Active",
+    "2026-12-08T00:36Z",
+    "2026-12-06T01:21Z"
+   ],
+   "Amar Johnson": [
+    "Active",
+    "2026-12-08T00:36Z",
+    "2026-12-06T00:30Z"
+   ],
    "CeeDee Lamb": [
     "Active",
     "2026-12-08T00:29Z",
@@ -1705,11 +1715,6 @@
     "2026-12-07T23:59Z",
     "2026-12-01T05:21Z"
    ],
-   "Grant Calcaterra": [
-    "Active",
-    "2026-12-07T20:49Z",
-    "2026-11-30T16:33Z"
-   ],
    "Jalen Tolbert": [
     "Active",
     "2026-12-07T20:42Z",
@@ -1735,11 +1740,6 @@
     "2026-12-08T00:24Z",
     "2026-12-05T19:33Z"
    ],
-   "KeAndre Lambert-Smith": [
-    "Active",
-    "2026-12-08T00:31Z",
-    "2026-12-01T02:46Z"
-   ],
    "LeQuint Allen Jr.": [
     "Active",
     "2026-12-07T17:29Z",
@@ -1750,6 +1750,11 @@
     "2026-12-07T23:58Z",
     "2026-12-02T19:52Z"
    ],
+   "Phil Mafah": [
+    "Active",
+    "2026-12-08T00:36Z",
+    "2026-12-06T01:48Z"
+   ],
    "Phillip Dorsett II": [
     "Active",
     "2026-12-08T00:27Z",
@@ -1759,11 +1764,6 @@
     "Active",
     "2026-12-08T00:29Z",
     "2026-12-06T00:48Z"
-   ],
-   "Sean Clifford": [
-    "Active",
-    "2026-12-08T00:35Z",
-    "2026-12-05T21:59Z"
    ],
    "Will Reichard": [
     "Active",
