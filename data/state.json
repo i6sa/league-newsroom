@@ -157,10 +157,6 @@
     "Active",
     "2026-12-05T01:12Z"
    ],
-   "Brevyn Spann-Ford": [
-    "Active",
-    "2026-11-27T02:44Z"
-   ],
    "Brian Thomas Jr.": [
     "Active",
     "2026-12-06T23:58Z"
@@ -827,11 +823,15 @@
    ],
    "Jason Myers": [
     "Active",
-    "2026-12-01T02:00Z"
+    "2026-12-08T04:58Z"
    ],
    "Jason Sanders": [
     "Active",
     "2026-12-01T01:54Z"
+   ],
+   "Javonte Williams": [
+    "Active",
+    "2026-12-08T04:57Z"
    ],
    "Jaxon Smith-Njigba": [
     "Active",
@@ -1760,6 +1760,11 @@
     "2026-12-08T05:00Z",
     "2026-11-27T02:39Z"
    ],
+   "Brevyn Spann-Ford": [
+    "Active",
+    "2026-12-08T05:12Z",
+    "2026-11-27T02:44Z"
+   ],
    "Cody White": [
     "Active",
     "2026-12-07T23:36Z",
@@ -1809,11 +1814,6 @@
     "Active",
     "2026-12-07T21:31Z",
     "2026-11-28T04:29Z"
-   ],
-   "Javonte Williams": [
-    "Active",
-    "2026-12-08T05:09Z",
-    "2026-12-08T04:57Z"
    ],
    "Jeremy Ruckert": [
     "Active",
