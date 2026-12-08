@@ -37,10 +37,6 @@
     "Active",
     "2026-11-30T04:22Z"
    ],
-   "Amar Johnson": [
-    "Active",
-    "2026-12-06T00:30Z"
-   ],
    "Ameer Abdullah": [
     "Active",
     "2026-12-07T01:11Z"
@@ -993,6 +989,10 @@
     "Active",
     "2026-12-01T21:22Z"
    ],
+   "KeAndre Lambert-Smith": [
+    "Active",
+    "2026-12-01T02:46Z"
+   ],
    "Keaton Mitchell": [
     "Active",
     "2026-12-07T16:55Z"
@@ -1679,6 +1679,11 @@
    ]
   },
   "injuries_gone": {
+   "Amar Johnson": [
+    "Active",
+    "2026-12-08T00:30Z",
+    "2026-12-06T00:30Z"
+   ],
    "CeeDee Lamb": [
     "Active",
     "2026-12-08T00:29Z",
