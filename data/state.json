@@ -137,6 +137,10 @@
     "Active",
     "2026-11-29T23:03Z"
    ],
+   "Brandon Aubrey": [
+    "Active",
+    "2026-12-08T05:05Z"
+   ],
    "Brandon McManus": [
     "Active",
     "2026-12-05T01:56Z"
@@ -156,10 +160,6 @@
    "Brevin Jordan": [
     "Active",
     "2026-12-05T01:12Z"
-   ],
-   "Brevyn Spann-Ford": [
-    "Active",
-    "2026-11-27T02:44Z"
    ],
    "Brian Thomas Jr.": [
     "Active",
@@ -388,6 +388,10 @@
    "DK Metcalf": [
     "Active",
     "2026-12-07T04:50Z"
+   ],
+   "Dak Prescott": [
+    "Active",
+    "2026-12-08T05:06Z"
    ],
    "Dallas Goedert": [
     "Out",
@@ -833,6 +837,10 @@
     "Active",
     "2026-12-01T01:54Z"
    ],
+   "Javonte Williams": [
+    "Active",
+    "2026-12-08T04:57Z"
+   ],
    "Jaxon Smith-Njigba": [
     "Active",
     "2026-12-08T04:39Z"
@@ -1141,10 +1149,6 @@
     "Out",
     "2026-12-07T16:49Z"
    ],
-   "Luke Schoonmaker": [
-    "Active",
-    "2026-11-28T05:17Z"
-   ],
    "Luther Burden III": [
     "Active",
     "2026-12-07T01:15Z"
@@ -1408,10 +1412,6 @@
    "Ryan Fitzgerald": [
     "Active",
     "2026-12-08T02:15Z"
-   ],
-   "Ryan Flournoy": [
-    "Active",
-    "2026-11-28T05:10Z"
    ],
    "Salvon Ahmed": [
     "Active",
@@ -1755,20 +1755,15 @@
     "2026-12-08T04:06Z",
     "2026-12-01T04:39Z"
    ],
-   "Brandon Aubrey": [
+   "Brevyn Spann-Ford": [
     "Active",
-    "2026-12-08T05:00Z",
-    "2026-11-27T02:39Z"
+    "2026-12-08T05:15Z",
+    "2026-11-27T02:44Z"
    ],
    "Cody White": [
     "Active",
     "2026-12-07T23:36Z",
     "2026-12-01T00:44Z"
-   ],
-   "Dak Prescott": [
-    "Active",
-    "2026-12-07T23:59Z",
-    "2026-11-27T02:05Z"
    ],
    "Demarcus Robinson": [
     "Active",
@@ -1810,11 +1805,6 @@
     "2026-12-07T21:31Z",
     "2026-11-28T04:29Z"
    ],
-   "Javonte Williams": [
-    "Active",
-    "2026-12-08T05:13Z",
-    "2026-12-08T04:57Z"
-   ],
    "Jeremy Ruckert": [
     "Active",
     "2026-12-08T01:28Z",
@@ -1855,6 +1845,11 @@
     "2026-12-07T17:29Z",
     "2026-12-02T02:32Z"
    ],
+   "Luke Schoonmaker": [
+    "Active",
+    "2026-12-08T05:15Z",
+    "2026-11-28T05:17Z"
+   ],
    "Nick DeGennaro": [
     "Active",
     "2026-12-08T00:57Z",
@@ -1889,6 +1884,11 @@
     "Active",
     "2026-12-08T05:09Z",
     "2026-11-30T05:30Z"
+   ],
+   "Ryan Flournoy": [
+    "Active",
+    "2026-12-08T05:15Z",
+    "2026-11-28T05:10Z"
    ],
    "Sean Clifford": [
     "Active",
