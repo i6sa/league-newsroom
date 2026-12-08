@@ -9,6 +9,10 @@
     "Active",
     "2026-11-30T05:26Z"
    ],
+   "AJ Dillon": [
+    "Active",
+    "2026-12-06T01:21Z"
+   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-07T01:35Z"
@@ -601,10 +605,6 @@
     "Active",
     "2026-12-07T17:05Z"
    ],
-   "Grant Calcaterra": [
-    "Active",
-    "2026-11-30T16:33Z"
-   ],
    "Greg Dulcich": [
     "Active",
     "2026-12-07T17:51Z"
@@ -923,7 +923,7 @@
    ],
    "Josh Williams": [
     "Active",
-    "2026-12-06T01:05Z"
+    "2026-12-08T00:35Z"
    ],
    "Joshua Palmer": [
     "Injured Reserve",
@@ -1671,11 +1671,6 @@
    ]
   },
   "injuries_gone": {
-   "AJ Dillon": [
-    "Active",
-    "2026-12-08T00:42Z",
-    "2026-12-06T01:21Z"
-   ],
    "Amar Johnson": [
     "Active",
     "2026-12-08T00:42Z",
@@ -1710,6 +1705,11 @@
     "Active",
     "2026-12-07T23:59Z",
     "2026-12-01T05:21Z"
+   ],
+   "Grant Calcaterra": [
+    "Active",
+    "2026-12-08T00:43Z",
+    "2026-11-30T16:33Z"
    ],
    "Jalen Tolbert": [
     "Active",
