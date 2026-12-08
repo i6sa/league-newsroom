@@ -273,10 +273,6 @@
     "Active",
     "2026-12-07T16:10Z"
    ],
-   "CeeDee Lamb": [
-    "Active",
-    "2026-11-27T02:16Z"
-   ],
    "Chad Ryland": [
     "Active",
     "2026-12-01T02:00Z"
@@ -805,10 +801,6 @@
     "Active",
     "2026-12-01T01:54Z"
    ],
-   "Javonte Williams": [
-    "Active",
-    "2026-11-27T02:13Z"
-   ],
    "Jaxson Dart": [
     "Injured Reserve",
     "2026-12-05T00:19Z"
@@ -988,6 +980,10 @@
    "Kaleb Johnson": [
     "Active",
     "2026-12-07T17:13Z"
+   ],
+   "Kalif Raymond": [
+    "Active",
+    "2026-11-27T01:35Z"
    ],
    "Kayshon Boutte": [
     "Out",
@@ -1300,10 +1296,6 @@
    "Phil Mafah": [
     "Active",
     "2026-12-06T01:48Z"
-   ],
-   "Qadir Ismail": [
-    "Active",
-    "2026-12-06T00:48Z"
    ],
    "Quentin Johnston": [
     "Active",
@@ -1687,6 +1679,11 @@
    ]
   },
   "injuries_gone": {
+   "CeeDee Lamb": [
+    "Active",
+    "2026-12-08T00:29Z",
+    "2026-11-27T02:16Z"
+   ],
    "Chris Boswell": [
     "Active",
     "2026-12-07T17:12Z",
@@ -1727,6 +1724,11 @@
     "2026-12-07T21:31Z",
     "2026-11-28T04:29Z"
    ],
+   "Javonte Williams": [
+    "Active",
+    "2026-12-08T00:29Z",
+    "2026-11-27T02:13Z"
+   ],
    "Jerome Ford": [
     "Active",
     "2026-12-08T00:27Z",
@@ -1736,11 +1738,6 @@
     "Active",
     "2026-12-08T00:24Z",
     "2026-12-05T19:33Z"
-   ],
-   "Kalif Raymond": [
-    "Active",
-    "2026-12-08T00:22Z",
-    "2026-11-27T01:35Z"
    ],
    "LeQuint Allen Jr.": [
     "Active",
@@ -1756,6 +1753,11 @@
     "Active",
     "2026-12-08T00:27Z",
     "2026-12-06T01:27Z"
+   ],
+   "Qadir Ismail": [
+    "Active",
+    "2026-12-08T00:29Z",
+    "2026-12-06T00:48Z"
    ],
    "Will Reichard": [
     "Active",
