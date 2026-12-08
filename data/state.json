@@ -853,6 +853,10 @@
     "Questionable",
     "2026-12-08T12:17Z"
    ],
+   "Jarrett Stidham": [
+    "Active",
+    "2026-12-08T17:10Z"
+   ],
    "Jason Myers": [
     "Active",
     "2026-12-08T04:58Z"
@@ -1461,10 +1465,6 @@
     "Active",
     "2026-12-06T19:55Z"
    ],
-   "Sam Howell": [
-    "Active",
-    "2026-12-08T17:03Z"
-   ],
    "Sam LaPorta": [
     "Active",
     "2026-12-06T22:22Z"
@@ -1785,6 +1785,11 @@
     "Active",
     "2026-12-08T05:17Z",
     "2026-11-28T05:17Z"
+   ],
+   "Sam Howell": [
+    "Active",
+    "2026-12-08T17:16Z",
+    "2026-12-08T17:03Z"
    ],
    "Stephen Carlson": [
     "Active",
