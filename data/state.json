@@ -505,6 +505,10 @@
     "Active",
     "2026-12-01T03:23Z"
    ],
+   "Drew Stevens": [
+    "Active",
+    "2026-12-01T01:55Z"
+   ],
    "Dyami Brown": [
     "Active",
     "2026-12-05T21:28Z"
@@ -1229,10 +1233,6 @@
     "Active",
     "2026-12-06T21:55Z"
    ],
-   "Nick DeGennaro": [
-    "Active",
-    "2026-12-06T00:39Z"
-   ],
    "Nico Collins": [
     "Active",
     "2026-12-07T04:18Z"
@@ -1750,6 +1750,11 @@
     "Active",
     "2026-12-07T17:29Z",
     "2026-12-02T02:32Z"
+   ],
+   "Nick DeGennaro": [
+    "Active",
+    "2026-12-08T00:57Z",
+    "2026-12-06T00:39Z"
    ],
    "Nick Mullens": [
     "Active",
