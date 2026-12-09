@@ -145,10 +145,6 @@
     "Active",
     "2026-11-29T23:03Z"
    ],
-   "Brandin Cooks": [
-    "Active",
-    "2026-12-09T20:42Z"
-   ],
    "Brandon Aubrey": [
     "Active",
     "2026-12-08T05:05Z"
@@ -1166,8 +1162,8 @@
     "2026-12-06T23:03Z"
    ],
    "Kyle Pitts Sr.": [
-    "Active",
-    "2026-12-06T22:43Z"
+    "Questionable",
+    "2026-12-09T20:47Z"
    ],
    "Kyle Williams": [
     "Active",
@@ -1831,6 +1827,11 @@
    ]
   },
   "injuries_gone": {
+   "Brandin Cooks": [
+    "Active",
+    "2026-12-09T20:53Z",
+    "2026-12-09T20:42Z"
+   ],
    "Elijah Sarratt": [
     "Active",
     "2026-12-09T20:22Z",
