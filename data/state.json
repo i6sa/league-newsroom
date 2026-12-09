@@ -1,10 +1,6 @@
 {
  "wire": {
   "injuries": {
-   "A.J. Brown": [
-    "Injured Reserve",
-    "2026-12-03T15:32Z"
-   ],
    "AJ Barner": [
     "Active",
     "2026-12-08T05:34Z"
@@ -635,7 +631,7 @@
    ],
    "Gavin Bartholomew": [
     "Active",
-    "2026-12-01T04:43Z"
+    "2026-12-09T02:40Z"
    ],
    "Geno Smith": [
     "Active",
@@ -943,7 +939,7 @@
    ],
    "John Metchie III": [
     "Active",
-    "2026-12-02T01:30Z"
+    "2026-12-09T02:34Z"
    ],
    "Johnny Mundt": [
     "Active",
@@ -1164,6 +1160,10 @@
    "Kyle Pitts Sr.": [
     "Active",
     "2026-12-06T22:43Z"
+   ],
+   "Kyle Williams": [
+    "Active",
+    "2026-12-09T02:34Z"
    ],
    "Kyler Murray": [
     "Active",
@@ -1827,6 +1827,11 @@
    ]
   },
   "injuries_gone": {
+   "A.J. Brown": [
+    "Injured Reserve",
+    "2026-12-09T02:45Z",
+    "2026-12-03T15:32Z"
+   ],
    "Brock Wright": [
     "Active",
     "2026-12-09T01:48Z",
