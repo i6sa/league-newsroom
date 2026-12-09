@@ -451,7 +451,7 @@
    ],
    "Darren Waller": [
     "Questionable",
-    "2026-12-09T19:51Z"
+    "2026-12-09T20:03Z"
    ],
    "Davante Adams": [
     "Injured Reserve",
@@ -628,10 +628,6 @@
    "Evan McPherson": [
     "Active",
     "2026-12-08T01:54Z"
-   ],
-   "Feleipe Franks": [
-    "Active",
-    "2026-12-06T20:08Z"
    ],
    "Fernando Mendoza": [
     "Active",
@@ -1839,6 +1835,11 @@
    ]
   },
   "injuries_gone": {
+   "Feleipe Franks": [
+    "Active",
+    "2026-12-09T20:19Z",
+    "2026-12-06T20:08Z"
+   ],
    "Jalen Royals": [
     "Injured Reserve",
     "2026-12-09T15:58Z",
