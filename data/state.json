@@ -181,10 +181,6 @@
     "Active",
     "2026-12-06T21:52Z"
    ],
-   "Brock Wright": [
-    "Active",
-    "2026-11-28T04:41Z"
-   ],
    "Bryce Lance": [
     "Active",
     "2026-12-02T02:24Z"
@@ -323,7 +319,7 @@
    ],
    "Chris Blair": [
     "Active",
-    "2026-12-08T15:53Z"
+    "2026-12-09T01:39Z"
    ],
    "Chris Boswell": [
     "Active",
@@ -757,9 +753,9 @@
     "Active",
     "2026-12-06T17:17Z"
    ],
-   "Jacob Cowing": [
+   "Jacob Saylors": [
     "Active",
-    "2026-12-02T03:06Z"
+    "2026-12-09T01:32Z"
    ],
    "Jacoby Brissett": [
     "Active",
@@ -960,6 +956,10 @@
    "Jordan Addison": [
     "Active",
     "2026-12-09T00:47Z"
+   ],
+   "Jordan James": [
+    "Active",
+    "2026-12-09T01:32Z"
    ],
    "Jordan Love": [
     "Active",
@@ -1607,7 +1607,7 @@
    ],
    "Tory Horton": [
     "Active",
-    "2026-12-05T15:39Z"
+    "2026-12-09T01:39Z"
    ],
    "Travis Etienne Jr.": [
     "Active",
@@ -1791,20 +1791,20 @@
    ]
   },
   "injuries_gone": {
+   "Brock Wright": [
+    "Active",
+    "2026-12-09T01:48Z",
+    "2026-11-28T04:41Z"
+   ],
    "Dillon Bell": [
     "Active",
     "2026-12-08T20:32Z",
     "2026-12-01T20:51Z"
    ],
-   "Jacob Saylors": [
+   "Jacob Cowing": [
     "Active",
-    "2026-12-09T01:46Z",
-    "2026-12-09T01:32Z"
-   ],
-   "Jordan James": [
-    "Active",
-    "2026-12-09T01:46Z",
-    "2026-12-09T01:32Z"
+    "2026-12-09T01:48Z",
+    "2026-12-02T03:06Z"
    ],
    "Marquez Valdes-Scantling": [
     "Active",
