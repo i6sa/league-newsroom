@@ -145,10 +145,6 @@
     "Active",
     "2026-11-29T23:03Z"
    ],
-   "Brandin Cooks": [
-    "Active",
-    "2026-12-09T20:42Z"
-   ],
    "Brandon Aubrey": [
     "Active",
     "2026-12-08T05:05Z"
@@ -867,7 +863,7 @@
    ],
    "Jared Wayne": [
     "Questionable",
-    "2026-12-08T12:17Z"
+    "2026-12-09T20:54Z"
    ],
    "Jarrett Stidham": [
     "Active",
@@ -1667,7 +1663,7 @@
    ],
    "Tre' Harris": [
     "Questionable",
-    "2026-12-09T20:38Z"
+    "2026-12-09T20:48Z"
    ],
    "Trevor Etienne": [
     "Active",
@@ -1831,6 +1827,11 @@
    ]
   },
   "injuries_gone": {
+   "Brandin Cooks": [
+    "Active",
+    "2026-12-09T21:00Z",
+    "2026-12-09T20:42Z"
+   ],
    "Elijah Sarratt": [
     "Active",
     "2026-12-09T20:22Z",
