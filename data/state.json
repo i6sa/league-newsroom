@@ -1,6 +1,10 @@
 {
  "wire": {
   "injuries": {
+   "A.J. Brown": [
+    "Injured Reserve",
+    "2026-12-03T15:32Z"
+   ],
    "AJ Barner": [
     "Active",
     "2026-12-08T05:34Z"
@@ -1161,10 +1165,6 @@
     "Active",
     "2026-12-06T22:43Z"
    ],
-   "Kyle Williams": [
-    "Active",
-    "2026-12-09T02:34Z"
-   ],
    "Kyler Murray": [
     "Active",
     "2026-12-08T03:56Z"
@@ -1827,11 +1827,6 @@
    ]
   },
   "injuries_gone": {
-   "A.J. Brown": [
-    "Injured Reserve",
-    "2026-12-09T02:45Z",
-    "2026-12-03T15:32Z"
-   ],
    "Brock Wright": [
     "Active",
     "2026-12-09T01:48Z",
@@ -1851,6 +1846,11 @@
     "Active",
     "2026-12-08T20:32Z",
     "2026-12-01T20:51Z"
+   ],
+   "Kyle Williams": [
+    "Active",
+    "2026-12-09T02:49Z",
+    "2026-12-09T02:34Z"
    ],
    "Marquez Valdes-Scantling": [
     "Active",
