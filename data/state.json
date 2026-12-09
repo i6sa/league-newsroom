@@ -365,10 +365,6 @@
     "Active",
     "2026-12-05T01:49Z"
    ],
-   "Cole Payton": [
-    "Active",
-    "2026-12-07T16:44Z"
-   ],
    "Colston Loveland": [
     "Out",
     "2026-12-07T16:10Z"
@@ -592,6 +588,10 @@
    "Elijah Higgins": [
     "Active",
     "2026-12-08T04:23Z"
+   ],
+   "Elijah Moore": [
+    "Questionable",
+    "2026-12-09T21:50Z"
    ],
    "Emanuel Wilson": [
     "Active",
@@ -1517,10 +1517,6 @@
     "Active",
     "2026-12-07T00:32Z"
    ],
-   "Saquon Barkley": [
-    "Active",
-    "2026-12-07T01:37Z"
-   ],
    "Savion Williams": [
     "Active",
     "2026-12-08T04:11Z"
@@ -1580,10 +1576,6 @@
    "Tai Felton": [
     "Active",
     "2026-12-07T04:06Z"
-   ],
-   "Tank Bigsby": [
-    "Injured Reserve",
-    "2026-12-05T21:16Z"
    ],
    "Tank Dell": [
     "Active",
@@ -1824,15 +1816,15 @@
     "2026-12-09T21:53Z",
     "2026-12-05T19:39Z"
    ],
+   "Cole Payton": [
+    "Active",
+    "2026-12-09T21:54Z",
+    "2026-12-07T16:44Z"
+   ],
    "Deshaun Watson": [
     "Injured Reserve",
     "2026-12-09T21:53Z",
     "2026-12-06T15:21Z"
-   ],
-   "Elijah Moore": [
-    "Questionable",
-    "2026-12-09T21:53Z",
-    "2026-12-09T21:50Z"
    ],
    "Elijah Sarratt": [
     "Active",
@@ -1858,6 +1850,16 @@
     "Active",
     "2026-12-09T19:18Z",
     "2026-12-09T17:03Z"
+   ],
+   "Saquon Barkley": [
+    "Active",
+    "2026-12-09T21:54Z",
+    "2026-12-07T01:37Z"
+   ],
+   "Tank Bigsby": [
+    "Injured Reserve",
+    "2026-12-09T21:54Z",
+    "2026-12-05T21:16Z"
    ],
    "Tyler Conklin": [
     "Active",
