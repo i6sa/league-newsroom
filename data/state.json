@@ -921,10 +921,6 @@
     "Questionable",
     "2026-12-09T21:48Z"
    ],
-   "Joe Milton III": [
-    "Active",
-    "2026-12-07T02:48Z"
-   ],
    "Joey Aguilar": [
     "Active",
     "2026-12-06T19:48Z"
@@ -1577,6 +1573,10 @@
     "Active",
     "2026-12-07T04:06Z"
    ],
+   "Tank Bigsby": [
+    "Injured Reserve",
+    "2026-12-09T22:01Z"
+   ],
    "Tank Dell": [
     "Active",
     "2026-12-07T05:09Z"
@@ -1851,15 +1851,15 @@
     "2026-12-09T19:18Z",
     "2026-12-09T17:03Z"
    ],
+   "Joe Milton III": [
+    "Active",
+    "2026-12-09T22:09Z",
+    "2026-12-07T02:48Z"
+   ],
    "Saquon Barkley": [
     "Active",
     "2026-12-09T22:07Z",
     "2026-12-07T01:37Z"
-   ],
-   "Tank Bigsby": [
-    "Injured Reserve",
-    "2026-12-09T22:08Z",
-    "2026-12-09T22:01Z"
    ],
    "Tyler Conklin": [
     "Active",
