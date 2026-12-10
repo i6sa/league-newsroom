@@ -181,6 +181,10 @@
     "Questionable",
     "2026-12-09T21:25Z"
    ],
+   "Brock Purdy": [
+    "Active",
+    "2026-12-06T21:52Z"
+   ],
    "Bryce Lance": [
     "Active",
     "2026-12-09T02:17Z"
@@ -440,10 +444,6 @@
    "Dawson Knox": [
     "Active",
     "2026-12-08T02:37Z"
-   ],
-   "De'Zhaun Stribling": [
-    "Injured Reserve",
-    "2026-12-10T16:34Z"
    ],
    "DeAndre Carter": [
     "Active",
@@ -1767,10 +1767,10 @@
    ]
   },
   "injuries_gone": {
-   "Brock Purdy": [
-    "Active",
-    "2026-12-10T16:39Z",
-    "2026-12-06T21:52Z"
+   "De'Zhaun Stribling": [
+    "Injured Reserve",
+    "2026-12-10T16:40Z",
+    "2026-12-10T16:34Z"
    ]
   },
   "news": [
