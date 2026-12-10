@@ -235,7 +235,7 @@
    ],
    "Cam Skattebo": [
     "Questionable",
-    "2026-12-10T18:47Z"
+    "2026-12-10T21:17Z"
    ],
    "Cam Ward": [
     "Active",
@@ -857,10 +857,6 @@
     "Active",
     "2026-12-08T04:39Z"
    ],
-   "Jaxson Dart": [
-    "Injured Reserve",
-    "2026-12-05T00:19Z"
-   ],
    "Jayden Daniels": [
     "Questionable",
     "2026-12-10T16:13Z"
@@ -1203,7 +1199,7 @@
    ],
    "Malik Nabers": [
     "Questionable",
-    "2026-12-10T18:54Z"
+    "2026-12-10T21:12Z"
    ],
    "Malik Willis": [
     "Injured Reserve",
@@ -1773,6 +1769,11 @@
     "2026-12-10T20:44Z",
     "2026-12-06T21:35Z"
    ],
+   "Jaxson Dart": [
+    "Injured Reserve",
+    "2026-12-10T21:26Z",
+    "2026-12-05T00:19Z"
+   ],
    "Makai Lemon": [
     "Active",
     "2026-12-10T19:44Z",
@@ -1780,7 +1781,6 @@
    ]
   },
   "news": [
-   "50522085",
    "50522640",
    "50522814",
    "50523261",
@@ -2079,7 +2079,8 @@
    "50737985",
    "50743012",
    "50743259",
-   "50744882"
+   "50744882",
+   "50744979"
   ],
   "trades": [
    "2026-08-24:Deion Jones-Zamir White",
