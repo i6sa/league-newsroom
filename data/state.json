@@ -229,10 +229,6 @@
     "Active",
     "2026-12-08T01:39Z"
    ],
-   "Caleb Douglas": [
-    "Active",
-    "2026-12-07T03:54Z"
-   ],
    "Caleb Lohner": [
     "Injured Reserve",
     "2026-12-10T00:06Z"
@@ -316,10 +312,6 @@
    "Chimere Dike": [
     "Injured Reserve",
     "2026-12-05T21:15Z"
-   ],
-   "Chris Bell": [
-    "Active",
-    "2026-12-07T04:00Z"
    ],
    "Chris Blair": [
     "Active",
@@ -1799,10 +1791,20 @@
    ]
   },
   "injuries_gone": {
+   "Caleb Douglas": [
+    "Active",
+    "2026-12-10T02:46Z",
+    "2026-12-07T03:54Z"
+   ],
    "Carsen Ryan": [
     "Active",
     "2026-12-09T21:53Z",
     "2026-12-05T19:39Z"
+   ],
+   "Chris Bell": [
+    "Active",
+    "2026-12-10T02:46Z",
+    "2026-12-07T04:00Z"
    ],
    "Christian McCaffrey": [
     "Active",
