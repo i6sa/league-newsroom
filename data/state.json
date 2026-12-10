@@ -169,10 +169,6 @@
     "Questionable",
     "2026-12-08T12:17Z"
    ],
-   "Brevin Jordan": [
-    "Active",
-    "2026-12-05T01:12Z"
-   ],
    "Brevyn Spann-Ford": [
     "Active",
     "2026-12-09T00:07Z"
@@ -1779,6 +1775,11 @@
    ]
   },
   "injuries_gone": {
+   "Brevin Jordan": [
+    "Active",
+    "2026-12-10T03:25Z",
+    "2026-12-05T01:12Z"
+   ],
    "Caleb Douglas": [
     "Active",
     "2026-12-10T02:46Z",
