@@ -594,7 +594,7 @@
     "2026-11-29T22:51Z"
    ],
    "Gavin Bartholomew": [
-    "Doubtful",
+    "Out",
     "2026-12-11T18:09Z"
    ],
    "Geno Smith": [
@@ -630,7 +630,7 @@
     "2026-12-08T02:26Z"
    ],
    "Harold Fannin Jr.": [
-    "Questionable",
+    "Active",
     "2026-12-10T22:56Z"
    ],
    "Harrison Butker": [
@@ -990,7 +990,7 @@
     "2026-12-07T00:23Z"
    ],
    "KC Concepcion": [
-    "Questionable",
+    "Active",
     "2026-12-10T23:26Z"
    ],
    "Ka'imi Fairbairn": [
@@ -1513,10 +1513,6 @@
     "Active",
     "2026-12-08T17:17Z"
    ],
-   "Taylen Green": [
-    "Active",
-    "2026-12-07T16:13Z"
-   ],
    "Ted Hurst III": [
     "Active",
     "2026-12-07T16:36Z"
@@ -1735,6 +1731,11 @@
     "Active",
     "2026-12-11T20:16Z",
     "2026-12-06T23:48Z"
+   ],
+   "Taylen Green": [
+    "Active",
+    "2026-12-11T20:45Z",
+    "2026-12-07T16:13Z"
    ]
   },
   "news": [
