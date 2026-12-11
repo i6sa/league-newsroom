@@ -866,8 +866,8 @@
     "2026-12-07T22:02Z"
    ],
    "Jerry Jeudy": [
-    "Questionable",
-    "2026-12-09T21:56Z"
+    "Active",
+    "2026-12-11T20:31Z"
    ],
    "Joe Burrow": [
     "Active",
@@ -1158,8 +1158,8 @@
     "2026-12-09T23:04Z"
    ],
    "Malachi Corley": [
-    "Questionable",
-    "2026-12-10T00:34Z"
+    "Active",
+    "2026-12-11T20:31Z"
    ],
    "Malachi Fields": [
     "Active",
@@ -1513,10 +1513,6 @@
     "Active",
     "2026-12-08T17:17Z"
    ],
-   "Taylen Green": [
-    "Active",
-    "2026-12-07T16:13Z"
-   ],
    "Ted Hurst III": [
     "Active",
     "2026-12-07T16:36Z"
@@ -1735,6 +1731,11 @@
     "Active",
     "2026-12-11T20:16Z",
     "2026-12-06T23:48Z"
+   ],
+   "Taylen Green": [
+    "Active",
+    "2026-12-11T20:42Z",
+    "2026-12-07T16:13Z"
    ]
   },
   "news": [
