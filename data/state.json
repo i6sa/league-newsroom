@@ -269,10 +269,6 @@
     "Active",
     "2026-12-08T01:21Z"
    ],
-   "Charlie Jones": [
-    "Out",
-    "2026-12-11T22:20Z"
-   ],
    "Charlie Kolar": [
     "Active",
     "2026-12-09T01:43Z"
@@ -1743,6 +1739,11 @@
    ]
   },
   "injuries_gone": {
+   "Charlie Jones": [
+    "Out",
+    "2026-12-11T22:30Z",
+    "2026-12-11T22:20Z"
+   ],
    "Shedeur Sanders": [
     "Active",
     "2026-12-11T20:16Z",
