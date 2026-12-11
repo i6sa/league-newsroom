@@ -1349,6 +1349,10 @@
     "Active",
     "2026-12-08T02:13Z"
    ],
+   "Raheim Sanders": [
+    "Active",
+    "2026-12-11T20:00Z"
+   ],
    "Rashee Rice": [
     "Active",
     "2026-12-04T04:51Z"
@@ -1452,10 +1456,6 @@
    "Shane Buechele": [
     "Active",
     "2026-11-30T16:21Z"
-   ],
-   "Shedeur Sanders": [
-    "Active",
-    "2026-12-06T23:48Z"
    ],
    "Simi Fehoko": [
     "Active",
@@ -1731,10 +1731,10 @@
    ]
   },
   "injuries_gone": {
-   "Raheim Sanders": [
+   "Shedeur Sanders": [
     "Active",
-    "2026-12-11T20:12Z",
-    "2026-12-11T20:00Z"
+    "2026-12-11T20:13Z",
+    "2026-12-06T23:48Z"
    ]
   },
   "news": [
