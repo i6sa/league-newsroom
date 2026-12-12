@@ -853,10 +853,6 @@
     "Questionable",
     "2026-12-09T00:52Z"
    ],
-   "Jawhar Jordan": [
-    "Active",
-    "2026-12-12T18:01Z"
-   ],
    "Jaxon Smith-Njigba": [
     "Active",
     "2026-12-08T04:39Z"
@@ -1751,6 +1747,11 @@
    ]
   },
   "injuries_gone": {
+   "Jawhar Jordan": [
+    "Active",
+    "2026-12-12T18:16Z",
+    "2026-12-12T18:01Z"
+   ],
    "Marcus Mariota": [
     "Active",
     "2026-12-12T15:50Z",
