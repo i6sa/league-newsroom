@@ -49,10 +49,6 @@
     "Active",
     "2026-12-09T15:42Z"
    ],
-   "Andy Borregales": [
-    "Active",
-    "2026-12-08T00:55Z"
-   ],
    "Andy Dalton": [
     "Active",
     "2026-12-09T17:16Z"
@@ -1169,6 +1165,10 @@
     "Active",
     "2026-12-11T23:07Z"
    ],
+   "Mack Hollins": [
+    "Active",
+    "2026-12-12T01:01Z"
+   ],
    "Malachi Corley": [
     "Active",
     "2026-12-11T22:44Z"
@@ -1735,6 +1735,11 @@
    ]
   },
   "injuries_gone": {
+   "Andy Borregales": [
+    "Active",
+    "2026-12-12T01:06Z",
+    "2026-12-08T00:55Z"
+   ],
    "Charlie Jones": [
     "Out",
     "2026-12-12T00:22Z",
