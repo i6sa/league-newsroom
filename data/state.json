@@ -245,6 +245,10 @@
     "Active",
     "2026-12-08T00:59Z"
    ],
+   "Carlos Washington Jr.": [
+    "Active",
+    "2026-12-12T23:24Z"
+   ],
    "Carnell Tate": [
     "Active",
     "2026-12-06T22:12Z"
@@ -640,10 +644,6 @@
    "Greg Dortch": [
     "Active",
     "2026-12-08T16:07Z"
-   ],
-   "Greg Dulcich": [
-    "Active",
-    "2026-12-07T17:51Z"
    ],
    "Gunnar Helm": [
     "Active",
@@ -1780,6 +1780,11 @@
     "Active",
     "2026-12-12T20:33Z",
     "2026-12-06T23:20Z"
+   ],
+   "Greg Dulcich": [
+    "Active",
+    "2026-12-12T23:40Z",
+    "2026-12-07T17:51Z"
    ],
    "Jacory Croskey-Merritt": [
     "Active",
