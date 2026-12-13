@@ -729,6 +729,10 @@
     "Active",
     "2026-12-08T03:58Z"
    ],
+   "Jack Strand": [
+    "Active",
+    "2026-12-13T15:32Z"
+   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-09T01:44Z"
@@ -792,6 +796,10 @@
    "Jalen Coker": [
     "Active",
     "2026-12-07T03:23Z"
+   ],
+   "Jalen Hurts": [
+    "Injured Reserve",
+    "2026-12-07T22:11Z"
    ],
    "Jalen McMillan": [
     "Active",
@@ -880,10 +888,6 @@
    "Jaylen Wright": [
     "Active",
     "2026-12-10T21:18Z"
-   ],
-   "Jelani Woods": [
-    "Active",
-    "2026-11-30T16:32Z"
    ],
    "Jeremiyah Love": [
     "Injured Reserve",
@@ -981,10 +985,6 @@
     "Active",
     "2026-12-03T16:05Z"
    ],
-   "Josh Kelly": [
-    "Active",
-    "2026-12-12T18:11Z"
-   ],
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-11T22:07Z"
@@ -1055,7 +1055,7 @@
    ],
    "Kayshon Boutte": [
     "Out",
-    "2026-12-11T21:18Z"
+    "2026-12-13T16:33Z"
    ],
    "Kaytron Allen": [
     "Active",
@@ -1313,10 +1313,6 @@
     "Active",
     "2026-12-08T00:02Z"
    ],
-   "Nico Collins": [
-    "Active",
-    "2026-12-07T04:18Z"
-   ],
    "Nikko Remigio": [
     "Active",
     "2026-12-11T23:19Z"
@@ -1328,6 +1324,10 @@
    "Noah Gray": [
     "Active",
     "2026-12-05T02:09Z"
+   ],
+   "Olamide Zaccheaus": [
+    "Active",
+    "2026-12-08T15:45Z"
    ],
    "Ollie Gordon II": [
     "Doubtful",
@@ -1493,10 +1493,6 @@
     "Injured Reserve",
     "2026-12-08T22:37Z"
    ],
-   "Shane Buechele": [
-    "Active",
-    "2026-11-30T16:21Z"
-   ],
    "Simi Fehoko": [
     "Active",
     "2026-12-07T17:21Z"
@@ -1542,8 +1538,8 @@
     "2026-12-13T16:33Z"
    ],
    "Tank Dell": [
-    "Questionable",
-    "2026-12-11T21:17Z"
+    "Active",
+    "2026-12-13T16:33Z"
    ],
    "Tanner Koziol": [
     "Active",
@@ -1765,20 +1761,25 @@
     "2026-12-13T16:17Z",
     "2026-12-05T21:15Z"
    ],
-   "Jack Strand": [
+   "Jelani Woods": [
     "Active",
-    "2026-12-13T16:38Z",
-    "2026-12-13T15:32Z"
+    "2026-12-13T16:39Z",
+    "2026-11-30T16:32Z"
    ],
-   "Jalen Hurts": [
-    "Injured Reserve",
-    "2026-12-13T16:37Z",
-    "2026-12-07T22:11Z"
-   ],
-   "Olamide Zaccheaus": [
+   "Josh Kelly": [
     "Active",
-    "2026-12-13T16:38Z",
-    "2026-12-08T15:45Z"
+    "2026-12-13T16:39Z",
+    "2026-12-12T18:11Z"
+   ],
+   "Nico Collins": [
+    "Active",
+    "2026-12-13T16:39Z",
+    "2026-12-07T04:18Z"
+   ],
+   "Shane Buechele": [
+    "Active",
+    "2026-12-13T16:39Z",
+    "2026-11-30T16:21Z"
    ]
   },
   "news": [
