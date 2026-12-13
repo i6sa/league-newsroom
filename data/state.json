@@ -385,10 +385,6 @@
     "Active",
     "2026-12-08T02:45Z"
    ],
-   "Daniel Carlson": [
-    "Active",
-    "2026-12-08T01:56Z"
-   ],
    "Daniel Jones": [
     "Active",
     "2026-12-12T21:19Z"
@@ -592,10 +588,6 @@
    "Garrett Nussmeier": [
     "Active",
     "2026-12-07T16:26Z"
-   ],
-   "Garrett Wilson": [
-    "Active",
-    "2026-11-29T22:51Z"
    ],
    "Gavin Bartholomew": [
     "Out",
@@ -811,7 +803,7 @@
    ],
    "Jared Wayne": [
     "Out",
-    "2026-12-12T01:13Z"
+    "2026-12-13T16:34Z"
    ],
    "Jarrett Stidham": [
     "Active",
@@ -1073,10 +1065,6 @@
     "Active",
     "2026-12-07T16:09Z"
    ],
-   "Kevin Coleman Jr.": [
-    "Active",
-    "2026-12-08T03:57Z"
-   ],
    "Khalil Herbert": [
     "Active",
     "2026-12-09T01:35Z"
@@ -1298,8 +1286,8 @@
     "2026-12-05T02:09Z"
    ],
    "Ollie Gordon II": [
-    "Doubtful",
-    "2026-12-11T20:35Z"
+    "Out",
+    "2026-12-13T16:39Z"
    ],
    "Omar Cooper Jr.": [
     "Active",
@@ -1745,6 +1733,16 @@
     "2026-12-13T16:17Z",
     "2026-12-05T21:15Z"
    ],
+   "Daniel Carlson": [
+    "Active",
+    "2026-12-13T16:46Z",
+    "2026-12-08T01:56Z"
+   ],
+   "Garrett Wilson": [
+    "Active",
+    "2026-12-13T16:46Z",
+    "2026-11-29T22:51Z"
+   ],
    "Isaiah Bond": [
     "Active",
     "2026-12-13T16:42Z",
@@ -1769,6 +1767,11 @@
     "Active",
     "2026-12-13T16:39Z",
     "2026-12-12T18:11Z"
+   ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-12-13T16:46Z",
+    "2026-12-08T03:57Z"
    ],
    "Nico Collins": [
     "Active",
