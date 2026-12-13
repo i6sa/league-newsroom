@@ -453,10 +453,6 @@
     "Active",
     "2026-12-11T23:48Z"
    ],
-   "Derrick Henry": [
-    "Active",
-    "2026-11-30T00:37Z"
-   ],
    "Deven Thompkins": [
     "Active",
     "2026-12-12T23:50Z"
@@ -573,10 +569,6 @@
     "Active",
     "2026-11-30T05:35Z"
    ],
-   "Garrett Nussmeier": [
-    "Active",
-    "2026-12-07T16:26Z"
-   ],
    "Gavin Bartholomew": [
     "Out",
     "2026-12-12T00:43Z"
@@ -612,10 +604,6 @@
    "Harrison Bryant": [
     "Active",
     "2026-12-12T17:44Z"
-   ],
-   "Harrison Butker": [
-    "Active",
-    "2026-12-07T16:26Z"
    ],
    "Harrison Wallace III": [
     "Active",
@@ -1720,15 +1708,30 @@
     "2026-12-13T16:46Z",
     "2026-12-08T01:56Z"
    ],
+   "Derrick Henry": [
+    "Active",
+    "2026-12-13T16:53Z",
+    "2026-11-30T00:37Z"
+   ],
    "Easton Stick": [
     "Active",
     "2026-12-13T16:51Z",
     "2026-12-06T16:52Z"
    ],
+   "Garrett Nussmeier": [
+    "Active",
+    "2026-12-13T16:53Z",
+    "2026-12-07T16:26Z"
+   ],
    "Garrett Wilson": [
     "Active",
     "2026-12-13T16:46Z",
     "2026-11-29T22:51Z"
+   ],
+   "Harrison Butker": [
+    "Active",
+    "2026-12-13T16:53Z",
+    "2026-12-07T16:26Z"
    ],
    "Isaiah Bond": [
     "Active",
