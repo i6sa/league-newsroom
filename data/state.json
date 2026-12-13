@@ -525,10 +525,6 @@
     "Active",
     "2026-12-06T23:57Z"
    ],
-   "Emmett Johnson": [
-    "Active",
-    "2026-12-04T05:11Z"
-   ],
    "Evan Engram": [
     "Active",
     "2026-12-08T03:21Z"
@@ -1217,6 +1213,10 @@
     "Active",
     "2026-12-07T05:18Z"
    ],
+   "Patrick Mahomes": [
+    "Questionable",
+    "2026-12-13T22:42Z"
+   ],
    "Qadir Ismail": [
     "Active",
     "2026-12-12T20:13Z"
@@ -1663,6 +1663,11 @@
     "2026-12-13T22:24Z",
     "2026-12-10T22:23Z"
    ],
+   "Emmett Johnson": [
+    "Active",
+    "2026-12-13T22:55Z",
+    "2026-12-04T05:11Z"
+   ],
    "Garrett Nussmeier": [
     "Active",
     "2026-12-13T16:53Z",
@@ -1797,11 +1802,6 @@
     "Active",
     "2026-12-13T16:49Z",
     "2026-12-08T15:45Z"
-   ],
-   "Patrick Mahomes": [
-    "Questionable",
-    "2026-12-13T22:52Z",
-    "2026-12-13T22:42Z"
    ],
    "Rashee Rice": [
     "Active",
