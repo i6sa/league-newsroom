@@ -369,10 +369,6 @@
     "Out",
     "2026-12-13T16:32Z"
    ],
-   "Dallen Bentley": [
-    "Active",
-    "2026-12-07T16:17Z"
-   ],
    "Dalton Kincaid": [
     "Active",
     "2026-12-07T01:04Z"
@@ -516,10 +512,6 @@
    "Dylan Sampson": [
     "Active",
     "2026-12-11T18:41Z"
-   ],
-   "Easton Stick": [
-    "Active",
-    "2026-12-06T16:52Z"
    ],
    "Eddy Pineiro": [
     "Active",
@@ -1413,10 +1405,6 @@
     "Active",
     "2026-12-08T05:23Z"
    ],
-   "Sam Ehlinger": [
-    "Active",
-    "2026-12-06T19:55Z"
-   ],
    "Sam Howell": [
     "Active",
     "2026-12-08T17:03Z"
@@ -1733,10 +1721,20 @@
     "2026-12-13T16:17Z",
     "2026-12-05T21:15Z"
    ],
+   "Dallen Bentley": [
+    "Active",
+    "2026-12-13T16:47Z",
+    "2026-12-07T16:17Z"
+   ],
    "Daniel Carlson": [
     "Active",
     "2026-12-13T16:46Z",
     "2026-12-08T01:56Z"
+   ],
+   "Easton Stick": [
+    "Active",
+    "2026-12-13T16:47Z",
+    "2026-12-06T16:52Z"
    ],
    "Garrett Wilson": [
     "Active",
@@ -1782,6 +1780,11 @@
     "Active",
     "2026-12-13T16:45Z",
     "2026-12-08T15:45Z"
+   ],
+   "Sam Ehlinger": [
+    "Active",
+    "2026-12-13T16:47Z",
+    "2026-12-06T19:55Z"
    ],
    "Stefon Diggs": [
     "Active",
