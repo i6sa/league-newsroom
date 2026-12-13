@@ -781,10 +781,6 @@
     "Active",
     "2026-12-07T03:23Z"
    ],
-   "Jalen Hurts": [
-    "Injured Reserve",
-    "2026-12-07T22:11Z"
-   ],
    "Jalen McMillan": [
     "Active",
     "2026-12-07T16:39Z"
@@ -1273,10 +1269,6 @@
     "Active",
     "2026-12-08T04:30Z"
    ],
-   "Mitchell Tinsley": [
-    "Active",
-    "2026-12-08T16:32Z"
-   ],
    "Myles Price": [
     "Out",
     "2026-12-10T23:48Z"
@@ -1757,6 +1749,11 @@
     "2026-12-13T16:42Z",
     "2026-12-08T16:47Z"
    ],
+   "Jalen Hurts": [
+    "Injured Reserve",
+    "2026-12-13T16:44Z",
+    "2026-12-07T22:11Z"
+   ],
    "Jelani Woods": [
     "Active",
     "2026-12-13T16:39Z",
@@ -1766,6 +1763,11 @@
     "Active",
     "2026-12-13T16:39Z",
     "2026-12-12T18:11Z"
+   ],
+   "Mitchell Tinsley": [
+    "Active",
+    "2026-12-13T16:44Z",
+    "2026-12-08T16:32Z"
    ],
    "Nico Collins": [
     "Active",
