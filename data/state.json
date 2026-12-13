@@ -41,10 +41,6 @@
     "Active",
     "2026-12-06T21:43Z"
    ],
-   "Andre Szmyt": [
-    "Active",
-    "2026-12-08T01:48Z"
-   ],
    "Andrei Iosivas": [
     "Active",
     "2026-12-07T01:02Z"
@@ -71,7 +67,7 @@
    ],
    "Antonio Williams": [
     "Out",
-    "2026-12-09T18:08Z"
+    "2026-12-13T16:35Z"
    ],
    "Ashton Dulin": [
     "Active",
@@ -293,10 +289,6 @@
     "Active",
     "2026-12-08T01:27Z"
    ],
-   "Chig Okonkwo": [
-    "Active",
-    "2026-12-06T22:01Z"
-   ],
    "Chris Blair": [
     "Active",
     "2026-12-09T01:39Z"
@@ -418,8 +410,8 @@
     "2026-12-11T21:59Z"
    ],
    "Darren Waller": [
-    "Questionable",
-    "2026-12-11T19:30Z"
+    "Out",
+    "2026-12-13T16:40Z"
    ],
    "Davante Adams": [
     "Injured Reserve",
@@ -609,10 +601,6 @@
     "Active",
     "2026-12-07T16:26Z"
    ],
-   "Garrett Wilson": [
-    "Active",
-    "2026-11-29T22:51Z"
-   ],
    "Gavin Bartholomew": [
     "Out",
     "2026-12-12T00:43Z"
@@ -680,10 +668,6 @@
    "Isaac TeSlaa": [
     "Active",
     "2026-12-06T23:25Z"
-   ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-08T16:47Z"
    ],
    "Isaiah Davis": [
     "Active",
@@ -1371,7 +1355,7 @@
    ],
    "Quinshon Judkins": [
     "Out",
-    "2026-12-11T18:29Z"
+    "2026-12-13T16:33Z"
    ],
    "Quintin Morris": [
     "Active",
@@ -1517,10 +1501,6 @@
     "Active",
     "2026-12-01T01:44Z"
    ],
-   "Stefon Diggs": [
-    "Active",
-    "2026-12-06T21:50Z"
-   ],
    "T.J. Hockenson": [
     "Active",
     "2026-12-11T05:10Z"
@@ -1620,10 +1600,6 @@
    "Trey Smack": [
     "Active",
     "2026-12-08T00:41Z"
-   ],
-   "Treylon Burks": [
-    "Active",
-    "2026-12-06T21:57Z"
    ],
    "Troy Franklin": [
     "Active",
@@ -1751,15 +1727,35 @@
    ]
   },
   "injuries_gone": {
+   "Andre Szmyt": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-12-08T01:48Z"
+   ],
    "Case Keenum": [
     "Active",
     "2026-12-13T14:21Z",
     "2026-12-07T16:10Z"
    ],
+   "Chig Okonkwo": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-12-06T22:01Z"
+   ],
    "Chimere Dike": [
     "Injured Reserve",
     "2026-12-13T16:17Z",
     "2026-12-05T21:15Z"
+   ],
+   "Garrett Wilson": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-11-29T22:51Z"
+   ],
+   "Isaiah Bond": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-12-08T16:47Z"
    ],
    "Jelani Woods": [
     "Active",
@@ -1780,6 +1776,16 @@
     "Active",
     "2026-12-13T16:39Z",
     "2026-11-30T16:21Z"
+   ],
+   "Stefon Diggs": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-12-06T21:50Z"
+   ],
+   "Treylon Burks": [
+    "Active",
+    "2026-12-13T16:42Z",
+    "2026-12-06T21:57Z"
    ]
   },
   "news": [
