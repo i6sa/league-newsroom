@@ -77,10 +77,6 @@
     "Active",
     "2026-12-07T01:40Z"
    ],
-   "Austin Ekeler": [
-    "Active",
-    "2026-12-07T04:19Z"
-   ],
    "Austin Hooper": [
     "Active",
     "2026-12-10T00:20Z"
@@ -391,7 +387,7 @@
    ],
    "Darren Waller": [
     "Out",
-    "2026-12-13T16:43Z"
+    "2026-12-13T16:49Z"
    ],
    "Davante Adams": [
     "Injured Reserve",
@@ -1521,6 +1517,10 @@
     "Active",
     "2026-12-08T00:41Z"
    ],
+   "Treylon Burks": [
+    "Active",
+    "2026-12-13T16:50Z"
+   ],
    "Troy Franklin": [
     "Active",
     "2026-12-08T03:08Z"
@@ -1656,6 +1656,11 @@
     "Active",
     "2026-12-13T16:42Z",
     "2026-12-08T01:48Z"
+   ],
+   "Austin Ekeler": [
+    "Active",
+    "2026-12-13T16:57Z",
+    "2026-12-07T04:19Z"
    ],
    "Bryce Lance": [
     "Active",
@@ -1801,11 +1806,6 @@
     "Active",
     "2026-12-13T16:48Z",
     "2026-12-06T22:07Z"
-   ],
-   "Treylon Burks": [
-    "Active",
-    "2026-12-13T16:42Z",
-    "2026-12-06T21:57Z"
    ]
   },
   "news": [
