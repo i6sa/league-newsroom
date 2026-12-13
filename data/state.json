@@ -265,10 +265,6 @@
     "Active",
     "2026-11-29T01:02Z"
    ],
-   "Case Keenum": [
-    "Active",
-    "2026-12-07T16:10Z"
-   ],
    "Cedric Tillman": [
     "Active",
     "2026-12-11T23:43Z"
@@ -1469,6 +1465,10 @@
     "Active",
     "2026-12-08T05:54Z"
    ],
+   "Salvon Ahmed": [
+    "Active",
+    "2026-12-13T14:09Z"
+   ],
    "Sam Darnold": [
     "Active",
     "2026-12-08T05:23Z"
@@ -1770,7 +1770,13 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Case Keenum": [
+    "Active",
+    "2026-12-13T14:14Z",
+    "2026-12-07T16:10Z"
+   ]
+  },
   "news": [
    "50542293",
    "50542578",
