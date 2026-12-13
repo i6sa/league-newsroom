@@ -111,7 +111,7 @@
    ],
    "Beaux Collins": [
     "Out",
-    "2026-12-11T20:02Z"
+    "2026-12-13T16:35Z"
    ],
    "Ben Sinnott": [
     "Active",
@@ -729,10 +729,6 @@
     "Active",
     "2026-12-08T03:58Z"
    ],
-   "Jack Strand": [
-    "Active",
-    "2026-12-13T15:32Z"
-   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-09T01:44Z"
@@ -1142,8 +1138,8 @@
     "2026-12-13T13:12Z"
    ],
    "Kyle Pitts Sr.": [
-    "Questionable",
-    "2026-12-13T12:17Z"
+    "Active",
+    "2026-12-13T16:36Z"
    ],
    "Kyren Williams": [
     "Active",
@@ -1332,10 +1328,6 @@
    "Noah Gray": [
     "Active",
     "2026-12-05T02:09Z"
-   ],
-   "Olamide Zaccheaus": [
-    "Active",
-    "2026-12-08T15:45Z"
    ],
    "Ollie Gordon II": [
     "Doubtful",
@@ -1773,10 +1765,20 @@
     "2026-12-13T16:17Z",
     "2026-12-05T21:15Z"
    ],
+   "Jack Strand": [
+    "Active",
+    "2026-12-13T16:38Z",
+    "2026-12-13T15:32Z"
+   ],
    "Jalen Hurts": [
     "Injured Reserve",
     "2026-12-13T16:37Z",
     "2026-12-07T22:11Z"
+   ],
+   "Olamide Zaccheaus": [
+    "Active",
+    "2026-12-13T16:38Z",
+    "2026-12-08T15:45Z"
    ]
   },
   "news": [
