@@ -9,6 +9,10 @@
     "Active",
     "2026-12-11T04:41Z"
    ],
+   "Adam Randall": [
+    "Active",
+    "2026-12-14T16:27Z"
+   ],
    "Adam Trautman": [
     "Active",
     "2026-12-08T03:35Z"
@@ -248,6 +252,10 @@
    "Carson Beck": [
     "Out",
     "2026-12-08T12:18Z"
+   ],
+   "Case Keenum": [
+    "Out",
+    "2026-12-13T17:40Z"
    ],
    "Cedric Tillman": [
     "Active",
@@ -608,10 +616,6 @@
    "Hayden Large": [
     "Injured Reserve",
     "2026-12-12T20:18Z"
-   ],
-   "Haynes King": [
-    "Active",
-    "2026-12-14T16:28Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1169,6 +1173,10 @@
     "Active",
     "2026-12-08T04:30Z"
    ],
+   "Mitchell Tinsley": [
+    "Active",
+    "2026-12-14T16:30Z"
+   ],
    "Myles Price": [
     "Out",
     "2026-12-10T23:48Z"
@@ -1595,20 +1603,10 @@
    ]
   },
   "injuries_gone": {
-   "Adam Randall": [
-    "Active",
-    "2026-12-14T16:34Z",
-    "2026-12-14T16:27Z"
-   ],
    "Brandon McManus": [
     "Active",
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
-   ],
-   "Case Keenum": [
-    "Out",
-    "2026-12-14T16:34Z",
-    "2026-12-13T17:40Z"
    ],
    "Daniel Bellinger": [
     "Active",
@@ -1625,6 +1623,11 @@
     "2026-12-14T05:12Z",
     "2026-12-08T21:13Z"
    ],
+   "Haynes King": [
+    "Active",
+    "2026-12-14T16:36Z",
+    "2026-12-14T16:28Z"
+   ],
    "J. Michael Sturdivant": [
     "Active",
     "2026-12-14T05:18Z",
@@ -1639,11 +1642,6 @@
     "Active",
     "2026-12-14T04:44Z",
     "2026-12-06T23:47Z"
-   ],
-   "Mitchell Tinsley": [
-    "Active",
-    "2026-12-14T16:34Z",
-    "2026-12-14T16:30Z"
    ],
    "Nicholas Singleton": [
     "Active",
