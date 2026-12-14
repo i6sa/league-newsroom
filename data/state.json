@@ -379,7 +379,7 @@
    ],
    "Dallas Goedert": [
     "Out",
-    "2026-12-13T16:32Z"
+    "2026-12-14T16:46Z"
    ],
    "Dallen Bentley": [
     "Active",
@@ -511,7 +511,7 @@
    ],
    "Drake Maye": [
     "Out",
-    "2026-12-14T14:23Z"
+    "2026-12-14T16:43Z"
    ],
    "Drew Allar": [
     "Active",
@@ -807,7 +807,7 @@
    ],
    "Jared Wayne": [
     "Out",
-    "2026-12-13T16:34Z"
+    "2026-12-14T16:41Z"
    ],
    "Jarrett Stidham": [
     "Active",
@@ -1085,6 +1085,10 @@
     "Active",
     "2026-12-13T23:53Z"
    ],
+   "Kyle Williams": [
+    "Active",
+    "2026-12-14T16:43Z"
+   ],
    "Kyren Williams": [
     "Active",
     "2026-12-14T04:50Z"
@@ -1263,7 +1267,7 @@
    ],
    "Ollie Gordon II": [
     "Out",
-    "2026-12-13T16:39Z"
+    "2026-12-14T16:40Z"
    ],
    "Omar Cooper Jr.": [
     "Active",
@@ -1545,10 +1549,6 @@
     "Out",
     "2026-12-13T19:44Z"
    ],
-   "TreVeyon Henderson": [
-    "Injured Reserve",
-    "2026-12-11T00:16Z"
-   ],
    "Trevor Etienne": [
     "Active",
     "2026-12-09T02:24Z"
@@ -1750,6 +1750,11 @@
     "Active",
     "2026-12-14T16:30Z",
     "2026-12-02T01:48Z"
+   ],
+   "TreVeyon Henderson": [
+    "Injured Reserve",
+    "2026-12-14T16:49Z",
+    "2026-12-11T00:16Z"
    ]
   },
   "news": [
