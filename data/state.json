@@ -141,10 +141,6 @@
     "Active",
     "2026-12-14T00:13Z"
    ],
-   "Brandin Cooks": [
-    "Active",
-    "2026-12-14T16:46Z"
-   ],
    "Brandon Aiyuk": [
     "Active",
     "2026-12-12T15:34Z"
@@ -192,6 +188,10 @@
    "Brock Purdy": [
     "Active",
     "2026-12-14T04:27Z"
+   ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-14T16:44Z"
    ],
    "Bryce Young": [
     "Active",
@@ -540,6 +540,10 @@
    "Dylan Sampson": [
     "Active",
     "2026-12-13T23:31Z"
+   ],
+   "Easton Stick": [
+    "Active",
+    "2026-12-14T16:48Z"
    ],
    "Efton Chism III": [
     "Active",
@@ -1237,6 +1241,10 @@
     "Active",
     "2026-12-05T02:26Z"
    ],
+   "Michael Mayer": [
+    "Active",
+    "2026-12-14T16:51Z"
+   ],
    "Michael Penix Jr.": [
     "Injured Reserve",
     "2026-12-10T20:49Z"
@@ -1715,25 +1723,20 @@
    ]
   },
   "injuries_gone": {
+   "Brandin Cooks": [
+    "Active",
+    "2026-12-14T16:58Z",
+    "2026-12-14T16:46Z"
+   ],
    "Brandon McManus": [
     "Active",
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
-   "Bryce Lance": [
-    "Active",
-    "2026-12-14T16:56Z",
-    "2026-12-14T16:44Z"
-   ],
    "Daniel Bellinger": [
     "Active",
     "2026-12-14T16:26Z",
     "2026-12-08T02:45Z"
-   ],
-   "Easton Stick": [
-    "Active",
-    "2026-12-14T16:56Z",
-    "2026-12-14T16:48Z"
    ],
    "Eddy Pineiro": [
     "Active",
@@ -1754,11 +1757,6 @@
     "Active",
     "2026-12-14T05:00Z",
     "2026-12-07T01:56Z"
-   ],
-   "Michael Mayer": [
-    "Active",
-    "2026-12-14T16:56Z",
-    "2026-12-14T16:51Z"
    ],
    "Nicholas Singleton": [
     "Active",
