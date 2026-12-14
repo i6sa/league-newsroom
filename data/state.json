@@ -158,8 +158,8 @@
     "2026-12-10T23:02Z"
    ],
    "Brevin Jordan": [
-    "Out",
-    "2026-12-13T16:33Z"
+    "Active",
+    "2026-12-14T16:34Z"
    ],
    "Brevyn Spann-Ford": [
     "Active",
@@ -262,7 +262,7 @@
     "2026-12-13T19:39Z"
    ],
    "Case Keenum": [
-    "Out",
+    "Active",
     "2026-12-13T17:40Z"
    ],
    "Cedric Tillman": [
@@ -881,10 +881,6 @@
     "Active",
     "2026-12-14T01:23Z"
    ],
-   "Jonnu Smith": [
-    "Active",
-    "2026-12-14T16:36Z"
-   ],
    "Jordan Addison": [
     "Active",
     "2026-12-11T04:56Z"
@@ -929,13 +925,17 @@
     "Active",
     "2026-12-03T16:05Z"
    ],
+   "Josh Kelly": [
+    "Active",
+    "2026-12-14T16:34Z"
+   ],
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-11T22:07Z"
    ],
    "Josh Williams": [
     "Active",
-    "2026-12-09T16:46Z"
+    "2026-12-14T16:39Z"
    ],
    "Joshua Palmer": [
     "Injured Reserve",
@@ -991,7 +991,7 @@
    ],
    "Kayshon Boutte": [
     "Out",
-    "2026-12-13T16:33Z"
+    "2026-12-14T16:34Z"
    ],
    "Kaytron Allen": [
     "Active",
@@ -1124,6 +1124,10 @@
    "Malachi Fields": [
     "Active",
     "2026-12-07T16:19Z"
+   ],
+   "Malik Benson": [
+    "Out",
+    "2026-12-13T19:39Z"
    ],
    "Malik Nabers": [
     "Active",
@@ -1461,6 +1465,10 @@
     "Active",
     "2026-12-13T23:41Z"
    ],
+   "Theo Johnson": [
+    "Active",
+    "2026-12-14T16:44Z"
+   ],
    "Tommy DeVito": [
     "Questionable",
     "2026-12-14T14:17Z"
@@ -1668,15 +1676,15 @@
     "2026-12-14T05:18Z",
     "2026-12-09T01:58Z"
    ],
+   "Jonnu Smith": [
+    "Active",
+    "2026-12-14T16:45Z",
+    "2026-12-14T16:36Z"
+   ],
    "Jordan Watkins": [
     "Active",
     "2026-12-14T05:00Z",
     "2026-12-07T01:56Z"
-   ],
-   "Malik Benson": [
-    "Out",
-    "2026-12-14T16:44Z",
-    "2026-12-13T19:39Z"
    ],
    "Nicholas Singleton": [
     "Active",
