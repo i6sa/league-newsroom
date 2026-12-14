@@ -695,7 +695,7 @@
    ],
    "Jalen Coker": [
     "Active",
-    "2026-12-07T03:23Z"
+    "2026-12-13T23:50Z"
    ],
    "Jalen McMillan": [
     "Active",
@@ -829,10 +829,6 @@
     "Active",
     "2026-12-09T01:32Z"
    ],
-   "Jordan Love": [
-    "Active",
-    "2026-12-07T00:17Z"
-   ],
    "Jordan Mason": [
     "Active",
     "2026-12-11T04:37Z"
@@ -863,7 +859,7 @@
    ],
    "Josh Jacobs": [
     "Active",
-    "2026-12-13T12:06Z"
+    "2026-12-13T23:52Z"
    ],
    "Josh Johnson": [
     "Active",
@@ -924,10 +920,6 @@
    "Kaelon Black": [
     "Active",
     "2026-12-08T03:16Z"
-   ],
-   "Kaleb Johnson": [
-    "Active",
-    "2026-12-07T17:13Z"
    ],
    "Kalif Raymond": [
     "Active",
@@ -1333,13 +1325,9 @@
     "Questionable",
     "2026-12-13T22:03Z"
    ],
-   "Skyler Bell": [
-    "Active",
-    "2026-11-30T16:10Z"
-   ],
    "Skyy Moore": [
     "Out",
-    "2026-12-11T23:04Z"
+    "2026-12-13T23:55Z"
    ],
    "Spencer Rattler": [
     "Active",
@@ -1399,7 +1387,7 @@
    ],
    "Tommy Tremble": [
     "Active",
-    "2026-12-11T19:33Z"
+    "2026-12-13T23:47Z"
    ],
    "Tony Pollard": [
     "Active",
@@ -1452,10 +1440,6 @@
    "Troy Franklin": [
     "Active",
     "2026-12-08T03:08Z"
-   ],
-   "Tucker Kraft": [
-    "Active",
-    "2026-12-07T01:15Z"
    ],
    "Tutu Atwell": [
     "Active",
@@ -1753,6 +1737,11 @@
     "2026-12-13T23:58Z",
     "2026-12-07T02:51Z"
    ],
+   "Jordan Love": [
+    "Active",
+    "2026-12-14T00:01Z",
+    "2026-12-07T00:17Z"
+   ],
    "Josh Kelly": [
     "Active",
     "2026-12-13T16:39Z",
@@ -1762,6 +1751,11 @@
     "Active",
     "2026-12-13T21:10Z",
     "2026-11-30T00:51Z"
+   ],
+   "Kaleb Johnson": [
+    "Active",
+    "2026-12-14T00:01Z",
+    "2026-12-07T17:13Z"
    ],
    "Keenan Allen": [
     "Active",
@@ -1848,6 +1842,11 @@
     "2026-12-13T16:48Z",
     "2026-11-30T16:21Z"
    ],
+   "Skyler Bell": [
+    "Active",
+    "2026-12-14T00:01Z",
+    "2026-11-30T16:10Z"
+   ],
    "Spencer Shrader": [
     "Active",
     "2026-12-13T21:52Z",
@@ -1862,6 +1861,11 @@
     "Active",
     "2026-12-13T20:07Z",
     "2026-12-07T16:43Z"
+   ],
+   "Tucker Kraft": [
+    "Active",
+    "2026-12-14T00:01Z",
+    "2026-12-07T01:15Z"
    ],
    "Ty Simpson": [
     "Active",
