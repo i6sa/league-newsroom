@@ -365,10 +365,6 @@
     "Active",
     "2026-12-14T02:34Z"
    ],
-   "Daniel Bellinger": [
-    "Active",
-    "2026-12-08T02:45Z"
-   ],
    "Daniel Carlson": [
     "Active",
     "2026-12-14T05:33Z"
@@ -512,6 +508,10 @@
    "Eli Raridon": [
     "Active",
     "2026-12-11T22:13Z"
+   ],
+   "Elic Ayomanor": [
+    "Active",
+    "2026-12-14T16:11Z"
    ],
    "Elijah Higgins": [
     "Active",
@@ -1161,10 +1161,6 @@
     "Active",
     "2026-12-08T03:25Z"
    ],
-   "Nicholas Singleton": [
-    "Active",
-    "2026-12-08T02:51Z"
-   ],
    "Nico Collins": [
     "Active",
     "2026-12-13T23:56Z"
@@ -1389,6 +1385,10 @@
     "Active",
     "2026-12-13T23:41Z"
    ],
+   "Tez Johnson": [
+    "Active",
+    "2026-12-02T01:48Z"
+   ],
    "Tommy DeVito": [
     "Questionable",
     "2026-12-14T14:17Z"
@@ -1529,6 +1529,10 @@
     "Active",
     "2026-12-14T00:24Z"
    ],
+   "Xavier Restrepo": [
+    "Active",
+    "2026-12-14T16:14Z"
+   ],
    "Xavier Smith": [
     "Active",
     "2026-12-05T02:11Z"
@@ -1564,15 +1568,15 @@
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
+   "Daniel Bellinger": [
+    "Active",
+    "2026-12-14T16:26Z",
+    "2026-12-08T02:45Z"
+   ],
    "Eddy Pineiro": [
     "Active",
     "2026-12-14T16:02Z",
     "2026-12-08T01:42Z"
-   ],
-   "Elic Ayomanor": [
-    "Active",
-    "2026-12-14T16:24Z",
-    "2026-12-14T16:11Z"
    ],
    "Emari Demercado": [
     "Active",
@@ -1594,20 +1598,15 @@
     "2026-12-14T04:44Z",
     "2026-12-06T23:47Z"
    ],
+   "Nicholas Singleton": [
+    "Active",
+    "2026-12-14T16:26Z",
+    "2026-12-08T02:51Z"
+   ],
    "Roschon Johnson": [
     "Active",
     "2026-12-14T05:31Z",
     "2026-12-09T01:49Z"
-   ],
-   "Tez Johnson": [
-    "Active",
-    "2026-12-14T16:24Z",
-    "2026-12-02T01:48Z"
-   ],
-   "Xavier Restrepo": [
-    "Active",
-    "2026-12-14T16:24Z",
-    "2026-12-14T16:14Z"
    ]
   },
   "news": [
