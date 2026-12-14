@@ -173,6 +173,10 @@
     "Active",
     "2026-12-14T00:54Z"
    ],
+   "Brock Purdy": [
+    "Active",
+    "2026-12-14T04:27Z"
+   ],
    "Bryce Young": [
     "Active",
     "2026-12-13T23:31Z"
@@ -1029,10 +1033,6 @@
     "Active",
     "2026-12-08T03:01Z"
    ],
-   "Luke Farrell": [
-    "Active",
-    "2026-12-06T23:47Z"
-   ],
    "Luke Grimm": [
     "Active",
     "2026-12-12T23:44Z"
@@ -1315,7 +1315,7 @@
    ],
    "Sean Tucker": [
     "Active",
-    "2026-12-10T19:17Z"
+    "2026-12-14T04:25Z"
    ],
    "Seth McGowan": [
     "Out",
@@ -1778,6 +1778,11 @@
     "Active",
     "2026-12-13T20:17Z",
     "2026-12-07T16:46Z"
+   ],
+   "Luke Farrell": [
+    "Active",
+    "2026-12-14T04:40Z",
+    "2026-12-06T23:47Z"
    ],
    "Matt Hibner": [
     "Active",
