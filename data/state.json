@@ -201,10 +201,6 @@
     "Active",
     "2026-12-14T01:28Z"
    ],
-   "Calvin Ridley": [
-    "Active",
-    "2026-12-08T02:35Z"
-   ],
    "Cam Little": [
     "Active",
     "2026-12-08T02:12Z"
@@ -564,6 +560,10 @@
    "Greg Dortch": [
     "Active",
     "2026-12-08T16:07Z"
+   ],
+   "Gunnar Helm": [
+    "Active",
+    "2026-12-14T01:57Z"
    ],
    "Harold Fannin Jr.": [
     "Active",
@@ -1592,6 +1592,11 @@
     "2026-12-13T23:45Z",
     "2026-12-08T01:39Z"
    ],
+   "Calvin Ridley": [
+    "Active",
+    "2026-12-14T02:04Z",
+    "2026-12-08T02:35Z"
+   ],
    "Carter Runyon": [
     "Active",
     "2026-12-13T19:42Z",
@@ -1666,11 +1671,6 @@
     "Active",
     "2026-12-13T16:53Z",
     "2026-12-07T16:26Z"
-   ],
-   "Gunnar Helm": [
-    "Active",
-    "2026-12-14T00:21Z",
-    "2026-12-08T02:26Z"
    ],
    "Harrison Butker": [
     "Active",
