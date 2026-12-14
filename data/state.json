@@ -285,6 +285,10 @@
     "Active",
     "2026-12-07T01:25Z"
    ],
+   "Christian McCaffrey": [
+    "Active",
+    "2026-12-14T03:00Z"
+   ],
    "Christian Watson": [
     "Active",
     "2026-12-11T20:48Z"
@@ -548,10 +552,6 @@
    "Geno Smith": [
     "Active",
     "2026-12-14T00:15Z"
-   ],
-   "George Kittle": [
-    "Active",
-    "2026-12-06T22:34Z"
    ],
    "George Pickens": [
     "Active",
@@ -1669,6 +1669,11 @@
     "Active",
     "2026-12-13T16:53Z",
     "2026-12-07T16:26Z"
+   ],
+   "George Kittle": [
+    "Active",
+    "2026-12-14T03:06Z",
+    "2026-12-06T22:34Z"
    ],
    "Harrison Butker": [
     "Active",
