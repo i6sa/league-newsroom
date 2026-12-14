@@ -1249,6 +1249,10 @@
     "Active",
     "2026-12-08T03:15Z"
    ],
+   "Max Klare": [
+    "Active",
+    "2026-12-05T02:26Z"
+   ],
    "Michael Mayer": [
     "Active",
     "2026-12-14T16:51Z"
@@ -1336,10 +1340,6 @@
    "Patrick Mahomes": [
     "Questionable",
     "2026-12-14T13:47Z"
-   ],
-   "Puka Nacua": [
-    "Injured Reserve",
-    "2026-12-14T22:39Z"
    ],
    "Qadir Ismail": [
     "Active",
@@ -1770,15 +1770,15 @@
     "2026-12-14T18:16Z",
     "2026-12-09T01:32Z"
    ],
-   "Max Klare": [
-    "Active",
-    "2026-12-14T22:48Z",
-    "2026-12-05T02:26Z"
-   ],
    "Nicholas Singleton": [
     "Active",
     "2026-12-14T16:26Z",
     "2026-12-08T02:51Z"
+   ],
+   "Puka Nacua": [
+    "Injured Reserve",
+    "2026-12-14T22:50Z",
+    "2026-12-14T22:39Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
