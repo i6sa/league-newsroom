@@ -141,6 +141,10 @@
     "Active",
     "2026-12-14T00:13Z"
    ],
+   "Brandin Cooks": [
+    "Active",
+    "2026-12-14T16:46Z"
+   ],
    "Brandon Aiyuk": [
     "Active",
     "2026-12-12T15:34Z"
@@ -188,10 +192,6 @@
    "Brock Purdy": [
     "Active",
     "2026-12-14T04:27Z"
-   ],
-   "Bryce Lance": [
-    "Active",
-    "2026-12-14T16:44Z"
    ],
    "Bryce Young": [
     "Active",
@@ -541,10 +541,6 @@
     "Active",
     "2026-12-13T23:31Z"
    ],
-   "Easton Stick": [
-    "Active",
-    "2026-12-14T16:48Z"
-   ],
    "Efton Chism III": [
     "Active",
     "2026-12-12T01:24Z"
@@ -733,6 +729,10 @@
     "Active",
     "2026-12-13T17:39Z"
    ],
+   "Jacob Cowing": [
+    "Active",
+    "2026-12-14T16:46Z"
+   ],
    "Jacob Saylors": [
     "Active",
     "2026-12-09T01:32Z"
@@ -795,7 +795,7 @@
    ],
    "Jalen Moreno-Cropper": [
     "Questionable",
-    "2026-12-14T16:46Z"
+    "2026-12-14T16:52Z"
    ],
    "Jalen Nailor": [
     "Active",
@@ -1085,6 +1085,10 @@
     "Active",
     "2026-12-14T01:58Z"
    ],
+   "Kurtis Rourke": [
+    "Active",
+    "2026-12-14T16:46Z"
+   ],
    "Kyle McCord": [
     "Active",
     "2026-12-14T01:36Z"
@@ -1233,10 +1237,6 @@
     "Active",
     "2026-12-05T02:26Z"
    ],
-   "Michael Mayer": [
-    "Active",
-    "2026-12-14T16:51Z"
-   ],
    "Michael Penix Jr.": [
     "Injured Reserve",
     "2026-12-10T20:49Z"
@@ -1276,6 +1276,10 @@
    "Nate Boerkircher": [
     "Active",
     "2026-12-08T03:25Z"
+   ],
+   "Nick Mullens": [
+    "Active",
+    "2026-12-13T20:20Z"
    ],
    "Nico Collins": [
     "Active",
@@ -1569,10 +1573,6 @@
     "Out",
     "2026-12-13T19:44Z"
    ],
-   "TreVeyon Henderson": [
-    "Injured Reserve",
-    "2026-12-11T00:16Z"
-   ],
    "Trevor Etienne": [
     "Active",
     "2026-12-09T02:24Z"
@@ -1715,20 +1715,25 @@
    ]
   },
   "injuries_gone": {
-   "Brandin Cooks": [
-    "Active",
-    "2026-12-14T16:53Z",
-    "2026-12-14T16:46Z"
-   ],
    "Brandon McManus": [
     "Active",
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-14T16:54Z",
+    "2026-12-14T16:44Z"
+   ],
    "Daniel Bellinger": [
     "Active",
     "2026-12-14T16:26Z",
     "2026-12-08T02:45Z"
+   ],
+   "Easton Stick": [
+    "Active",
+    "2026-12-14T16:54Z",
+    "2026-12-14T16:48Z"
    ],
    "Eddy Pineiro": [
     "Active",
@@ -1745,20 +1750,15 @@
     "2026-12-14T05:18Z",
     "2026-12-09T01:58Z"
    ],
-   "Jacob Cowing": [
-    "Active",
-    "2026-12-14T16:53Z",
-    "2026-12-14T16:46Z"
-   ],
    "Jordan Watkins": [
     "Active",
     "2026-12-14T05:00Z",
     "2026-12-07T01:56Z"
    ],
-   "Kurtis Rourke": [
+   "Michael Mayer": [
     "Active",
-    "2026-12-14T16:53Z",
-    "2026-12-14T16:46Z"
+    "2026-12-14T16:54Z",
+    "2026-12-14T16:51Z"
    ],
    "Nicholas Singleton": [
     "Active",
@@ -1774,6 +1774,11 @@
     "Active",
     "2026-12-14T16:30Z",
     "2026-12-02T01:48Z"
+   ],
+   "TreVeyon Henderson": [
+    "Injured Reserve",
+    "2026-12-14T16:54Z",
+    "2026-12-11T00:16Z"
    ]
   },
   "news": [
