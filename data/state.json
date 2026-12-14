@@ -9,10 +9,6 @@
     "Active",
     "2026-12-11T04:41Z"
    ],
-   "Adam Randall": [
-    "Active",
-    "2026-12-14T16:27Z"
-   ],
    "Adam Trautman": [
     "Active",
     "2026-12-08T03:35Z"
@@ -253,10 +249,6 @@
     "Out",
     "2026-12-08T12:18Z"
    ],
-   "Case Keenum": [
-    "Out",
-    "2026-12-13T17:40Z"
-   ],
    "Cedric Tillman": [
     "Active",
     "2026-12-11T23:43Z"
@@ -327,7 +319,7 @@
    ],
    "Colston Loveland": [
     "Out",
-    "2026-12-13T16:34Z"
+    "2026-12-14T16:29Z"
    ],
    "Cooper Kupp": [
     "Active",
@@ -616,6 +608,10 @@
    "Hayden Large": [
     "Injured Reserve",
     "2026-12-12T20:18Z"
+   ],
+   "Haynes King": [
+    "Active",
+    "2026-12-14T16:28Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -1101,10 +1097,6 @@
     "Injured Reserve",
     "2026-12-12T22:00Z"
    ],
-   "MarShawn Lloyd": [
-    "Active",
-    "2026-12-14T00:00Z"
-   ],
    "Mark Andrews": [
     "Active",
     "2026-12-14T03:17Z"
@@ -1172,10 +1164,6 @@
    "Mitchell Evans": [
     "Active",
     "2026-12-08T04:30Z"
-   ],
-   "Mitchell Tinsley": [
-    "Active",
-    "2026-12-14T16:30Z"
    ],
    "Myles Price": [
     "Out",
@@ -1367,7 +1355,7 @@
    ],
    "Skyy Moore": [
     "Out",
-    "2026-12-13T23:55Z"
+    "2026-12-14T16:32Z"
    ],
    "Spencer Rattler": [
     "Active",
@@ -1603,10 +1591,20 @@
    ]
   },
   "injuries_gone": {
+   "Adam Randall": [
+    "Active",
+    "2026-12-14T16:34Z",
+    "2026-12-14T16:27Z"
+   ],
    "Brandon McManus": [
     "Active",
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
+   ],
+   "Case Keenum": [
+    "Out",
+    "2026-12-14T16:34Z",
+    "2026-12-13T17:40Z"
    ],
    "Daniel Bellinger": [
     "Active",
@@ -1623,11 +1621,6 @@
     "2026-12-14T05:12Z",
     "2026-12-08T21:13Z"
    ],
-   "Haynes King": [
-    "Active",
-    "2026-12-14T16:33Z",
-    "2026-12-14T16:28Z"
-   ],
    "J. Michael Sturdivant": [
     "Active",
     "2026-12-14T05:18Z",
@@ -1642,6 +1635,16 @@
     "Active",
     "2026-12-14T04:44Z",
     "2026-12-06T23:47Z"
+   ],
+   "MarShawn Lloyd": [
+    "Active",
+    "2026-12-14T16:34Z",
+    "2026-12-14T00:00Z"
+   ],
+   "Mitchell Tinsley": [
+    "Active",
+    "2026-12-14T16:34Z",
+    "2026-12-14T16:30Z"
    ],
    "Nicholas Singleton": [
     "Active",
