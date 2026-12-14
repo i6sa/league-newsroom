@@ -141,10 +141,6 @@
     "Active",
     "2026-12-08T05:05Z"
    ],
-   "Brandon McManus": [
-    "Active",
-    "2026-12-05T01:56Z"
-   ],
    "Breece Hall": [
     "Active",
     "2026-12-13T22:28Z"
@@ -303,7 +299,7 @@
    ],
    "Christian Watson": [
     "Active",
-    "2026-12-11T20:48Z"
+    "2026-12-14T05:04Z"
    ],
    "Chuba Hubbard": [
     "Active",
@@ -637,10 +633,6 @@
     "Active",
     "2026-12-14T00:05Z"
    ],
-   "J. Michael Sturdivant": [
-    "Active",
-    "2026-12-09T01:58Z"
-   ],
    "J.J. McCarthy": [
     "Active",
     "2026-12-14T02:09Z"
@@ -844,6 +836,10 @@
    "Jordan James": [
     "Active",
     "2026-12-09T01:32Z"
+   ],
+   "Jordan Love": [
+    "Active",
+    "2026-12-14T05:02Z"
    ],
    "Jordan Mason": [
     "Active",
@@ -1481,6 +1477,10 @@
     "Active",
     "2026-12-08T02:00Z"
    ],
+   "Tyler Higbee": [
+    "Active",
+    "2026-12-14T05:01Z"
+   ],
    "Tyler Loop": [
     "Injured Reserve",
     "2026-12-12T22:12Z"
@@ -1573,6 +1573,11 @@
     "2026-12-13T20:19Z",
     "2026-12-09T20:42Z"
    ],
+   "Brandon McManus": [
+    "Active",
+    "2026-12-14T05:18Z",
+    "2026-12-05T01:56Z"
+   ],
    "Cairo Santos": [
     "Active",
     "2026-12-13T23:45Z",
@@ -1633,6 +1638,11 @@
     "2026-12-14T05:12Z",
     "2026-12-08T21:13Z"
    ],
+   "J. Michael Sturdivant": [
+    "Active",
+    "2026-12-14T05:18Z",
+    "2026-12-09T01:58Z"
+   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-13T20:17Z",
@@ -1677,11 +1687,6 @@
     "Active",
     "2026-12-13T22:00Z",
     "2026-12-09T02:21Z"
-   ],
-   "Jordan Love": [
-    "Active",
-    "2026-12-14T00:01Z",
-    "2026-12-07T00:17Z"
    ],
    "Jordan Watkins": [
     "Active",
@@ -1792,11 +1797,6 @@
     "Active",
     "2026-12-13T20:10Z",
     "2026-12-07T16:31Z"
-   ],
-   "Tyler Higbee": [
-    "Active",
-    "2026-12-14T05:16Z",
-    "2026-12-14T05:01Z"
    ],
    "Van Jefferson": [
     "Active",
