@@ -521,10 +521,6 @@
     "Active",
     "2026-12-14T02:34Z"
    ],
-   "Emari Demercado": [
-    "Active",
-    "2026-12-08T21:13Z"
-   ],
    "Emeka Egbuka": [
     "Active",
     "2026-12-14T02:21Z"
@@ -743,7 +739,7 @@
    ],
    "James Cook III": [
     "Active",
-    "2026-12-07T00:44Z"
+    "2026-12-14T05:00Z"
    ],
    "Jameson Williams": [
     "Active",
@@ -859,7 +855,7 @@
    ],
    "Josh Allen": [
     "Active",
-    "2026-12-07T00:35Z"
+    "2026-12-14T04:58Z"
    ],
    "Josh Cameron": [
     "Active",
@@ -920,6 +916,10 @@
    "KC Concepcion": [
     "Active",
     "2026-12-13T23:33Z"
+   ],
+   "Ka'imi Fairbairn": [
+    "Active",
+    "2026-12-14T05:04Z"
    ],
    "KaVontae Turpin": [
     "Out",
@@ -1628,6 +1628,11 @@
     "2026-12-13T22:24Z",
     "2026-12-10T22:23Z"
    ],
+   "Emari Demercado": [
+    "Active",
+    "2026-12-14T05:12Z",
+    "2026-12-08T21:13Z"
+   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-13T20:17Z",
@@ -1687,11 +1692,6 @@
     "Active",
     "2026-12-14T01:49Z",
     "2026-12-09T02:09Z"
-   ],
-   "Ka'imi Fairbairn": [
-    "Active",
-    "2026-12-14T02:43Z",
-    "2026-12-08T01:53Z"
    ],
    "Kaleb Johnson": [
     "Active",
