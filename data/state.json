@@ -79,7 +79,7 @@
    ],
    "Audric Estime": [
     "Active",
-    "2026-12-07T01:40Z"
+    "2026-12-14T16:35Z"
    ],
    "Austin Ekeler": [
     "Active",
@@ -257,10 +257,6 @@
     "Out",
     "2026-12-08T12:18Z"
    ],
-   "Case Keenum": [
-    "Out",
-    "2026-12-13T17:40Z"
-   ],
    "Cedric Tillman": [
     "Active",
     "2026-12-11T23:43Z"
@@ -368,10 +364,6 @@
    "Dallas Goedert": [
     "Out",
     "2026-12-13T16:32Z"
-   ],
-   "Dallen Bentley": [
-    "Active",
-    "2026-12-14T16:31Z"
    ],
    "Dalton Kincaid": [
     "Active",
@@ -629,6 +621,10 @@
     "Injured Reserve",
     "2026-12-12T20:18Z"
    ],
+   "Haynes King": [
+    "Active",
+    "2026-12-14T16:28Z"
+   ],
    "Hunter Henry": [
     "Active",
     "2026-12-11T05:05Z"
@@ -751,7 +747,7 @@
    ],
    "Jalen Moreno-Cropper": [
     "Questionable",
-    "2026-12-14T16:31Z"
+    "2026-12-14T16:37Z"
    ],
    "Jalen Nailor": [
     "Active",
@@ -864,10 +860,6 @@
    "Jonathon Brooks": [
     "Active",
     "2026-12-14T01:23Z"
-   ],
-   "Jonnu Smith": [
-    "Active",
-    "2026-12-14T16:36Z"
    ],
    "Jordan Addison": [
     "Active",
@@ -1628,6 +1620,16 @@
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
+   "Case Keenum": [
+    "Out",
+    "2026-12-14T16:40Z",
+    "2026-12-13T17:40Z"
+   ],
+   "Dallen Bentley": [
+    "Active",
+    "2026-12-14T16:40Z",
+    "2026-12-14T16:31Z"
+   ],
    "Daniel Bellinger": [
     "Active",
     "2026-12-14T16:26Z",
@@ -1643,15 +1645,15 @@
     "2026-12-14T05:12Z",
     "2026-12-08T21:13Z"
    ],
-   "Haynes King": [
-    "Active",
-    "2026-12-14T16:38Z",
-    "2026-12-14T16:28Z"
-   ],
    "J. Michael Sturdivant": [
     "Active",
     "2026-12-14T05:18Z",
     "2026-12-09T01:58Z"
+   ],
+   "Jonnu Smith": [
+    "Active",
+    "2026-12-14T16:40Z",
+    "2026-12-14T16:36Z"
    ],
    "Jordan Watkins": [
     "Active",
