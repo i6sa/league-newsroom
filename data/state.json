@@ -265,10 +265,6 @@
     "Active",
     "2026-12-08T01:47Z"
    ],
-   "Chris Brooks": [
-    "Active",
-    "2026-12-08T04:03Z"
-   ],
    "Chris Godwin Jr.": [
     "Out",
     "2026-12-13T16:36Z"
@@ -1445,6 +1441,10 @@
     "Active",
     "2026-12-08T03:08Z"
    ],
+   "Tucker Kraft": [
+    "Questionable",
+    "2026-12-14T02:09Z"
+   ],
    "Tutu Atwell": [
     "Active",
     "2026-12-11T00:19Z"
@@ -1625,6 +1625,11 @@
     "Active",
     "2026-12-13T22:03Z",
     "2026-12-09T01:39Z"
+   ],
+   "Chris Brooks": [
+    "Active",
+    "2026-12-14T02:19Z",
+    "2026-12-08T04:03Z"
    ],
    "Dallen Bentley": [
     "Active",
@@ -1870,11 +1875,6 @@
     "Active",
     "2026-12-14T01:46Z",
     "2026-12-08T00:41Z"
-   ],
-   "Tucker Kraft": [
-    "Active",
-    "2026-12-14T00:01Z",
-    "2026-12-07T01:15Z"
    ],
    "Ty Simpson": [
     "Active",
