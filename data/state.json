@@ -99,7 +99,7 @@
    ],
    "Barion Brown": [
     "Out",
-    "2026-12-13T16:38Z"
+    "2026-12-14T16:44Z"
    ],
    "Bauer Sharp": [
     "Active",
@@ -153,10 +153,6 @@
     "Injured Reserve",
     "2026-12-06T00:28Z"
    ],
-   "Brennan Presley": [
-    "Active",
-    "2026-12-14T16:40Z"
-   ],
    "Brenton Strange": [
     "Active",
     "2026-12-10T23:02Z"
@@ -184,6 +180,10 @@
    "Brock Purdy": [
     "Active",
     "2026-12-14T04:27Z"
+   ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-14T16:44Z"
    ],
    "Bryce Young": [
     "Active",
@@ -260,6 +260,10 @@
    "Carson Beck": [
     "Out",
     "2026-12-08T12:18Z"
+   ],
+   "Carson Wentz": [
+    "Active",
+    "2026-12-14T16:42Z"
    ],
    "Carter Runyon": [
     "Active",
@@ -771,7 +775,7 @@
    ],
    "Jalen Moreno-Cropper": [
     "Questionable",
-    "2026-12-14T16:37Z"
+    "2026-12-14T16:46Z"
    ],
    "Jalen Nailor": [
     "Active",
@@ -845,10 +849,6 @@
     "Active",
     "2026-12-14T02:41Z"
    ],
-   "Jelani Woods": [
-    "Active",
-    "2026-12-14T16:45Z"
-   ],
    "Jeremiyah Love": [
     "Injured Reserve",
     "2026-12-07T22:02Z"
@@ -888,6 +888,10 @@
    "Jonathon Brooks": [
     "Active",
     "2026-12-14T01:23Z"
+   ],
+   "Jonnu Smith": [
+    "Active",
+    "2026-12-14T16:36Z"
    ],
    "Jordan Addison": [
     "Active",
@@ -1185,6 +1189,10 @@
     "Active",
     "2026-12-14T15:18Z"
    ],
+   "Max Brosmer": [
+    "Active",
+    "2026-12-14T16:42Z"
+   ],
    "Max Hurleman": [
     "Active",
     "2026-12-08T03:15Z"
@@ -1223,7 +1231,7 @@
    ],
    "Myles Price": [
     "Out",
-    "2026-12-10T23:48Z"
+    "2026-12-14T16:42Z"
    ],
    "Nate Adkins": [
     "Active",
@@ -1477,14 +1485,6 @@
     "Active",
     "2026-12-13T23:41Z"
    ],
-   "Theo Johnson": [
-    "Active",
-    "2026-12-14T16:44Z"
-   ],
-   "Tim Patrick": [
-    "Active",
-    "2026-12-14T16:45Z"
-   ],
    "Tommy DeVito": [
     "Questionable",
     "2026-12-14T14:17Z"
@@ -1583,7 +1583,7 @@
    ],
    "Tyler Shough": [
     "Out",
-    "2026-12-13T22:14Z"
+    "2026-12-14T16:44Z"
    ],
    "Tyler Warren": [
     "Active",
@@ -1672,6 +1672,11 @@
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
+   "Brennan Presley": [
+    "Active",
+    "2026-12-14T16:47Z",
+    "2026-12-14T16:40Z"
+   ],
    "Daniel Bellinger": [
     "Active",
     "2026-12-14T16:26Z",
@@ -1692,10 +1697,10 @@
     "2026-12-14T05:18Z",
     "2026-12-09T01:58Z"
    ],
-   "Jonnu Smith": [
+   "Jelani Woods": [
     "Active",
-    "2026-12-14T16:45Z",
-    "2026-12-14T16:36Z"
+    "2026-12-14T16:47Z",
+    "2026-12-14T16:45Z"
    ],
    "Jordan Watkins": [
     "Active",
@@ -1716,6 +1721,16 @@
     "Active",
     "2026-12-14T16:30Z",
     "2026-12-02T01:48Z"
+   ],
+   "Theo Johnson": [
+    "Active",
+    "2026-12-14T16:47Z",
+    "2026-12-14T16:44Z"
+   ],
+   "Tim Patrick": [
+    "Active",
+    "2026-12-14T16:47Z",
+    "2026-12-14T16:45Z"
    ]
   },
   "news": [
