@@ -365,10 +365,6 @@
     "Active",
     "2026-12-14T02:34Z"
    ],
-   "Daniel Bellinger": [
-    "Active",
-    "2026-12-08T02:45Z"
-   ],
    "Daniel Carlson": [
     "Active",
     "2026-12-14T05:33Z"
@@ -512,6 +508,10 @@
    "Eli Raridon": [
     "Active",
     "2026-12-11T22:13Z"
+   ],
+   "Elic Ayomanor": [
+    "Active",
+    "2026-12-14T16:11Z"
    ],
    "Elijah Higgins": [
     "Active",
@@ -1161,10 +1161,6 @@
     "Active",
     "2026-12-08T03:25Z"
    ],
-   "Nicholas Singleton": [
-    "Active",
-    "2026-12-08T02:51Z"
-   ],
    "Nico Collins": [
     "Active",
     "2026-12-13T23:56Z"
@@ -1533,6 +1529,10 @@
     "Active",
     "2026-12-14T00:24Z"
    ],
+   "Xavier Restrepo": [
+    "Active",
+    "2026-12-14T16:14Z"
+   ],
    "Xavier Smith": [
     "Active",
     "2026-12-05T02:11Z"
@@ -1568,6 +1568,11 @@
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
+   "Daniel Bellinger": [
+    "Active",
+    "2026-12-14T16:22Z",
+    "2026-12-08T02:45Z"
+   ],
    "Eddy Pineiro": [
     "Active",
     "2026-12-14T16:02Z",
@@ -1592,6 +1597,11 @@
     "Active",
     "2026-12-14T04:44Z",
     "2026-12-06T23:47Z"
+   ],
+   "Nicholas Singleton": [
+    "Active",
+    "2026-12-14T16:22Z",
+    "2026-12-08T02:51Z"
    ],
    "Roschon Johnson": [
     "Active",
