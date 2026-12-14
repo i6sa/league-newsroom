@@ -213,10 +213,6 @@
     "Active",
     "2026-12-14T00:01Z"
    ],
-   "CJ Daniels": [
-    "Active",
-    "2026-12-05T02:16Z"
-   ],
    "CJ Donaldson": [
     "Injured Reserve",
     "2026-12-11T19:48Z"
@@ -976,10 +972,6 @@
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-11T22:07Z"
-   ],
-   "Josh Whyle": [
-    "Injured Reserve",
-    "2026-12-14T21:52Z"
    ],
    "Josh Williams": [
     "Active",
@@ -1746,6 +1738,11 @@
     "2026-12-14T21:09Z",
     "2026-12-06T23:58Z"
    ],
+   "CJ Daniels": [
+    "Active",
+    "2026-12-14T22:08Z",
+    "2026-12-05T02:16Z"
+   ],
    "Chris Rodriguez Jr.": [
     "Active",
     "2026-12-14T21:53Z",
@@ -1765,6 +1762,11 @@
     "Active",
     "2026-12-14T18:16Z",
     "2026-12-09T01:32Z"
+   ],
+   "Josh Whyle": [
+    "Injured Reserve",
+    "2026-12-14T22:08Z",
+    "2026-12-14T21:52Z"
    ],
    "Nicholas Singleton": [
     "Active",
