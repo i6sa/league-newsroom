@@ -261,6 +261,10 @@
     "Out",
     "2026-12-13T19:39Z"
    ],
+   "Case Keenum": [
+    "Out",
+    "2026-12-13T17:40Z"
+   ],
    "Cedric Tillman": [
     "Active",
     "2026-12-11T23:43Z"
@@ -368,6 +372,10 @@
    "Dallas Goedert": [
     "Out",
     "2026-12-13T16:32Z"
+   ],
+   "Dallen Bentley": [
+    "Active",
+    "2026-12-14T16:31Z"
    ],
    "Dalton Kincaid": [
     "Active",
@@ -568,6 +576,10 @@
    "Fernando Mendoza": [
     "Active",
     "2026-12-14T02:25Z"
+   ],
+   "Garrett Nussmeier": [
+    "Active",
+    "2026-12-13T17:22Z"
    ],
    "Garrett Wilson": [
     "Active",
@@ -869,6 +881,10 @@
     "Active",
     "2026-12-14T01:23Z"
    ],
+   "Jonnu Smith": [
+    "Active",
+    "2026-12-14T16:36Z"
+   ],
    "Jordan Addison": [
     "Active",
     "2026-12-11T04:56Z"
@@ -1108,10 +1124,6 @@
    "Malachi Fields": [
     "Active",
     "2026-12-07T16:19Z"
-   ],
-   "Malik Benson": [
-    "Out",
-    "2026-12-13T19:39Z"
    ],
    "Malik Nabers": [
     "Active",
@@ -1371,7 +1383,7 @@
    ],
    "Seth McGowan": [
     "Out",
-    "2026-12-12T17:18Z"
+    "2026-12-14T16:36Z"
    ],
    "Shedeur Sanders": [
     "Active",
@@ -1517,6 +1529,10 @@
     "Active",
     "2026-12-08T02:24Z"
    ],
+   "Ty Simpson": [
+    "Active",
+    "2026-12-13T20:25Z"
+   ],
    "Tylan Wallace": [
     "Active",
     "2026-12-09T01:52Z"
@@ -1575,7 +1591,7 @@
    ],
    "Will Mallory": [
     "Out",
-    "2026-12-13T16:37Z"
+    "2026-12-14T16:36Z"
    ],
    "Will Reichard": [
     "Active",
@@ -1632,16 +1648,6 @@
     "2026-12-14T05:18Z",
     "2026-12-05T01:56Z"
    ],
-   "Case Keenum": [
-    "Out",
-    "2026-12-14T16:42Z",
-    "2026-12-13T17:40Z"
-   ],
-   "Dallen Bentley": [
-    "Active",
-    "2026-12-14T16:42Z",
-    "2026-12-14T16:31Z"
-   ],
    "Daniel Bellinger": [
     "Active",
     "2026-12-14T16:26Z",
@@ -1662,20 +1668,15 @@
     "2026-12-14T05:18Z",
     "2026-12-09T01:58Z"
    ],
-   "Jonnu Smith": [
-    "Active",
-    "2026-12-14T16:42Z",
-    "2026-12-14T16:36Z"
-   ],
    "Jordan Watkins": [
     "Active",
     "2026-12-14T05:00Z",
     "2026-12-07T01:56Z"
    ],
-   "Luke Farrell": [
-    "Active",
-    "2026-12-14T04:44Z",
-    "2026-12-06T23:47Z"
+   "Malik Benson": [
+    "Out",
+    "2026-12-14T16:44Z",
+    "2026-12-13T19:39Z"
    ],
    "Nicholas Singleton": [
     "Active",
