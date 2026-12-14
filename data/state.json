@@ -73,6 +73,10 @@
     "Active",
     "2026-12-07T01:40Z"
    ],
+   "Austin Ekeler": [
+    "Active",
+    "2026-12-14T02:21Z"
+   ],
    "Austin Hooper": [
     "Active",
     "2026-12-10T00:20Z"
@@ -1497,10 +1501,6 @@
     "Active",
     "2026-12-13T16:57Z"
    ],
-   "Van Jefferson": [
-    "Active",
-    "2026-12-09T01:58Z"
-   ],
    "Wil Lutz": [
     "Active",
     "2026-12-08T01:05Z"
@@ -1565,11 +1565,6 @@
     "Active",
     "2026-12-13T16:42Z",
     "2026-12-08T01:48Z"
-   ],
-   "Austin Ekeler": [
-    "Active",
-    "2026-12-13T16:57Z",
-    "2026-12-07T04:19Z"
    ],
    "Blake Corum": [
     "Active",
@@ -1880,6 +1875,11 @@
     "Active",
     "2026-12-13T20:13Z",
     "2026-12-04T05:28Z"
+   ],
+   "Van Jefferson": [
+    "Active",
+    "2026-12-14T02:28Z",
+    "2026-12-09T01:58Z"
    ],
    "Xavier Restrepo": [
     "Active",
