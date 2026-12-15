@@ -165,10 +165,6 @@
     "Active",
     "2026-12-13T22:28Z"
    ],
-   "Brenen Thompson": [
-    "Injured Reserve",
-    "2026-12-06T00:28Z"
-   ],
    "Brennan Presley": [
     "Active",
     "2026-12-14T16:40Z"
@@ -313,6 +309,10 @@
     "Active",
     "2026-12-14T03:23Z"
    ],
+   "Chris Blair": [
+    "Active",
+    "2026-12-09T01:39Z"
+   ],
    "Chris Boswell": [
     "Active",
     "2026-12-08T01:47Z"
@@ -400,10 +400,6 @@
    "Daniel Carlson": [
     "Active",
     "2026-12-14T05:33Z"
-   ],
-   "Daniel Jones": [
-    "Active",
-    "2026-12-12T21:19Z"
    ],
    "Darnell Mooney": [
     "Questionable",
@@ -620,6 +616,10 @@
    "Germie Bernard": [
     "Active",
     "2026-12-07T17:05Z"
+   ],
+   "Greg Desrosiers Jr.": [
+    "Active",
+    "2026-12-15T00:19Z"
    ],
    "Greg Dortch": [
     "Active",
@@ -1712,6 +1712,11 @@
     "2026-12-14T21:09Z",
     "2026-12-07T01:11Z"
    ],
+   "Brenen Thompson": [
+    "Injured Reserve",
+    "2026-12-15T00:33Z",
+    "2026-12-06T00:28Z"
+   ],
    "Brian Thomas Jr.": [
     "Active",
     "2026-12-14T21:09Z",
@@ -1737,6 +1742,11 @@
     "2026-12-14T16:26Z",
     "2026-12-08T02:45Z"
    ],
+   "Daniel Jones": [
+    "Active",
+    "2026-12-15T00:33Z",
+    "2026-12-12T21:19Z"
+   ],
    "Demarcus Robinson": [
     "Active",
     "2026-12-14T23:13Z",
@@ -1751,11 +1761,6 @@
     "Active",
     "2026-12-15T00:07Z",
     "2026-12-07T16:44Z"
-   ],
-   "Greg Desrosiers Jr.": [
-    "Active",
-    "2026-12-15T00:31Z",
-    "2026-12-15T00:19Z"
    ],
    "Jameis Winston": [
     "Active",
