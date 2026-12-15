@@ -110,8 +110,8 @@
     "2026-12-15T04:37Z"
    ],
    "Beaux Collins": [
-    "Out",
-    "2026-12-14T16:26Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Behren Morton": [
     "Active",
@@ -366,8 +366,8 @@
     "2026-12-14T02:05Z"
    ],
    "D'Andre Swift": [
-    "Out",
-    "2026-12-13T16:44Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "DJ Giddens": [
     "Active",
@@ -386,8 +386,8 @@
     "2026-12-08T05:06Z"
    ],
    "Dallas Goedert": [
-    "Out",
-    "2026-12-14T16:46Z"
+    "Doubtful",
+    "2026-12-15T12:03Z"
    ],
    "Dallen Bentley": [
     "Active",
@@ -517,6 +517,10 @@
     "Out",
     "2026-12-14T16:43Z"
    ],
+   "Drew Allar": [
+    "Active",
+    "2026-12-15T00:04Z"
+   ],
    "Drew Ogletree": [
     "Active",
     "2026-12-13T17:05Z"
@@ -548,10 +552,6 @@
    "Efton Chism III": [
     "Active",
     "2026-12-12T01:24Z"
-   ],
-   "Eli Heidenreich": [
-    "Active",
-    "2026-12-15T12:02Z"
    ],
    "Eli Raridon": [
     "Active",
@@ -778,8 +778,8 @@
     "2026-12-15T02:21Z"
    ],
    "Jake Ferguson": [
-    "Out",
-    "2026-12-14T17:12Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Jake Moody": [
     "Active",
@@ -803,7 +803,7 @@
    ],
    "Jalen Moreno-Cropper": [
     "Questionable",
-    "2026-12-15T11:01Z"
+    "2026-12-15T12:03Z"
    ],
    "Jalen Nailor": [
     "Active",
@@ -914,8 +914,8 @@
     "2026-12-13T22:47Z"
    ],
    "Jonathan Mingo": [
-    "Out",
-    "2026-12-08T12:19Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Jonathan Taylor": [
     "Active",
@@ -1014,12 +1014,8 @@
     "2026-12-14T05:04Z"
    ],
    "KaVontae Turpin": [
-    "Out",
-    "2026-12-14T19:54Z"
-   ],
-   "Kaden Wetjen": [
-    "Active",
-    "2026-12-15T12:02Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Kaelon Black": [
     "Active",
@@ -1030,8 +1026,8 @@
     "2026-12-14T01:31Z"
    ],
    "Kayshon Boutte": [
-    "Out",
-    "2026-12-14T16:34Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Kaytron Allen": [
     "Active",
@@ -1270,8 +1266,8 @@
     "2026-12-14T16:30Z"
    ],
    "Myles Price": [
-    "Out",
-    "2026-12-14T16:42Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Nate Adkins": [
     "Active",
@@ -1374,8 +1370,8 @@
     "2026-12-14T04:17Z"
    ],
    "Rashod Bateman": [
-    "Out",
-    "2026-12-14T22:02Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Ray Davis": [
     "Active",
@@ -1462,8 +1458,8 @@
     "2026-12-14T04:25Z"
    ],
    "Seth McGowan": [
-    "Out",
-    "2026-12-14T16:36Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Shane Buechele": [
     "Active",
@@ -1694,8 +1690,8 @@
     "2026-12-14T19:59Z"
    ],
    "Will Mallory": [
-    "Out",
-    "2026-12-14T16:36Z"
+    "Questionable",
+    "2026-12-15T12:03Z"
    ],
    "Will Reichard": [
     "Active",
@@ -1782,6 +1778,11 @@
     "2026-12-15T00:52Z",
     "2026-12-12T23:06Z"
    ],
+   "Eli Heidenreich": [
+    "Active",
+    "2026-12-15T12:08Z",
+    "2026-12-15T12:02Z"
+   ],
    "Harrison Bryant": [
     "Active",
     "2026-12-15T01:30Z",
@@ -1806,6 +1807,11 @@
     "Active",
     "2026-12-15T01:41Z",
     "2026-12-12T18:51Z"
+   ],
+   "Kaden Wetjen": [
+    "Active",
+    "2026-12-15T12:08Z",
+    "2026-12-15T12:02Z"
    ],
    "LeQuint Allen Jr.": [
     "Active",
