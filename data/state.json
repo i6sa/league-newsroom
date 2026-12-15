@@ -165,10 +165,6 @@
     "Active",
     "2026-12-13T22:28Z"
    ],
-   "Brenen Thompson": [
-    "Injured Reserve",
-    "2026-12-06T00:28Z"
-   ],
    "Brennan Presley": [
     "Active",
     "2026-12-14T16:40Z"
@@ -620,6 +616,10 @@
    "Germie Bernard": [
     "Active",
     "2026-12-07T17:05Z"
+   ],
+   "Greg Desrosiers Jr.": [
+    "Active",
+    "2026-12-15T00:19Z"
    ],
    "Greg Dortch": [
     "Active",
@@ -1711,6 +1711,11 @@
     "Active",
     "2026-12-14T21:09Z",
     "2026-12-07T01:11Z"
+   ],
+   "Brenen Thompson": [
+    "Injured Reserve",
+    "2026-12-15T00:25Z",
+    "2026-12-06T00:28Z"
    ],
    "Brian Thomas Jr.": [
     "Active",
