@@ -185,6 +185,10 @@
     "Injured Reserve",
     "2026-12-09T18:27Z"
    ],
+   "Brian Thomas Jr.": [
+    "Active",
+    "2026-12-15T17:41Z"
+   ],
    "Brock Bowers": [
     "Active",
     "2026-12-14T00:54Z"
@@ -1778,13 +1782,7 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {
-   "Brian Thomas Jr.": [
-    "Active",
-    "2026-12-15T17:51Z",
-    "2026-12-15T17:41Z"
-   ]
-  },
+  "injuries_gone": {},
   "news": [
    "50573989",
    "50575248",
