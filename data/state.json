@@ -845,6 +845,10 @@
     "Active",
     "2026-12-13T23:06Z"
    ],
+   "Jared Wayne": [
+    "Questionable",
+    "2026-12-15T12:03Z"
+   ],
    "Jarrett Stidham": [
     "Active",
     "2026-12-08T17:10Z"
@@ -1778,13 +1782,7 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {
-   "Jared Wayne": [
-    "Questionable",
-    "2026-12-15T19:16Z",
-    "2026-12-15T12:03Z"
-   ]
-  },
+  "injuries_gone": {},
   "news": [
    "50575341",
    "50575346",
