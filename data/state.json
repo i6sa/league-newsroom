@@ -633,10 +633,6 @@
     "Active",
     "2026-12-13T23:32Z"
    ],
-   "Harrison Bryant": [
-    "Active",
-    "2026-12-12T17:44Z"
-   ],
    "Harrison Butker": [
     "Active",
     "2026-12-13T17:18Z"
@@ -1461,6 +1457,10 @@
     "Active",
     "2026-12-13T22:22Z"
    ],
+   "Spencer Shrader": [
+    "Active",
+    "2026-12-01T01:44Z"
+   ],
    "Stefon Diggs": [
     "Active",
     "2026-12-14T00:40Z"
@@ -1768,6 +1768,11 @@
     "Active",
     "2026-12-15T00:07Z",
     "2026-12-07T16:44Z"
+   ],
+   "Harrison Bryant": [
+    "Active",
+    "2026-12-15T01:24Z",
+    "2026-12-12T17:44Z"
    ],
    "Hassan Haskins": [
     "Active",
