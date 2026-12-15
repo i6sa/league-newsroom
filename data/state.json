@@ -845,10 +845,6 @@
     "Active",
     "2026-12-13T23:06Z"
    ],
-   "Jared Wayne": [
-    "Questionable",
-    "2026-12-15T12:03Z"
-   ],
    "Jarrett Stidham": [
     "Active",
     "2026-12-08T17:10Z"
@@ -1413,10 +1409,6 @@
     "Active",
     "2026-12-07T02:54Z"
    ],
-   "Rhamondre Stevenson": [
-    "Active",
-    "2026-12-11T04:45Z"
-   ],
    "Rico Dowdle": [
     "Active",
     "2026-12-15T05:27Z"
@@ -1782,7 +1774,18 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jared Wayne": [
+    "Questionable",
+    "2026-12-15T19:26Z",
+    "2026-12-15T12:03Z"
+   ],
+   "Rhamondre Stevenson": [
+    "Active",
+    "2026-12-15T19:26Z",
+    "2026-12-11T04:45Z"
+   ]
+  },
   "news": [
    "50575341",
    "50575346",
