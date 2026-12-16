@@ -93,10 +93,6 @@
     "Active",
     "2026-12-14T02:21Z"
    ],
-   "Austin Hooper": [
-    "Active",
-    "2026-12-10T00:20Z"
-   ],
    "Baker Mayfield": [
     "Active",
     "2026-12-13T22:39Z"
@@ -176,6 +172,10 @@
    "Brevyn Spann-Ford": [
     "Active",
     "2026-12-09T00:07Z"
+   ],
+   "Brian Robinson Jr.": [
+    "Injured Reserve",
+    "2026-12-16T18:56Z"
    ],
    "Brian Thomas Jr.": [
     "Active",
@@ -1851,15 +1851,15 @@
    ]
   },
   "injuries_gone": {
+   "Austin Hooper": [
+    "Active",
+    "2026-12-16T19:06Z",
+    "2026-12-10T00:20Z"
+   ],
    "Brandon Aiyuk": [
     "Active",
     "2026-12-16T16:44Z",
     "2026-12-12T15:34Z"
-   ],
-   "Brian Robinson Jr.": [
-    "Injured Reserve",
-    "2026-12-16T19:05Z",
-    "2026-12-16T18:56Z"
    ],
    "Kenny Gainwell": [
     "Injured Reserve",
