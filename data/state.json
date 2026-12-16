@@ -49,10 +49,6 @@
     "Active",
     "2026-12-16T02:07Z"
    ],
-   "Andrew Armstrong": [
-    "Active",
-    "2026-12-09T15:42Z"
-   ],
    "Andy Borregales": [
     "Active",
     "2026-12-12T01:17Z"
@@ -450,8 +446,8 @@
     "2026-12-16T21:26Z"
    ],
    "David Njoku": [
-    "Questionable",
-    "2026-12-16T01:19Z"
+    "Active",
+    "2026-12-16T21:39Z"
    ],
    "Dawson Knox": [
     "Active",
@@ -1150,8 +1146,8 @@
     "2026-12-14T05:25Z"
    ],
    "Kimani Vidal": [
-    "Doubtful",
-    "2026-12-16T01:20Z"
+    "Out",
+    "2026-12-16T21:39Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1182,8 +1178,8 @@
     "2026-12-16T01:29Z"
    ],
    "Kyren Williams": [
-    "Active",
-    "2026-12-14T04:50Z"
+    "Questionable",
+    "2026-12-16T21:35Z"
    ],
    "Ladd McConkey": [
     "Active",
@@ -1847,6 +1843,11 @@
    ]
   },
   "injuries_gone": {
+   "Andrew Armstrong": [
+    "Active",
+    "2026-12-16T21:41Z",
+    "2026-12-09T15:42Z"
+   ],
    "Austin Hooper": [
     "Active",
     "2026-12-16T19:06Z",
