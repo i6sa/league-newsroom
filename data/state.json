@@ -181,10 +181,6 @@
     "Active",
     "2026-12-09T00:07Z"
    ],
-   "Brian Robinson Jr.": [
-    "Injured Reserve",
-    "2026-12-09T18:27Z"
-   ],
    "Brian Thomas Jr.": [
     "Active",
     "2026-12-15T17:41Z"
@@ -244,10 +240,6 @@
    "Caleb Williams": [
     "Active",
     "2026-12-14T01:28Z"
-   ],
-   "Calvin Ridley": [
-    "Active",
-    "2026-12-16T02:22Z"
    ],
    "Cam Little": [
     "Active",
@@ -1341,6 +1333,10 @@
     "Active",
     "2026-12-15T02:35Z"
    ],
+   "Olamide Zaccheaus": [
+    "Active",
+    "2026-12-16T02:19Z"
+   ],
    "Ollie Gordon II": [
     "Doubtful",
     "2026-12-15T12:03Z"
@@ -1809,6 +1805,16 @@
     "2026-12-16T01:10Z",
     "2026-12-06T00:28Z"
    ],
+   "Brian Robinson Jr.": [
+    "Injured Reserve",
+    "2026-12-16T02:31Z",
+    "2026-12-09T18:27Z"
+   ],
+   "Calvin Ridley": [
+    "Active",
+    "2026-12-16T02:31Z",
+    "2026-12-16T02:22Z"
+   ],
    "Dan Villari": [
     "Out",
     "2026-12-15T21:28Z",
@@ -1823,11 +1829,6 @@
     "Questionable",
     "2026-12-15T19:26Z",
     "2026-12-15T12:03Z"
-   ],
-   "Olamide Zaccheaus": [
-    "Active",
-    "2026-12-16T02:30Z",
-    "2026-12-16T02:19Z"
    ],
    "Rhamondre Stevenson": [
     "Active",
