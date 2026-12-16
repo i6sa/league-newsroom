@@ -93,10 +93,6 @@
     "Active",
     "2026-12-10T00:20Z"
    ],
-   "Austin Trammell": [
-    "Active",
-    "2026-12-14T21:38Z"
-   ],
    "Baker Mayfield": [
     "Active",
     "2026-12-13T22:39Z"
@@ -1069,6 +1065,10 @@
     "Active",
     "2026-12-14T17:28Z"
    ],
+   "Keleki Latu": [
+    "Questionable",
+    "2026-12-16T00:20Z"
+   ],
    "Kendre Miller": [
     "Active",
     "2026-12-09T00:20Z"
@@ -1607,7 +1607,7 @@
    ],
    "Travis Hunter": [
     "Active",
-    "2026-12-10T21:50Z"
+    "2026-12-16T00:25Z"
    ],
    "Travis Kelce": [
     "Active",
@@ -1775,6 +1775,11 @@
    ]
   },
   "injuries_gone": {
+   "Austin Trammell": [
+    "Active",
+    "2026-12-16T00:33Z",
+    "2026-12-14T21:38Z"
+   ],
    "Dan Villari": [
     "Out",
     "2026-12-15T21:28Z",
