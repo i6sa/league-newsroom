@@ -93,10 +93,6 @@
     "Active",
     "2026-12-10T00:20Z"
    ],
-   "Austin Trammell": [
-    "Active",
-    "2026-12-14T21:38Z"
-   ],
    "Baker Mayfield": [
     "Active",
     "2026-12-13T22:39Z"
@@ -249,6 +245,10 @@
     "Active",
     "2026-12-14T01:28Z"
    ],
+   "Cam Little": [
+    "Active",
+    "2026-12-16T00:36Z"
+   ],
    "Cam Skattebo": [
     "Active",
     "2026-12-14T01:47Z"
@@ -382,8 +382,8 @@
     "2026-12-14T02:05Z"
    ],
    "D'Andre Swift": [
-    "Questionable",
-    "2026-12-15T12:03Z"
+    "Active",
+    "2026-12-16T00:39Z"
    ],
    "DJ Giddens": [
     "Active",
@@ -1779,6 +1779,11 @@
    ]
   },
   "injuries_gone": {
+   "Austin Trammell": [
+    "Active",
+    "2026-12-16T00:40Z",
+    "2026-12-14T21:38Z"
+   ],
    "Dan Villari": [
     "Out",
     "2026-12-15T21:28Z",
