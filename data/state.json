@@ -175,7 +175,7 @@
    ],
    "Brian Robinson Jr.": [
     "Injured Reserve",
-    "2026-12-16T18:56Z"
+    "2026-12-16T20:56Z"
    ],
    "Brian Thomas Jr.": [
     "Active",
@@ -1171,7 +1171,7 @@
    ],
    "Kyle Pitts Sr.": [
     "Questionable",
-    "2026-12-16T20:50Z"
+    "2026-12-16T20:56Z"
    ],
    "Kyle Williams": [
     "Active",
@@ -1320,10 +1320,6 @@
    "Michael Mayer": [
     "Active",
     "2026-12-14T16:51Z"
-   ],
-   "Michael Penix Jr.": [
-    "Injured Reserve",
-    "2026-12-10T20:49Z"
    ],
    "Michael Pittman Jr.": [
     "Active",
@@ -1865,6 +1861,11 @@
     "Injured Reserve",
     "2026-12-16T15:10Z",
     "2026-12-02T21:06Z"
+   ],
+   "Michael Penix Jr.": [
+    "Injured Reserve",
+    "2026-12-16T21:03Z",
+    "2026-12-10T20:49Z"
    ],
    "Zaire Mitchell-Paden": [
     "Active",
