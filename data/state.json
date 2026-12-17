@@ -757,10 +757,6 @@
     "Active",
     "2026-12-16T02:20Z"
    ],
-   "Jack Strand": [
-    "Active",
-    "2026-12-13T17:39Z"
-   ],
    "Jacob Cowing": [
     "Active",
     "2026-12-14T16:46Z"
@@ -1151,7 +1147,7 @@
    ],
    "Kyle Pitts Sr.": [
     "Questionable",
-    "2026-12-16T20:56Z"
+    "2026-12-17T20:08Z"
    ],
    "Kyle Williams": [
     "Active",
@@ -1559,7 +1555,7 @@
    ],
    "T.J. Hockenson": [
     "Questionable",
-    "2026-12-16T19:08Z"
+    "2026-12-17T20:11Z"
    ],
    "Tahj Brooks": [
     "Active",
@@ -1794,8 +1790,8 @@
     "2026-12-14T16:24Z"
    ],
    "Zachariah Branch": [
-    "Active",
-    "2026-12-15T03:12Z"
+    "Questionable",
+    "2026-12-17T20:17Z"
    ],
    "Zavion Thomas": [
     "Active",
@@ -1810,7 +1806,13 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jack Strand": [
+    "Active",
+    "2026-12-17T20:26Z",
+    "2026-12-13T17:39Z"
+   ]
+  },
   "news": [
    "50596866",
    "50596930",
