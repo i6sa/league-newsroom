@@ -49,10 +49,6 @@
     "Active",
     "2026-12-16T02:07Z"
    ],
-   "Andy Borregales": [
-    "Active",
-    "2026-12-12T01:17Z"
-   ],
    "Andy Dalton": [
     "Active",
     "2026-12-13T23:53Z"
@@ -331,7 +327,7 @@
    ],
    "Christian Watson": [
     "Active",
-    "2026-12-17T21:33Z"
+    "2026-12-17T21:34Z"
    ],
    "Chuba Hubbard": [
     "Active",
@@ -360,10 +356,6 @@
    "Cooper Kupp": [
     "Active",
     "2026-12-15T05:42Z"
-   ],
-   "Corey Kiner": [
-    "Active",
-    "2026-12-12T01:04Z"
    ],
    "Courtland Sutton": [
     "Active",
@@ -455,7 +447,7 @@
    ],
    "DeMario Douglas": [
     "Questionable",
-    "2026-12-17T21:38Z"
+    "2026-12-17T21:41Z"
    ],
    "DeVonta Smith": [
     "Active",
@@ -568,10 +560,6 @@
    "Eli Heidenreich": [
     "Active",
     "2026-12-15T12:02Z"
-   ],
-   "Eli Raridon": [
-    "Active",
-    "2026-12-11T22:13Z"
    ],
    "Eli Stowers": [
     "Active",
@@ -692,10 +680,6 @@
    "Haynes King": [
     "Active",
     "2026-12-14T16:28Z"
-   ],
-   "Hunter Henry": [
-    "Active",
-    "2026-12-11T05:05Z"
    ],
    "Ian Thomas": [
     "Active",
@@ -1165,10 +1149,6 @@
     "Injured Reserve",
     "2026-12-16T01:44Z"
    ],
-   "Lan Larison": [
-    "Active",
-    "2026-12-12T01:20Z"
-   ],
    "Laquon Treadwell": [
     "Active",
     "2026-12-13T21:41Z"
@@ -1200,10 +1180,6 @@
    "Mac Jones": [
     "Active",
     "2026-12-16T22:37Z"
-   ],
-   "Mack Hollins": [
-    "Active",
-    "2026-12-12T01:01Z"
    ],
    "Makai Lemon": [
     "Active",
@@ -1351,7 +1327,7 @@
    ],
    "Ollie Gordon II": [
     "Questionable",
-    "2026-12-17T19:59Z"
+    "2026-12-17T21:44Z"
    ],
    "Omar Cooper Jr.": [
     "Active",
@@ -1433,6 +1409,10 @@
     "Active",
     "2026-12-07T02:54Z"
    ],
+   "Rhamondre Stevenson": [
+    "Questionable",
+    "2026-12-17T21:40Z"
+   ],
    "Rico Dowdle": [
     "Active",
     "2026-12-15T05:27Z"
@@ -1456,10 +1436,6 @@
    "Rome Odunze": [
     "Active",
     "2026-12-14T01:23Z"
-   ],
-   "Romeo Doubs": [
-    "Active",
-    "2026-12-11T05:01Z"
    ],
    "Ryan Fitzgerald": [
     "Active",
@@ -1803,6 +1779,26 @@
    ]
   },
   "injuries_gone": {
+   "Andy Borregales": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-12T01:17Z"
+   ],
+   "Corey Kiner": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-12T01:04Z"
+   ],
+   "Eli Raridon": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-11T22:13Z"
+   ],
+   "Hunter Henry": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-11T05:05Z"
+   ],
    "Jack Strand": [
     "Active",
     "2026-12-17T20:26Z",
@@ -1812,6 +1808,21 @@
     "Active",
     "2026-12-17T21:19Z",
     "2026-12-14T01:06Z"
+   ],
+   "Lan Larison": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-12T01:20Z"
+   ],
+   "Mack Hollins": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-12T01:01Z"
+   ],
+   "Romeo Doubs": [
+    "Active",
+    "2026-12-17T21:51Z",
+    "2026-12-11T05:01Z"
    ],
    "Saquon Barkley": [
     "Active",
