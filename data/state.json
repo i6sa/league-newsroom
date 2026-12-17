@@ -49,6 +49,10 @@
     "Active",
     "2026-12-16T02:07Z"
    ],
+   "Andy Borregales": [
+    "Active",
+    "2026-12-12T01:17Z"
+   ],
    "Andy Dalton": [
     "Active",
     "2026-12-13T23:53Z"
@@ -214,8 +218,8 @@
     "2026-12-14T05:20Z"
    ],
    "Caleb Douglas": [
-    "Questionable",
-    "2026-12-16T22:03Z"
+    "Active",
+    "2026-12-17T21:45Z"
    ],
    "Caleb Lohner": [
     "Injured Reserve",
@@ -356,6 +360,10 @@
    "Cooper Kupp": [
     "Active",
     "2026-12-15T05:42Z"
+   ],
+   "Corey Kiner": [
+    "Active",
+    "2026-12-12T01:04Z"
    ],
    "Courtland Sutton": [
     "Active",
@@ -560,6 +568,10 @@
    "Eli Heidenreich": [
     "Active",
     "2026-12-15T12:02Z"
+   ],
+   "Eli Raridon": [
+    "Active",
+    "2026-12-11T22:13Z"
    ],
    "Eli Stowers": [
     "Active",
@@ -1149,6 +1161,10 @@
     "Injured Reserve",
     "2026-12-16T01:44Z"
    ],
+   "Lan Larison": [
+    "Active",
+    "2026-12-12T01:20Z"
+   ],
    "Laquon Treadwell": [
     "Active",
     "2026-12-13T21:41Z"
@@ -1180,6 +1196,10 @@
    "Mac Jones": [
     "Active",
     "2026-12-16T22:37Z"
+   ],
+   "Mack Hollins": [
+    "Active",
+    "2026-12-12T01:01Z"
    ],
    "Makai Lemon": [
     "Active",
@@ -1408,10 +1428,6 @@
    "Reggie Virgil": [
     "Active",
     "2026-12-07T02:54Z"
-   ],
-   "Rhamondre Stevenson": [
-    "Questionable",
-    "2026-12-17T21:40Z"
    ],
    "Rico Dowdle": [
     "Active",
@@ -1779,21 +1795,6 @@
    ]
   },
   "injuries_gone": {
-   "Andy Borregales": [
-    "Active",
-    "2026-12-17T21:51Z",
-    "2026-12-12T01:17Z"
-   ],
-   "Corey Kiner": [
-    "Active",
-    "2026-12-17T21:51Z",
-    "2026-12-12T01:04Z"
-   ],
-   "Eli Raridon": [
-    "Active",
-    "2026-12-17T21:51Z",
-    "2026-12-11T22:13Z"
-   ],
    "Hunter Henry": [
     "Active",
     "2026-12-17T21:51Z",
@@ -1809,15 +1810,10 @@
     "2026-12-17T21:19Z",
     "2026-12-14T01:06Z"
    ],
-   "Lan Larison": [
-    "Active",
-    "2026-12-17T21:51Z",
-    "2026-12-12T01:20Z"
-   ],
-   "Mack Hollins": [
-    "Active",
-    "2026-12-17T21:51Z",
-    "2026-12-12T01:01Z"
+   "Rhamondre Stevenson": [
+    "Questionable",
+    "2026-12-17T21:53Z",
+    "2026-12-17T21:40Z"
    ],
    "Romeo Doubs": [
     "Active",
