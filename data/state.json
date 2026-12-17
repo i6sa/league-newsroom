@@ -671,7 +671,7 @@
    ],
    "Harold Fannin Jr.": [
     "Questionable",
-    "2026-12-16T21:23Z"
+    "2026-12-17T21:16Z"
    ],
    "Harrison Bryant": [
     "Active",
@@ -1161,10 +1161,6 @@
     "Questionable",
     "2026-12-16T21:35Z"
    ],
-   "Ladd McConkey": [
-    "Active",
-    "2026-12-14T01:06Z"
-   ],
    "Lamar Jackson": [
     "Injured Reserve",
     "2026-12-16T01:44Z"
@@ -1188,6 +1184,10 @@
    "Luke Farrell": [
     "Active",
     "2026-12-16T04:21Z"
+   ],
+   "Luke Grimm": [
+    "Active",
+    "2026-12-17T21:07Z"
    ],
    "Luke Schoonmaker": [
     "Active",
@@ -1406,8 +1406,8 @@
     "2026-12-13T23:09Z"
    ],
    "Rachaad White": [
-    "Questionable",
-    "2026-12-16T21:22Z"
+    "Active",
+    "2026-12-17T21:13Z"
    ],
    "Raheim Sanders": [
     "Active",
@@ -1811,6 +1811,11 @@
     "Active",
     "2026-12-17T20:26Z",
     "2026-12-13T17:39Z"
+   ],
+   "Ladd McConkey": [
+    "Active",
+    "2026-12-17T21:19Z",
+    "2026-12-14T01:06Z"
    ]
   },
   "news": [
