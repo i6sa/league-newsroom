@@ -841,10 +841,6 @@
     "Active",
     "2026-12-14T00:34Z"
    ],
-   "Jaydn Ott": [
-    "Questionable",
-    "2026-12-18T19:02Z"
-   ],
    "Jaylen Waddle": [
     "Active",
     "2026-12-13T23:10Z"
@@ -1750,7 +1746,7 @@
     "2026-12-14T16:24Z"
    ],
    "Zachariah Branch": [
-    "Questionable",
+    "Active",
     "2026-12-17T20:27Z"
    ],
    "Zavion Thomas": [
@@ -1766,7 +1762,13 @@
     "2026-12-01T01:07Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jaydn Ott": [
+    "Questionable",
+    "2026-12-18T19:08Z",
+    "2026-12-18T19:02Z"
+   ]
+  },
   "news": [
    "50606063",
    "50606625",
