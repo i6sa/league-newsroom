@@ -629,10 +629,6 @@
     "Active",
     "2026-12-14T00:15Z"
    ],
-   "George Kittle": [
-    "Active",
-    "2026-12-14T04:47Z"
-   ],
    "George Pickens": [
     "Active",
     "2026-12-08T05:15Z"
@@ -997,10 +993,6 @@
     "Active",
     "2026-12-14T02:31Z"
    ],
-   "Justin Herbert": [
-    "Active",
-    "2026-12-14T01:08Z"
-   ],
    "Justin Jefferson": [
     "Active",
     "2026-12-11T04:31Z"
@@ -1107,7 +1099,7 @@
    ],
    "Kimani Vidal": [
     "Out",
-    "2026-12-16T21:41Z"
+    "2026-12-17T23:50Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1328,10 +1320,6 @@
    "Omar Cooper Jr.": [
     "Active",
     "2026-12-14T03:04Z"
-   ],
-   "Omarion Hampton": [
-    "Active",
-    "2026-12-14T01:07Z"
    ],
    "Oronde Gadsden": [
     "Active",
@@ -1614,8 +1602,8 @@
     "2026-12-14T02:57Z"
    ],
    "Tre' Harris": [
-    "Questionable",
-    "2026-12-17T19:58Z"
+    "Out",
+    "2026-12-17T23:50Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
@@ -1794,6 +1782,11 @@
     "2026-12-17T21:54Z",
     "2026-12-11T22:13Z"
    ],
+   "George Kittle": [
+    "Active",
+    "2026-12-18T00:04Z",
+    "2026-12-14T04:47Z"
+   ],
    "Hunter Henry": [
     "Active",
     "2026-12-17T21:51Z",
@@ -1809,6 +1802,11 @@
     "2026-12-17T23:50Z",
     "2026-12-14T16:46Z"
    ],
+   "Justin Herbert": [
+    "Active",
+    "2026-12-18T00:04Z",
+    "2026-12-14T01:08Z"
+   ],
    "Ladd McConkey": [
     "Active",
     "2026-12-17T21:19Z",
@@ -1823,6 +1821,11 @@
     "Active",
     "2026-12-17T21:54Z",
     "2026-12-12T01:01Z"
+   ],
+   "Omarion Hampton": [
+    "Active",
+    "2026-12-18T00:04Z",
+    "2026-12-14T01:07Z"
    ],
    "Romeo Doubs": [
     "Active",
