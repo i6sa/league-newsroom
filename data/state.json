@@ -175,7 +175,7 @@
    ],
    "Brock Bowers": [
     "Questionable",
-    "2026-12-17T22:34Z"
+    "2026-12-18T20:30Z"
    ],
    "Brock Purdy": [
     "Active",
@@ -307,7 +307,7 @@
    ],
    "Chris Boswell": [
     "Questionable",
-    "2026-12-17T18:23Z"
+    "2026-12-18T20:22Z"
    ],
    "Chris Brooks": [
     "Active",
@@ -440,6 +440,10 @@
    "Dawson Knox": [
     "Active",
     "2026-12-15T05:54Z"
+   ],
+   "De'Zhaun Stribling": [
+    "Injured Reserve",
+    "2026-12-18T20:18Z"
    ],
    "DeAndre Carter": [
     "Questionable",
@@ -1145,10 +1149,6 @@
     "Active",
     "2026-12-16T04:07Z"
    ],
-   "Luke Farrell": [
-    "Active",
-    "2026-12-16T04:21Z"
-   ],
    "Luke Grimm": [
     "Active",
     "2026-12-17T21:07Z"
@@ -1767,10 +1767,10 @@
    ]
   },
   "injuries_gone": {
-   "De'Zhaun Stribling": [
-    "Injured Reserve",
-    "2026-12-18T20:33Z",
-    "2026-12-18T20:18Z"
+   "Luke Farrell": [
+    "Active",
+    "2026-12-18T20:36Z",
+    "2026-12-16T04:21Z"
    ]
   },
   "news": [
