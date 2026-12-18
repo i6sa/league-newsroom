@@ -101,10 +101,6 @@
     "Active",
     "2026-12-15T04:37Z"
    ],
-   "Beaux Collins": [
-    "Active",
-    "2026-12-18T18:52Z"
-   ],
    "Behren Morton": [
     "Active",
     "2026-12-13T17:02Z"
@@ -1537,10 +1533,6 @@
     "Active",
     "2026-12-14T16:30Z"
    ],
-   "Teagan Quitoriano": [
-    "Questionable",
-    "2026-12-18T22:08Z"
-   ],
    "Ted Hurst III": [
     "Active",
     "2026-12-14T02:12Z"
@@ -1760,9 +1752,18 @@
    "Zay Flowers": [
     "Active",
     "2026-12-18T20:30Z"
+   ],
+   "Zay Jones": [
+    "Active",
+    "2026-12-01T01:07Z"
    ]
   },
   "injuries_gone": {
+   "Beaux Collins": [
+    "Active",
+    "2026-12-18T22:17Z",
+    "2026-12-18T18:52Z"
+   ],
    "Efton Chism III": [
     "Active",
     "2026-12-18T21:53Z",
@@ -1773,10 +1774,10 @@
     "2026-12-18T20:36Z",
     "2026-12-16T04:21Z"
    ],
-   "Zay Jones": [
-    "Active",
-    "2026-12-18T22:16Z",
-    "2026-12-01T01:07Z"
+   "Teagan Quitoriano": [
+    "Questionable",
+    "2026-12-18T22:17Z",
+    "2026-12-18T22:08Z"
    ]
   },
   "news": [
