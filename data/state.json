@@ -273,10 +273,6 @@
     "Active",
     "2026-12-14T16:38Z"
    ],
-   "Case Keenum": [
-    "Active",
-    "2026-12-13T17:40Z"
-   ],
    "CeeDee Lamb": [
     "Active",
     "2026-12-16T22:48Z"
@@ -359,7 +355,7 @@
    ],
    "Colston Loveland": [
     "Out",
-    "2026-12-15T19:44Z"
+    "2026-12-19T23:52Z"
    ],
    "Cooper Kupp": [
     "Active",
@@ -1177,10 +1173,6 @@
     "Active",
     "2026-12-09T02:48Z"
    ],
-   "Luther Burden III": [
-    "Active",
-    "2026-12-13T23:30Z"
-   ],
    "Malachi Corley": [
     "Active",
     "2026-12-16T02:25Z"
@@ -1432,10 +1424,6 @@
    "Ryan Flournoy": [
     "Active",
     "2026-12-08T05:54Z"
-   ],
-   "Salvon Ahmed": [
-    "Active",
-    "2026-12-16T02:36Z"
    ],
    "Sam Darnold": [
     "Active",
@@ -1779,6 +1767,11 @@
    ]
   },
   "injuries_gone": {
+   "Case Keenum": [
+    "Active",
+    "2026-12-19T23:55Z",
+    "2026-12-13T17:40Z"
+   ],
    "Cedric Tillman": [
     "Active",
     "2026-12-19T23:15Z",
@@ -1793,6 +1786,11 @@
     "Active",
     "2026-12-19T23:41Z",
     "2026-12-15T02:21Z"
+   ],
+   "Luther Burden III": [
+    "Active",
+    "2026-12-19T23:55Z",
+    "2026-12-13T23:30Z"
    ],
    "Makai Lemon": [
     "Active",
@@ -1813,6 +1811,11 @@
     "Active",
     "2026-12-19T21:03Z",
     "2026-12-12T20:30Z"
+   ],
+   "Salvon Ahmed": [
+    "Active",
+    "2026-12-19T23:55Z",
+    "2026-12-16T02:36Z"
    ],
    "Tank Bigsby": [
     "Active",
