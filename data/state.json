@@ -781,10 +781,6 @@
     "Active",
     "2026-12-16T02:50Z"
    ],
-   "Jake Elliott": [
-    "Active",
-    "2026-12-15T02:21Z"
-   ],
    "Jake Ferguson": [
     "Questionable",
     "2026-12-18T21:33Z"
@@ -1465,6 +1461,10 @@
     "Questionable",
     "2026-12-19T22:20Z"
    ],
+   "Saquon Barkley": [
+    "Out",
+    "2026-12-19T23:35Z"
+   ],
    "Savion Williams": [
     "Active",
     "2026-12-15T16:39Z"
@@ -1788,6 +1788,11 @@
     "Injured Reserve",
     "2026-12-19T20:53Z",
     "2026-12-09T18:22Z"
+   ],
+   "Jake Elliott": [
+    "Active",
+    "2026-12-19T23:41Z",
+    "2026-12-15T02:21Z"
    ],
    "Makai Lemon": [
     "Active",
