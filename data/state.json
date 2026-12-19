@@ -757,10 +757,6 @@
     "Active",
     "2026-12-14T00:29Z"
    ],
-   "Jadarian Price": [
-    "Injured Reserve",
-    "2026-12-09T18:22Z"
-   ],
    "Jahan Dotson": [
     "Active",
     "2026-12-15T02:53Z"
@@ -1293,10 +1289,6 @@
     "Active",
     "2026-12-16T02:18Z"
    ],
-   "Nick Mullens": [
-    "Active",
-    "2026-12-13T20:20Z"
-   ],
    "Nico Collins": [
     "Active",
     "2026-12-13T23:56Z"
@@ -1779,10 +1771,20 @@
    ]
   },
   "injuries_gone": {
+   "Jadarian Price": [
+    "Injured Reserve",
+    "2026-12-19T20:43Z",
+    "2026-12-09T18:22Z"
+   ],
    "Makai Lemon": [
     "Active",
     "2026-12-19T20:40Z",
     "2026-12-13T22:07Z"
+   ],
+   "Nick Mullens": [
+    "Active",
+    "2026-12-19T20:43Z",
+    "2026-12-13T20:20Z"
    ]
   },
   "news": [
