@@ -395,7 +395,7 @@
    ],
    "Dallas Goedert": [
     "Out",
-    "2026-12-17T20:58Z"
+    "2026-12-19T20:32Z"
    ],
    "Dallen Bentley": [
     "Active",
@@ -419,7 +419,7 @@
    ],
    "Darius Cooper": [
     "Out",
-    "2026-12-17T21:12Z"
+    "2026-12-19T20:32Z"
    ],
    "Darnell Mooney": [
     "Out",
@@ -1181,10 +1181,6 @@
     "Active",
     "2026-12-13T23:30Z"
    ],
-   "Makai Lemon": [
-    "Active",
-    "2026-12-13T22:07Z"
-   ],
    "Malachi Corley": [
     "Active",
     "2026-12-16T02:25Z"
@@ -1782,7 +1778,13 @@
     "2026-12-18T20:30Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Makai Lemon": [
+    "Active",
+    "2026-12-19T20:40Z",
+    "2026-12-13T22:07Z"
+   ]
+  },
   "news": [
    "50612050",
    "50612564",
