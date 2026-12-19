@@ -449,10 +449,6 @@
     "Questionable",
     "2026-12-18T21:41Z"
    ],
-   "DeVonta Smith": [
-    "Active",
-    "2026-12-13T21:52Z"
-   ],
    "DeeJay Dallas": [
     "Active",
     "2026-12-12T01:29Z"
@@ -584,6 +580,10 @@
    "Emmett Johnson": [
     "Active",
     "2026-12-14T03:54Z"
+   ],
+   "Erik Ezukanma": [
+    "Active",
+    "2026-12-19T01:13Z"
    ],
    "Evan Engram": [
     "Active",
@@ -1771,6 +1771,11 @@
     "Active",
     "2026-12-18T22:17Z",
     "2026-12-18T18:52Z"
+   ],
+   "DeVonta Smith": [
+    "Active",
+    "2026-12-19T01:21Z",
+    "2026-12-13T21:52Z"
    ],
    "Efton Chism III": [
     "Active",
