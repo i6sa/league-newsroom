@@ -1249,10 +1249,6 @@
     "Active",
     "2026-12-16T04:04Z"
    ],
-   "Michael Badgley": [
-    "Active",
-    "2026-12-19T20:51Z"
-   ],
    "Michael Mayer": [
     "Active",
     "2026-12-14T16:51Z"
@@ -1416,6 +1412,10 @@
    "Robert Henry Jr.": [
     "Active",
     "2026-12-14T16:50Z"
+   ],
+   "Robert Tonyan": [
+    "Active",
+    "2026-12-12T20:30Z"
    ],
    "Roman Wilson": [
     "Active",
@@ -1781,15 +1781,15 @@
     "2026-12-19T20:40Z",
     "2026-12-13T22:07Z"
    ],
+   "Michael Badgley": [
+    "Active",
+    "2026-12-19T21:02Z",
+    "2026-12-19T20:51Z"
+   ],
    "Nick Mullens": [
     "Active",
     "2026-12-19T20:43Z",
     "2026-12-13T20:20Z"
-   ],
-   "Robert Tonyan": [
-    "Active",
-    "2026-12-19T21:01Z",
-    "2026-12-12T20:30Z"
    ]
   },
   "news": [
