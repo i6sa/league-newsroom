@@ -813,10 +813,6 @@
     "Questionable",
     "2026-12-20T19:17Z"
    ],
-   "Jelani Woods": [
-    "Active",
-    "2026-12-14T16:45Z"
-   ],
    "Jeremiyah Love": [
     "Injured Reserve",
     "2026-12-19T21:06Z"
@@ -904,10 +900,6 @@
    "Josh Jacobs": [
     "Active",
     "2026-12-18T21:19Z"
-   ],
-   "Josh Johnson": [
-    "Active",
-    "2026-12-03T16:05Z"
    ],
    "Josh Oliver": [
     "Injured Reserve",
@@ -1438,8 +1430,8 @@
     "2026-12-20T18:14Z"
    ],
    "Teagan Quitoriano": [
-    "Questionable",
-    "2026-12-18T22:08Z"
+    "Out",
+    "2026-12-20T19:37Z"
    ],
    "Ted Hurst III": [
     "Active",
@@ -1460,10 +1452,6 @@
    "Theo Johnson": [
     "Active",
     "2026-12-20T16:52Z"
-   ],
-   "Tim Patrick": [
-    "Active",
-    "2026-12-14T16:45Z"
    ],
    "Tommy DeVito": [
     "Questionable",
@@ -1516,10 +1504,6 @@
    "Trevor Lawrence": [
     "Out",
     "2026-12-20T16:39Z"
-   ],
-   "Trey McBride": [
-    "Active",
-    "2026-12-07T01:44Z"
    ],
    "Trey Smack": [
     "Active",
@@ -1768,6 +1752,11 @@
     "2026-12-20T16:55Z",
     "2026-12-15T04:33Z"
    ],
+   "Jelani Woods": [
+    "Active",
+    "2026-12-20T19:41Z",
+    "2026-12-14T16:45Z"
+   ],
    "Joey Aguilar": [
     "Active",
     "2026-12-20T19:38Z",
@@ -1777,6 +1766,11 @@
     "Active",
     "2026-12-20T16:45Z",
     "2026-12-13T21:26Z"
+   ],
+   "Josh Johnson": [
+    "Active",
+    "2026-12-20T19:41Z",
+    "2026-12-03T16:05Z"
    ],
    "Kaden Wetjen": [
     "Active",
@@ -1832,6 +1826,16 @@
     "Active",
     "2026-12-20T16:45Z",
     "2026-12-14T16:30Z"
+   ],
+   "Tim Patrick": [
+    "Active",
+    "2026-12-20T19:41Z",
+    "2026-12-14T16:45Z"
+   ],
+   "Trey McBride": [
+    "Active",
+    "2026-12-20T19:41Z",
+    "2026-12-07T01:44Z"
    ],
    "Tyler Warren": [
     "Active",
