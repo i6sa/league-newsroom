@@ -226,8 +226,8 @@
     "2026-12-19T18:24Z"
    ],
    "Carnell Tate": [
-    "Questionable",
-    "2026-12-20T18:42Z"
+    "Out",
+    "2026-12-20T19:54Z"
    ],
    "Carson Beck": [
     "Active",
@@ -1325,10 +1325,6 @@
     "Active",
     "2026-12-20T02:30Z"
    ],
-   "Sam Ehlinger": [
-    "Active",
-    "2026-12-13T17:33Z"
-   ],
    "Sam Howell": [
     "Active",
     "2026-12-08T17:03Z"
@@ -1817,6 +1813,11 @@
     "Active",
     "2026-12-20T16:45Z",
     "2026-12-14T16:50Z"
+   ],
+   "Sam Ehlinger": [
+    "Active",
+    "2026-12-20T20:01Z",
+    "2026-12-13T17:33Z"
    ],
    "Stefon Diggs": [
     "Active",
