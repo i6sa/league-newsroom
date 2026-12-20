@@ -45,10 +45,6 @@
     "Active",
     "2026-12-16T02:07Z"
    ],
-   "Andy Dalton": [
-    "Active",
-    "2026-12-13T23:53Z"
-   ],
    "Anthony Gould": [
     "Active",
     "2026-12-14T02:07Z"
@@ -508,6 +504,10 @@
    "Drake Dabney": [
     "Active",
     "2026-12-20T00:46Z"
+   ],
+   "Drake London": [
+    "Out",
+    "2026-12-20T18:58Z"
    ],
    "Drake Maye": [
     "Out",
@@ -1676,6 +1676,11 @@
     "2026-12-20T16:41Z",
     "2026-12-14T16:27Z"
    ],
+   "Andy Dalton": [
+    "Active",
+    "2026-12-20T19:03Z",
+    "2026-12-13T23:53Z"
+   ],
    "Anthony Richardson Sr.": [
     "Active",
     "2026-12-20T16:45Z",
@@ -1710,11 +1715,6 @@
     "Active",
     "2026-12-20T16:52Z",
     "2026-12-16T20:33Z"
-   ],
-   "Drake London": [
-    "Active",
-    "2026-12-20T16:48Z",
-    "2026-12-13T21:51Z"
    ],
    "Drew Allar": [
     "Active",
