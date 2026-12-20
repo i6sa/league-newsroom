@@ -897,10 +897,6 @@
     "Injured Reserve",
     "2026-12-15T20:18Z"
    ],
-   "Justice Hill": [
-    "Questionable",
-    "2026-12-20T21:08Z"
-   ],
    "Justin Herbert": [
     "Active",
     "2026-12-18T04:50Z"
@@ -1084,6 +1080,10 @@
    "Malik Willis": [
     "Active",
     "2026-12-20T16:46Z"
+   ],
+   "Mark Andrews": [
+    "Active",
+    "2026-12-14T03:17Z"
    ],
    "Mark Redman": [
     "Active",
@@ -1763,6 +1763,11 @@
     "2026-12-20T19:41Z",
     "2026-12-03T16:05Z"
    ],
+   "Justice Hill": [
+    "Questionable",
+    "2026-12-20T21:17Z",
+    "2026-12-20T21:08Z"
+   ],
    "Kaden Wetjen": [
     "Active",
     "2026-12-20T16:52Z",
@@ -1787,11 +1792,6 @@
     "Active",
     "2026-12-20T20:09Z",
     "2026-12-20T00:44Z"
-   ],
-   "Mark Andrews": [
-    "Active",
-    "2026-12-20T21:15Z",
-    "2026-12-14T03:17Z"
    ],
    "Mitchell Tinsley": [
     "Active",
