@@ -49,10 +49,6 @@
     "Active",
     "2026-12-14T02:07Z"
    ],
-   "Anthony Smith": [
-    "Active",
-    "2026-12-19T23:57Z"
-   ],
    "Antonio Williams": [
     "Active",
     "2026-12-20T16:37Z"
@@ -368,6 +364,10 @@
    "Dallas Goedert": [
     "Out",
     "2026-12-19T20:32Z"
+   ],
+   "Dallen Bentley": [
+    "Active",
+    "2026-12-14T16:31Z"
    ],
    "Dalton Kincaid": [
     "Active",
@@ -954,8 +954,8 @@
     "2026-12-14T05:04Z"
    ],
    "KaVontae Turpin": [
-    "Questionable",
-    "2026-12-19T01:30Z"
+    "Active",
+    "2026-12-20T19:59Z"
    ],
    "Kaelon Black": [
     "Active",
@@ -1325,6 +1325,10 @@
     "Active",
     "2026-12-20T02:30Z"
    ],
+   "Sam Ehlinger": [
+    "Active",
+    "2026-12-13T17:33Z"
+   ],
    "Sam Howell": [
     "Active",
     "2026-12-08T17:03Z"
@@ -1654,6 +1658,11 @@
     "2026-12-20T16:45Z",
     "2026-12-13T21:33Z"
    ],
+   "Anthony Smith": [
+    "Active",
+    "2026-12-20T20:03Z",
+    "2026-12-19T23:57Z"
+   ],
    "Athan Kaliakmanis": [
     "Active",
     "2026-12-20T16:45Z",
@@ -1678,11 +1687,6 @@
     "Active",
     "2026-12-20T16:44Z",
     "2026-12-14T00:15Z"
-   ],
-   "Dallen Bentley": [
-    "Active",
-    "2026-12-20T19:59Z",
-    "2026-12-14T16:31Z"
    ],
    "Daniel Carlson": [
     "Active",
@@ -1813,11 +1817,6 @@
     "Active",
     "2026-12-20T16:45Z",
     "2026-12-14T16:50Z"
-   ],
-   "Sam Ehlinger": [
-    "Active",
-    "2026-12-20T20:01Z",
-    "2026-12-13T17:33Z"
    ],
    "Stefon Diggs": [
     "Active",
