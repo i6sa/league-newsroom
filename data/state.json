@@ -217,6 +217,10 @@
     "Active",
     "2026-12-14T02:25Z"
    ],
+   "Cairo Santos": [
+    "Active",
+    "2026-12-14T05:20Z"
+   ],
    "Caleb Douglas": [
     "Active",
     "2026-12-19T00:05Z"
@@ -224,10 +228,6 @@
    "Caleb Lohner": [
     "Injured Reserve",
     "2026-12-10T00:06Z"
-   ],
-   "Caleb Williams": [
-    "Active",
-    "2026-12-20T05:22Z"
    ],
    "Calvin Ridley": [
     "Active",
@@ -1767,10 +1767,10 @@
    ]
   },
   "injuries_gone": {
-   "Cairo Santos": [
+   "Caleb Williams": [
     "Active",
-    "2026-12-20T05:38Z",
-    "2026-12-14T05:20Z"
+    "2026-12-20T05:39Z",
+    "2026-12-20T05:22Z"
    ],
    "Camden Brown": [
     "Active",
