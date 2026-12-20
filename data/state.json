@@ -173,10 +173,6 @@
     "Active",
     "2026-12-18T04:43Z"
    ],
-   "Bryce Lance": [
-    "Active",
-    "2026-12-14T16:44Z"
-   ],
    "Bryce Young": [
     "Active",
     "2026-12-13T23:31Z"
@@ -1154,7 +1150,7 @@
     "2026-12-14T01:37Z"
    ],
    "Malik Willis": [
-    "Questionable",
+    "Active",
     "2026-12-19T18:20Z"
    ],
    "Mark Andrews": [
@@ -1619,7 +1615,7 @@
    ],
    "Tyler Shough": [
     "Out",
-    "2026-12-16T18:32Z"
+    "2026-12-20T16:35Z"
    ],
    "Tyler Warren": [
     "Active",
@@ -1725,6 +1721,11 @@
     "Active",
     "2026-12-20T16:45Z",
     "2026-12-14T16:50Z"
+   ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-20T16:46Z",
+    "2026-12-14T16:44Z"
    ],
    "CJ Williams": [
     "Active",
