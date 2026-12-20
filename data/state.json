@@ -215,7 +215,7 @@
    ],
    "Cam Skattebo": [
     "Active",
-    "2026-12-14T01:47Z"
+    "2026-12-20T23:13Z"
    ],
    "Cameron Dicker": [
     "Active",
@@ -693,6 +693,10 @@
     "Active",
     "2026-12-20T00:38Z"
    ],
+   "Jahan Dotson": [
+    "Active",
+    "2026-12-20T23:04Z"
+   ],
    "Jahmyr Gibbs": [
     "Active",
     "2026-12-18T20:51Z"
@@ -1016,10 +1020,6 @@
    "Kyle Monangai": [
     "Active",
     "2026-12-20T05:49Z"
-   ],
-   "Kyle Pitts Sr.": [
-    "Active",
-    "2026-12-18T18:27Z"
    ],
    "Kyle Williams": [
     "Active",
@@ -1579,7 +1579,7 @@
    ],
    "Zachariah Branch": [
     "Active",
-    "2026-12-18T19:20Z"
+    "2026-12-20T23:13Z"
    ],
    "Zamir White": [
     "Active",
@@ -1715,11 +1715,6 @@
     "2026-12-20T18:32Z",
     "2026-12-14T02:02Z"
    ],
-   "Jahan Dotson": [
-    "Active",
-    "2026-12-20T23:04Z",
-    "2026-12-15T02:53Z"
-   ],
    "Jake Moody": [
     "Active",
     "2026-12-20T20:48Z",
@@ -1774,6 +1769,11 @@
     "Active",
     "2026-12-20T16:42Z",
     "2026-12-14T01:41Z"
+   ],
+   "Kyle Pitts Sr.": [
+    "Active",
+    "2026-12-20T23:20Z",
+    "2026-12-18T18:27Z"
    ],
    "Laquon Treadwell": [
     "Active",
