@@ -231,7 +231,7 @@
    ],
    "Carson Beck": [
     "Active",
-    "2026-12-20T13:26Z"
+    "2026-12-20T19:43Z"
    ],
    "Carson Wentz": [
     "Active",
@@ -701,6 +701,10 @@
     "Active",
     "2026-12-18T21:09Z"
    ],
+   "Jacory Croskey-Merritt": [
+    "Active",
+    "2026-12-20T19:49Z"
+   ],
    "Jaden Bradley": [
     "Active",
     "2026-12-20T00:38Z"
@@ -811,7 +815,7 @@
    ],
    "Jaylen Wright": [
     "Active",
-    "2026-12-20T19:17Z"
+    "2026-12-20T19:47Z"
    ],
    "Jeremiyah Love": [
     "Injured Reserve",
@@ -1393,10 +1397,6 @@
     "Active",
     "2026-12-19T17:05Z"
    ],
-   "Stefon Diggs": [
-    "Active",
-    "2026-12-14T00:40Z"
-   ],
    "Stephen Carlson": [
     "Injured Reserve",
     "2026-12-15T22:31Z"
@@ -1742,11 +1742,6 @@
     "2026-12-20T18:32Z",
     "2026-12-14T02:02Z"
    ],
-   "Jacory Croskey-Merritt": [
-    "Active",
-    "2026-12-20T19:55Z",
-    "2026-12-20T19:49Z"
-   ],
    "Jaxson Dart": [
     "Injured Reserve",
     "2026-12-20T16:52Z",
@@ -1822,6 +1817,11 @@
     "2026-12-20T16:45Z",
     "2026-12-14T16:50Z"
    ],
+   "Stefon Diggs": [
+    "Active",
+    "2026-12-20T19:56Z",
+    "2026-12-14T00:40Z"
+   ],
    "Tanner Arkin": [
     "Active",
     "2026-12-20T16:42Z",
@@ -1849,7 +1849,6 @@
    ]
   },
   "news": [
-   "50618077",
    "50618212",
    "50622799",
    "50623183",
@@ -2148,7 +2147,8 @@
    "50834837",
    "50834001",
    "50838112",
-   "50839214"
+   "50839214",
+   "50839573"
   ],
   "trades": [
    "2026-08-24:Deion Jones-Zamir White",
