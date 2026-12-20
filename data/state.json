@@ -449,10 +449,6 @@
     "Active",
     "2026-12-19T00:35Z"
    ],
-   "Derrick Henry": [
-    "Active",
-    "2026-12-20T22:45Z"
-   ],
    "Devaughn Vele": [
     "Active",
     "2026-12-14T18:20Z"
@@ -620,10 +616,6 @@
    "Harrison Butker": [
     "Active",
     "2026-12-16T23:05Z"
-   ],
-   "Harrison Wallace III": [
-    "Active",
-    "2026-12-07T03:02Z"
    ],
    "Hassan Haskins": [
     "Active",
@@ -1659,6 +1651,11 @@
     "2026-12-20T19:12Z",
     "2026-12-14T05:33Z"
    ],
+   "Derrick Henry": [
+    "Active",
+    "2026-12-20T22:56Z",
+    "2026-12-20T22:45Z"
+   ],
    "Dominic Zvada": [
     "Active",
     "2026-12-20T16:52Z",
@@ -1693,6 +1690,11 @@
     "Active",
     "2026-12-20T18:45Z",
     "2026-12-14T01:57Z"
+   ],
+   "Harrison Wallace III": [
+    "Active",
+    "2026-12-20T22:56Z",
+    "2026-12-07T03:02Z"
    ],
    "Haynes King": [
     "Active",
