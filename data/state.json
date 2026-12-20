@@ -53,10 +53,6 @@
     "Active",
     "2026-12-14T02:07Z"
    ],
-   "Anthony Richardson Sr.": [
-    "Active",
-    "2026-12-13T21:33Z"
-   ],
    "Anthony Smith": [
     "Active",
     "2026-12-19T23:57Z"
@@ -72,10 +68,6 @@
    "Ashton Jeanty": [
     "Active",
     "2026-12-14T01:53Z"
-   ],
-   "Athan Kaliakmanis": [
-    "Active",
-    "2026-12-14T16:50Z"
    ],
    "Audric Estime": [
     "Active",
@@ -180,6 +172,10 @@
    "Brock Purdy": [
     "Active",
     "2026-12-18T04:43Z"
+   ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-14T16:44Z"
    ],
    "Bryce Young": [
     "Active",
@@ -527,7 +523,7 @@
    ],
    "Drew Ogletree": [
     "Out",
-    "2026-12-18T22:28Z"
+    "2026-12-20T16:43Z"
    ],
    "Drew Sample": [
     "Active",
@@ -673,6 +669,10 @@
     "Active",
     "2026-12-20T00:06Z"
    ],
+   "Haynes King": [
+    "Active",
+    "2026-12-14T16:28Z"
+   ],
    "Irv Charles": [
     "Active",
     "2026-12-18T00:58Z"
@@ -680,10 +680,6 @@
    "Isaac TeSlaa": [
     "Active",
     "2026-12-15T02:54Z"
-   ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-14T16:30Z"
    ],
    "Isaiah Davis": [
     "Active",
@@ -708,10 +704,6 @@
    "J.K. Dobbins": [
     "Active",
     "2026-12-15T05:18Z"
-   ],
-   "Ja'Kobi Lane": [
-    "Active",
-    "2026-12-14T01:26Z"
    ],
    "Ja'Marr Chase": [
     "Active",
@@ -901,10 +893,6 @@
     "Active",
     "2026-12-19T01:34Z"
    ],
-   "Jonathan Taylor": [
-    "Active",
-    "2026-12-13T21:26Z"
-   ],
    "Jonathon Brooks": [
     "Active",
     "2026-12-18T23:26Z"
@@ -940,10 +928,6 @@
    "Josh Cameron": [
     "Active",
     "2026-12-15T05:36Z"
-   ],
-   "Josh Cuevas": [
-    "Active",
-    "2026-12-14T01:13Z"
    ],
    "Josh Downs": [
     "Active",
@@ -1024,6 +1008,10 @@
    "Kaleb Johnson": [
     "Active",
     "2026-12-16T03:00Z"
+   ],
+   "Kalif Raymond": [
+    "Active",
+    "2026-12-20T16:27Z"
    ],
    "Kameron Johnson": [
     "Active",
@@ -1317,10 +1305,6 @@
     "Injured Reserve",
     "2026-12-14T22:39Z"
    ],
-   "Qadir Ismail": [
-    "Active",
-    "2026-12-15T00:11Z"
-   ],
    "Quentin Johnston": [
     "Active",
     "2026-12-18T05:18Z"
@@ -1377,10 +1361,6 @@
     "Active",
     "2026-12-15T05:27Z"
    ],
-   "Robert Henry Jr.": [
-    "Active",
-    "2026-12-14T16:50Z"
-   ],
    "Roman Wilson": [
     "Active",
     "2026-12-16T04:01Z"
@@ -1414,7 +1394,7 @@
     "2026-12-14T01:17Z"
    ],
    "Samaje Perine": [
-    "Questionable",
+    "Active",
     "2026-12-20T13:10Z"
    ],
    "Saquon Barkley": [
@@ -1500,10 +1480,6 @@
    "Tanner McKee": [
     "Active",
     "2026-12-20T02:41Z"
-   ],
-   "Taylen Green": [
-    "Active",
-    "2026-12-14T16:30Z"
    ],
    "Teagan Quitoriano": [
     "Questionable",
@@ -1639,7 +1615,7 @@
    ],
    "Tyler Loop": [
     "Active",
-    "2026-12-19T21:33Z"
+    "2026-12-20T16:33Z"
    ],
    "Tyler Shough": [
     "Out",
@@ -1740,10 +1716,15 @@
     "2026-12-20T16:41Z",
     "2026-12-14T16:27Z"
    ],
-   "Bryce Lance": [
+   "Anthony Richardson Sr.": [
     "Active",
-    "2026-12-20T16:44Z",
-    "2026-12-14T16:44Z"
+    "2026-12-20T16:45Z",
+    "2026-12-13T21:33Z"
+   ],
+   "Athan Kaliakmanis": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-14T16:50Z"
    ],
    "CJ Williams": [
     "Active",
@@ -1765,15 +1746,25 @@
     "2026-12-20T16:44Z",
     "2026-12-15T00:04Z"
    ],
-   "Haynes King": [
+   "Isaiah Bond": [
     "Active",
-    "2026-12-20T16:44Z",
-    "2026-12-14T16:28Z"
+    "2026-12-20T16:45Z",
+    "2026-12-14T16:30Z"
    ],
-   "Kalif Raymond": [
+   "Ja'Kobi Lane": [
     "Active",
-    "2026-12-20T16:44Z",
-    "2026-12-20T16:27Z"
+    "2026-12-20T16:45Z",
+    "2026-12-14T01:26Z"
+   ],
+   "Jonathan Taylor": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-13T21:26Z"
+   ],
+   "Josh Cuevas": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-14T01:13Z"
    ],
    "Kayshon Boutte": [
     "Active",
@@ -1790,6 +1781,16 @@
     "2026-12-20T16:44Z",
     "2026-12-14T16:30Z"
    ],
+   "Qadir Ismail": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-15T00:11Z"
+   ],
+   "Robert Henry Jr.": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-14T16:50Z"
+   ],
    "Sam Roush": [
     "Active",
     "2026-12-20T05:55Z",
@@ -1799,6 +1800,11 @@
     "Active",
     "2026-12-20T16:42Z",
     "2026-12-17T00:28Z"
+   ],
+   "Taylen Green": [
+    "Active",
+    "2026-12-20T16:45Z",
+    "2026-12-14T16:30Z"
    ]
   },
   "news": [
