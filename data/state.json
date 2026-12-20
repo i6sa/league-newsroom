@@ -13,10 +13,6 @@
     "Active",
     "2026-12-11T04:41Z"
    ],
-   "Adam Randall": [
-    "Active",
-    "2026-12-14T16:27Z"
-   ],
    "Adam Trautman": [
     "Active",
     "2026-12-15T03:00Z"
@@ -216,10 +212,6 @@
    "Cade Otton": [
     "Active",
     "2026-12-14T02:25Z"
-   ],
-   "Cairo Santos": [
-    "Active",
-    "2026-12-20T16:22Z"
    ],
    "Caleb Douglas": [
     "Active",
@@ -1779,6 +1771,16 @@
    ]
   },
   "injuries_gone": {
+   "Adam Randall": [
+    "Active",
+    "2026-12-20T16:35Z",
+    "2026-12-14T16:27Z"
+   ],
+   "Cairo Santos": [
+    "Active",
+    "2026-12-20T16:35Z",
+    "2026-12-20T16:22Z"
+   ],
    "Sam Roush": [
     "Active",
     "2026-12-20T05:55Z",
