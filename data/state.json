@@ -205,6 +205,10 @@
     "Active",
     "2026-12-14T02:25Z"
    ],
+   "Cairo Santos": [
+    "Active",
+    "2026-12-20T16:22Z"
+   ],
    "Caleb Douglas": [
     "Active",
     "2026-12-19T00:05Z"
@@ -1033,6 +1037,10 @@
     "Active",
     "2026-12-16T03:00Z"
    ],
+   "Kalif Raymond": [
+    "Active",
+    "2026-12-20T16:27Z"
+   ],
    "Kameron Johnson": [
     "Active",
     "2026-12-16T14:58Z"
@@ -1072,10 +1080,6 @@
    "Keon Coleman": [
     "Active",
     "2026-12-20T15:42Z"
-   ],
-   "Kevin Coleman Jr.": [
-    "Active",
-    "2026-12-14T01:41Z"
    ],
    "Khalil Herbert": [
     "Active",
@@ -1333,10 +1337,6 @@
     "Injured Reserve",
     "2026-12-14T22:39Z"
    ],
-   "Qadir Ismail": [
-    "Active",
-    "2026-12-15T00:11Z"
-   ],
    "Quentin Johnston": [
     "Active",
     "2026-12-18T05:18Z"
@@ -1505,10 +1505,6 @@
     "Active",
     "2026-12-18T21:02Z"
    ],
-   "Tanner Arkin": [
-    "Active",
-    "2026-12-17T00:28Z"
-   ],
    "Tanner Koziol": [
     "Active",
     "2026-12-16T04:00Z"
@@ -1650,7 +1646,7 @@
     "2026-12-14T05:01Z"
    ],
    "Tyler Loop": [
-    "Questionable",
+    "Active",
     "2026-12-19T21:33Z"
    ],
    "Tyler Shough": [
@@ -1762,11 +1758,6 @@
     "2026-12-20T16:40Z",
     "2026-12-15T12:02Z"
    ],
-   "Cairo Santos": [
-    "Active",
-    "2026-12-20T16:41Z",
-    "2026-12-20T16:22Z"
-   ],
    "Isaiah Bond": [
     "Active",
     "2026-12-20T16:41Z",
@@ -1777,6 +1768,16 @@
     "2026-12-20T16:41Z",
     "2026-12-17T00:09Z"
    ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-12-20T16:42Z",
+    "2026-12-14T01:41Z"
+   ],
+   "Qadir Ismail": [
+    "Active",
+    "2026-12-20T16:42Z",
+    "2026-12-15T00:11Z"
+   ],
    "Robert Henry Jr.": [
     "Active",
     "2026-12-20T16:41Z",
@@ -1786,6 +1787,11 @@
     "Active",
     "2026-12-20T05:55Z",
     "2026-12-14T16:19Z"
+   ],
+   "Tanner Arkin": [
+    "Active",
+    "2026-12-20T16:42Z",
+    "2026-12-17T00:28Z"
    ],
    "Taylen Green": [
     "Active",
