@@ -457,6 +457,10 @@
     "Questionable",
     "2026-12-19T20:29Z"
    ],
+   "DeVonta Smith": [
+    "Active",
+    "2026-12-20T00:26Z"
+   ],
    "DeeJay Dallas": [
     "Active",
     "2026-12-12T01:29Z"
@@ -560,10 +564,6 @@
    "Eli Heidenreich": [
     "Active",
     "2026-12-15T12:02Z"
-   ],
-   "Eli Stowers": [
-    "Active",
-    "2026-12-15T04:00Z"
    ],
    "Elic Ayomanor": [
     "Active",
@@ -1777,6 +1777,11 @@
     "Active",
     "2026-12-19T23:15Z",
     "2026-12-11T23:43Z"
+   ],
+   "Eli Stowers": [
+    "Active",
+    "2026-12-20T00:27Z",
+    "2026-12-15T04:00Z"
    ],
    "Jadarian Price": [
     "Injured Reserve",
