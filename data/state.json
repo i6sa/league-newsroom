@@ -13,10 +13,6 @@
     "Active",
     "2026-12-11T04:41Z"
    ],
-   "Adam Randall": [
-    "Active",
-    "2026-12-14T16:27Z"
-   ],
    "Adam Trautman": [
     "Active",
     "2026-12-15T03:00Z"
@@ -66,7 +62,7 @@
     "2026-12-19T23:57Z"
    ],
    "Antonio Williams": [
-    "Questionable",
+    "Active",
     "2026-12-20T12:49Z"
    ],
    "Ashton Dulin": [
@@ -76,10 +72,6 @@
    "Ashton Jeanty": [
     "Active",
     "2026-12-14T01:53Z"
-   ],
-   "Athan Kaliakmanis": [
-    "Active",
-    "2026-12-14T16:50Z"
    ],
    "Audric Estime": [
     "Active",
@@ -185,6 +177,10 @@
     "Active",
     "2026-12-18T04:43Z"
    ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-14T16:44Z"
+   ],
    "Bryce Young": [
     "Active",
     "2026-12-13T23:31Z"
@@ -208,10 +204,6 @@
    "Cade Otton": [
     "Active",
     "2026-12-14T02:25Z"
-   ],
-   "Cairo Santos": [
-    "Active",
-    "2026-12-20T16:22Z"
    ],
    "Caleb Douglas": [
     "Active",
@@ -701,10 +693,6 @@
     "Active",
     "2026-12-15T02:54Z"
    ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-14T16:30Z"
-   ],
    "Isaiah Davis": [
     "Active",
     "2026-12-16T02:47Z"
@@ -1049,10 +1037,6 @@
     "Active",
     "2026-12-16T14:58Z"
    ],
-   "Kayshon Boutte": [
-    "Active",
-    "2026-12-17T00:09Z"
-   ],
    "Kaytron Allen": [
     "Active",
     "2026-12-14T02:46Z"
@@ -1088,6 +1072,10 @@
    "Keon Coleman": [
     "Active",
     "2026-12-20T15:42Z"
+   ],
+   "Kevin Coleman Jr.": [
+    "Active",
+    "2026-12-14T01:41Z"
    ],
    "Khalil Herbert": [
     "Active",
@@ -1269,6 +1257,10 @@
     "Active",
     "2026-12-15T04:22Z"
    ],
+   "Mitchell Tinsley": [
+    "Active",
+    "2026-12-14T16:30Z"
+   ],
    "Myles Price": [
     "Active",
     "2026-12-18T23:50Z"
@@ -1359,7 +1351,7 @@
    ],
    "Quinshon Judkins": [
     "Out",
-    "2026-12-18T18:30Z"
+    "2026-12-20T16:36Z"
    ],
    "RJ Harvey": [
     "Active",
@@ -1400,10 +1392,6 @@
    "Rico Dowdle": [
     "Active",
     "2026-12-15T05:27Z"
-   ],
-   "Robert Henry Jr.": [
-    "Active",
-    "2026-12-14T16:50Z"
    ],
    "Roman Wilson": [
     "Active",
@@ -1517,6 +1505,10 @@
     "Active",
     "2026-12-18T21:02Z"
    ],
+   "Tanner Arkin": [
+    "Active",
+    "2026-12-17T00:28Z"
+   ],
    "Tanner Koziol": [
     "Active",
     "2026-12-16T04:00Z"
@@ -1524,10 +1516,6 @@
    "Tanner McKee": [
     "Active",
     "2026-12-20T02:41Z"
-   ],
-   "Taylen Green": [
-    "Active",
-    "2026-12-14T16:30Z"
    ],
    "Teagan Quitoriano": [
     "Questionable",
@@ -1759,35 +1747,50 @@
    ]
   },
   "injuries_gone": {
-   "Bryce Lance": [
+   "Adam Randall": [
     "Active",
-    "2026-12-20T16:40Z",
-    "2026-12-14T16:44Z"
+    "2026-12-20T16:41Z",
+    "2026-12-14T16:27Z"
+   ],
+   "Athan Kaliakmanis": [
+    "Active",
+    "2026-12-20T16:41Z",
+    "2026-12-14T16:50Z"
    ],
    "CJ Williams": [
     "Active",
     "2026-12-20T16:40Z",
     "2026-12-15T12:02Z"
    ],
-   "Kevin Coleman Jr.": [
+   "Cairo Santos": [
     "Active",
-    "2026-12-20T16:40Z",
-    "2026-12-14T01:41Z"
+    "2026-12-20T16:41Z",
+    "2026-12-20T16:22Z"
    ],
-   "Mitchell Tinsley": [
+   "Isaiah Bond": [
     "Active",
-    "2026-12-20T16:40Z",
+    "2026-12-20T16:41Z",
     "2026-12-14T16:30Z"
+   ],
+   "Kayshon Boutte": [
+    "Active",
+    "2026-12-20T16:41Z",
+    "2026-12-17T00:09Z"
+   ],
+   "Robert Henry Jr.": [
+    "Active",
+    "2026-12-20T16:41Z",
+    "2026-12-14T16:50Z"
    ],
    "Sam Roush": [
     "Active",
     "2026-12-20T05:55Z",
     "2026-12-14T16:19Z"
    ],
-   "Tanner Arkin": [
+   "Taylen Green": [
     "Active",
-    "2026-12-20T16:40Z",
-    "2026-12-17T00:28Z"
+    "2026-12-20T16:41Z",
+    "2026-12-14T16:30Z"
    ]
   },
   "news": [
