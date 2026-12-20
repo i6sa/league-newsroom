@@ -129,10 +129,6 @@
     "Active",
     "2026-12-13T22:28Z"
    ],
-   "Brennan Presley": [
-    "Active",
-    "2026-12-14T16:40Z"
-   ],
    "Brenton Strange": [
     "Active",
     "2026-12-15T14:54Z"
@@ -1057,10 +1053,6 @@
     "Active",
     "2026-12-16T04:07Z"
    ],
-   "Lil'Jordan Humphrey": [
-    "Active",
-    "2026-12-20T00:44Z"
-   ],
    "Luke Schoonmaker": [
     "Active",
     "2026-12-09T02:48Z"
@@ -1509,10 +1501,6 @@
     "Active",
     "2026-12-20T16:19Z"
    ],
-   "Ty Simpson": [
-    "Active",
-    "2026-12-13T20:25Z"
-   ],
    "Tylan Wallace": [
     "Active",
     "2026-12-15T02:42Z"
@@ -1657,6 +1645,11 @@
     "2026-12-20T16:48Z",
     "2026-12-13T21:48Z"
    ],
+   "Brennan Presley": [
+    "Active",
+    "2026-12-20T20:09Z",
+    "2026-12-14T16:40Z"
+   ],
    "Bryce Lance": [
     "Active",
     "2026-12-20T16:46Z",
@@ -1792,6 +1785,11 @@
     "2026-12-20T19:14Z",
     "2026-12-13T21:41Z"
    ],
+   "Lil'Jordan Humphrey": [
+    "Active",
+    "2026-12-20T20:09Z",
+    "2026-12-20T00:44Z"
+   ],
    "Mitchell Tinsley": [
     "Active",
     "2026-12-20T16:44Z",
@@ -1846,6 +1844,11 @@
     "Active",
     "2026-12-20T19:41Z",
     "2026-12-07T01:44Z"
+   ],
+   "Ty Simpson": [
+    "Active",
+    "2026-12-20T20:09Z",
+    "2026-12-13T20:25Z"
    ],
    "Tyler Warren": [
     "Active",
