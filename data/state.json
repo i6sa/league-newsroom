@@ -387,7 +387,7 @@
    ],
    "Darren Waller": [
     "Out",
-    "2026-12-20T16:41Z"
+    "2026-12-21T17:05Z"
    ],
    "Davante Adams": [
     "Injured Reserve",
@@ -629,6 +629,10 @@
     "Active",
     "2026-12-20T00:06Z"
    ],
+   "Haynes King": [
+    "Active",
+    "2026-12-21T17:05Z"
+   ],
    "Irv Charles": [
     "Active",
     "2026-12-18T00:58Z"
@@ -676,10 +680,6 @@
    "Jack Endries": [
     "Active",
     "2026-12-16T02:20Z"
-   ],
-   "Jack Strand": [
-    "Active",
-    "2026-12-21T17:03Z"
    ],
    "Jacob Saylors": [
     "Active",
@@ -748,10 +748,6 @@
    "Jalen Reagor": [
     "Questionable",
     "2026-12-20T20:39Z"
-   ],
-   "Jam Miller": [
-    "Active",
-    "2026-12-21T17:03Z"
    ],
    "James Cook III": [
     "Active",
@@ -1185,10 +1181,6 @@
     "Active",
     "2026-12-15T02:35Z"
    ],
-   "Olamide Zaccheaus": [
-    "Active",
-    "2026-12-21T17:03Z"
-   ],
    "Ollie Gordon II": [
     "Out",
     "2026-12-20T16:38Z"
@@ -1621,10 +1613,20 @@
     "2026-12-21T15:57Z",
     "2026-12-13T17:32Z"
    ],
+   "Jack Strand": [
+    "Active",
+    "2026-12-21T17:06Z",
+    "2026-12-21T17:03Z"
+   ],
    "Jalen Tolbert": [
     "Active",
     "2026-12-21T16:01Z",
     "2026-12-15T03:15Z"
+   ],
+   "Jam Miller": [
+    "Active",
+    "2026-12-21T17:06Z",
+    "2026-12-21T17:03Z"
    ],
    "Josh Oliver": [
     "Injured Reserve",
@@ -1635,6 +1637,11 @@
     "Active",
     "2026-12-21T05:53Z",
     "2026-12-14T05:04Z"
+   ],
+   "Olamide Zaccheaus": [
+    "Active",
+    "2026-12-21T17:06Z",
+    "2026-12-21T17:03Z"
    ],
    "Tai Felton": [
     "Active",
