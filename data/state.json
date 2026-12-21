@@ -126,16 +126,12 @@
     "2026-12-21T00:50Z"
    ],
    "Brady Cook": [
-    "Out",
-    "2026-12-20T17:13Z"
+    "Active",
+    "2026-12-21T17:33Z"
    ],
    "Braelon Allen": [
     "Active",
     "2026-12-21T01:01Z"
-   ],
-   "Brandin Cooks": [
-    "Active",
-    "2026-12-21T17:42Z"
    ],
    "Brandon Aubrey": [
     "Active",
@@ -403,7 +399,7 @@
    ],
    "Dallas Goedert": [
     "Out",
-    "2026-12-19T20:32Z"
+    "2026-12-21T17:40Z"
    ],
    "Dallen Bentley": [
     "Active",
@@ -573,9 +569,17 @@
     "Active",
     "2026-12-21T01:17Z"
    ],
+   "Easton Stick": [
+    "Out",
+    "2026-12-20T17:09Z"
+   ],
    "Eddy Pineiro": [
     "Active",
     "2026-12-19T01:50Z"
+   ],
+   "Eli Heidenreich": [
+    "Active",
+    "2026-12-21T17:41Z"
    ],
    "Eli Stowers": [
     "Active",
@@ -748,10 +752,6 @@
    "Jack Strand": [
     "Active",
     "2026-12-21T17:03Z"
-   ],
-   "Jacob Cowing": [
-    "Active",
-    "2026-12-21T17:42Z"
    ],
    "Jacob Saylors": [
     "Active",
@@ -1029,6 +1029,10 @@
     "Active",
     "2026-12-20T20:14Z"
    ],
+   "Kaden Wetjen": [
+    "Active",
+    "2026-12-21T17:41Z"
+   ],
    "Kaelon Black": [
     "Active",
     "2026-12-18T05:26Z"
@@ -1112,10 +1116,6 @@
    "Konata Mumpfield": [
     "Active",
     "2026-12-21T02:17Z"
-   ],
-   "Kurtis Rourke": [
-    "Active",
-    "2026-12-21T17:42Z"
    ],
    "Kyle McCord": [
     "Active",
@@ -1307,7 +1307,7 @@
    ],
    "Ollie Gordon II": [
     "Out",
-    "2026-12-20T16:38Z"
+    "2026-12-21T17:33Z"
    ],
    "Omar Cooper Jr.": [
     "Active",
@@ -1759,20 +1759,25 @@
    ]
   },
   "injuries_gone": {
+   "Brandin Cooks": [
+    "Active",
+    "2026-12-21T17:46Z",
+    "2026-12-21T17:42Z"
+   ],
    "Chig Okonkwo": [
     "Active",
     "2026-12-21T15:10Z",
     "2026-12-14T03:23Z"
    ],
-   "Eli Heidenreich": [
-    "Active",
-    "2026-12-21T17:45Z",
-    "2026-12-21T17:41Z"
-   ],
    "Ja'Tavion Sanders": [
     "Active",
     "2026-12-21T15:57Z",
     "2026-12-13T17:32Z"
+   ],
+   "Jacob Cowing": [
+    "Active",
+    "2026-12-21T17:46Z",
+    "2026-12-21T17:42Z"
    ],
    "Jalen Tolbert": [
     "Active",
@@ -1794,10 +1799,10 @@
     "2026-12-21T05:53Z",
     "2026-12-14T05:04Z"
    ],
-   "Kaden Wetjen": [
+   "Kurtis Rourke": [
     "Active",
-    "2026-12-21T17:45Z",
-    "2026-12-21T17:41Z"
+    "2026-12-21T17:46Z",
+    "2026-12-21T17:42Z"
    ],
    "Tai Felton": [
     "Active",
