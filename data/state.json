@@ -173,6 +173,10 @@
     "Out",
     "2026-12-20T16:44Z"
    ],
+   "C.J. Stroud": [
+    "Active",
+    "2026-12-21T02:04Z"
+   ],
    "CJ Daniels": [
     "Active",
     "2026-12-16T03:51Z"
@@ -356,10 +360,6 @@
    "Dalton Kincaid": [
     "Active",
     "2026-12-20T15:36Z"
-   ],
-   "Dalton Schultz": [
-    "Active",
-    "2026-12-14T02:34Z"
    ],
    "Daniel Jones": [
     "Active",
@@ -1079,7 +1079,7 @@
    ],
    "Marvin Harrison Jr.": [
     "Active",
-    "2026-12-14T02:27Z"
+    "2026-12-21T02:13Z"
    ],
    "Marvin Mims Jr.": [
     "Active",
@@ -1351,7 +1351,7 @@
    ],
    "Tank Dell": [
     "Active",
-    "2026-12-18T21:02Z"
+    "2026-12-21T02:10Z"
    ],
    "Tanner Koziol": [
     "Active",
@@ -1527,7 +1527,7 @@
    ],
    "Woody Marks": [
     "Active",
-    "2026-12-14T00:16Z"
+    "2026-12-21T02:07Z"
    ],
    "Xavier Gipson": [
     "Active",
@@ -1614,11 +1614,6 @@
     "2026-12-20T16:46Z",
     "2026-12-14T16:44Z"
    ],
-   "C.J. Stroud": [
-    "Active",
-    "2026-12-21T02:08Z",
-    "2026-12-14T00:01Z"
-   ],
    "CJ Williams": [
     "Active",
     "2026-12-20T16:40Z",
@@ -1643,6 +1638,11 @@
     "Active",
     "2026-12-20T20:04Z",
     "2026-12-14T16:31Z"
+   ],
+   "Dalton Schultz": [
+    "Active",
+    "2026-12-21T02:22Z",
+    "2026-12-14T02:34Z"
    ],
    "Daniel Bellinger": [
     "Active",
