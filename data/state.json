@@ -57,6 +57,10 @@
     "Active",
     "2026-12-21T00:04Z"
    ],
+   "Anthony Smith": [
+    "Active",
+    "2026-12-21T17:12Z"
+   ],
    "Antonio Williams": [
     "Active",
     "2026-12-20T23:54Z"
@@ -1349,10 +1353,6 @@
     "Active",
     "2026-12-20T02:30Z"
    ],
-   "Sam Ehlinger": [
-    "Active",
-    "2026-12-21T17:13Z"
-   ],
    "Sam Howell": [
     "Active",
     "2026-12-08T17:03Z"
@@ -1440,10 +1440,6 @@
    "Tank Dell": [
     "Active",
     "2026-12-21T02:10Z"
-   ],
-   "Tanner Arkin": [
-    "Active",
-    "2026-12-21T17:16Z"
    ],
    "Tanner Koziol": [
     "Active",
@@ -1675,11 +1671,6 @@
    ]
   },
   "injuries_gone": {
-   "Anthony Smith": [
-    "Active",
-    "2026-12-21T17:21Z",
-    "2026-12-21T17:12Z"
-   ],
    "Chig Okonkwo": [
     "Active",
     "2026-12-21T15:10Z",
@@ -1710,10 +1701,20 @@
     "2026-12-21T05:53Z",
     "2026-12-14T05:04Z"
    ],
+   "Sam Ehlinger": [
+    "Active",
+    "2026-12-21T17:22Z",
+    "2026-12-21T17:13Z"
+   ],
    "Tai Felton": [
     "Active",
     "2026-12-21T05:50Z",
     "2026-12-12T01:08Z"
+   ],
+   "Tanner Arkin": [
+    "Active",
+    "2026-12-21T17:22Z",
+    "2026-12-21T17:16Z"
    ]
   },
   "news": [
