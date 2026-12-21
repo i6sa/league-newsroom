@@ -57,10 +57,6 @@
     "Active",
     "2026-12-21T00:04Z"
    ],
-   "Anthony Smith": [
-    "Active",
-    "2026-12-21T17:12Z"
-   ],
    "Antonio Williams": [
     "Active",
     "2026-12-20T23:54Z"
@@ -378,8 +374,8 @@
     "2026-12-19T20:32Z"
    ],
    "Dallen Bentley": [
-    "Out",
-    "2026-12-20T19:58Z"
+    "Active",
+    "2026-12-21T17:13Z"
    ],
    "Dalton Kincaid": [
     "Active",
@@ -431,7 +427,7 @@
    ],
    "DeAndre Carter": [
     "Out",
-    "2026-12-20T23:53Z"
+    "2026-12-21T17:15Z"
    ],
    "DeMario Douglas": [
     "Questionable",
@@ -679,7 +675,7 @@
    ],
    "Isiah Pacheco": [
     "Out",
-    "2026-12-20T23:53Z"
+    "2026-12-21T17:15Z"
    ],
    "J.J. McCarthy": [
     "Active",
@@ -1090,8 +1086,8 @@
     "2026-12-16T04:07Z"
    ],
    "Lil'Jordan Humphrey": [
-    "Out",
-    "2026-12-20T20:09Z"
+    "Active",
+    "2026-12-21T17:13Z"
    ],
    "Luke Schoonmaker": [
     "Active",
@@ -1128,6 +1124,10 @@
    "Malik Willis": [
     "Active",
     "2026-12-20T23:46Z"
+   ],
+   "MarShawn Lloyd": [
+    "Active",
+    "2026-12-21T17:16Z"
    ],
    "Mark Andrews": [
     "Active",
@@ -1349,6 +1349,10 @@
     "Active",
     "2026-12-20T02:30Z"
    ],
+   "Sam Ehlinger": [
+    "Active",
+    "2026-12-21T17:13Z"
+   ],
    "Sam Howell": [
     "Active",
     "2026-12-08T17:03Z"
@@ -1395,7 +1399,7 @@
    ],
    "Sione Vaki": [
     "Out",
-    "2026-12-20T23:53Z"
+    "2026-12-21T17:15Z"
    ],
    "Skyler Bell": [
     "Active",
@@ -1436,6 +1440,10 @@
    "Tank Dell": [
     "Active",
     "2026-12-21T02:10Z"
+   ],
+   "Tanner Arkin": [
+    "Active",
+    "2026-12-21T17:16Z"
    ],
    "Tanner Koziol": [
     "Active",
@@ -1667,6 +1675,11 @@
    ]
   },
   "injuries_gone": {
+   "Anthony Smith": [
+    "Active",
+    "2026-12-21T17:21Z",
+    "2026-12-21T17:12Z"
+   ],
    "Chig Okonkwo": [
     "Active",
     "2026-12-21T15:10Z",
