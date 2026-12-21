@@ -649,6 +649,10 @@
     "Active",
     "2026-12-14T02:09Z"
    ],
+   "Ja'Kobi Lane": [
+    "Active",
+    "2026-12-21T01:41Z"
+   ],
    "Ja'Marr Chase": [
     "Active",
     "2026-12-20T23:51Z"
@@ -672,6 +676,10 @@
    "Jacob Saylors": [
     "Active",
     "2026-12-18T21:09Z"
+   ],
+   "Jacoby Brissett": [
+    "Active",
+    "2026-12-21T01:39Z"
    ],
    "Jacory Croskey-Merritt": [
     "Active",
@@ -1021,10 +1029,6 @@
     "Active",
     "2026-12-18T05:14Z"
    ],
-   "Lamar Jackson": [
-    "Injured Reserve",
-    "2026-12-16T01:44Z"
-   ],
    "LeQuint Allen Jr.": [
     "Questionable",
     "2026-12-20T20:28Z"
@@ -1096,10 +1100,6 @@
    "Matt Gay": [
     "Active",
     "2026-12-14T05:44Z"
-   ],
-   "Matt Hibner": [
-    "Active",
-    "2026-12-15T04:44Z"
    ],
    "Matthew Golden": [
     "Active",
@@ -1704,16 +1704,6 @@
     "2026-12-20T20:11Z",
     "2026-12-15T05:18Z"
    ],
-   "Ja'Kobi Lane": [
-    "Active",
-    "2026-12-20T16:45Z",
-    "2026-12-14T01:26Z"
-   ],
-   "Jacoby Brissett": [
-    "Active",
-    "2026-12-20T18:32Z",
-    "2026-12-14T02:02Z"
-   ],
    "Jake Moody": [
     "Active",
     "2026-12-20T20:48Z",
@@ -1779,6 +1769,11 @@
     "2026-12-20T16:42Z",
     "2026-12-14T01:41Z"
    ],
+   "Lamar Jackson": [
+    "Injured Reserve",
+    "2026-12-21T01:46Z",
+    "2026-12-16T01:44Z"
+   ],
    "Laquon Treadwell": [
     "Active",
     "2026-12-20T19:14Z",
@@ -1793,6 +1788,11 @@
     "Active",
     "2026-12-20T21:18Z",
     "2026-12-14T03:17Z"
+   ],
+   "Matt Hibner": [
+    "Active",
+    "2026-12-21T01:46Z",
+    "2026-12-15T04:44Z"
    ],
    "Max Brosmer": [
     "Active",
