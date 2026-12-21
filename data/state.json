@@ -349,10 +349,6 @@
     "Injured Reserve",
     "2026-12-16T01:39Z"
    ],
-   "Cole Payton": [
-    "Active",
-    "2026-12-21T17:40Z"
-   ],
    "Colson Yankoff": [
     "Active",
     "2026-12-18T21:50Z"
@@ -541,6 +537,10 @@
     "Out",
     "2026-12-14T16:43Z"
    ],
+   "Drew Allar": [
+    "Active",
+    "2026-12-21T17:41Z"
+   ],
    "Drew Ogletree": [
     "Out",
     "2026-12-21T17:18Z"
@@ -564,6 +564,10 @@
    "Eddy Pineiro": [
     "Active",
     "2026-12-19T01:50Z"
+   ],
+   "Eli Heidenreich": [
+    "Active",
+    "2026-12-21T17:41Z"
    ],
    "Eli Stowers": [
     "Active",
@@ -870,8 +874,8 @@
     "2026-12-21T17:30Z"
    ],
    "Jelani Woods": [
-    "Out",
-    "2026-12-20T19:39Z"
+    "Active",
+    "2026-12-21T17:38Z"
    ],
    "Jeremiyah Love": [
     "Injured Reserve",
@@ -1012,6 +1016,10 @@
    "KaVontae Turpin": [
     "Active",
     "2026-12-20T20:14Z"
+   ],
+   "Kaden Wetjen": [
+    "Active",
+    "2026-12-21T17:41Z"
    ],
    "Kaelon Black": [
     "Active",
@@ -1538,8 +1546,8 @@
     "2026-12-20T16:52Z"
    ],
    "Tim Patrick": [
-    "Out",
-    "2026-12-20T20:17Z"
+    "Active",
+    "2026-12-21T17:38Z"
    ],
    "Tommy DeVito": [
     "Questionable",
@@ -1744,15 +1752,10 @@
     "2026-12-21T15:10Z",
     "2026-12-14T03:23Z"
    ],
-   "Drew Allar": [
+   "Cole Payton": [
     "Active",
-    "2026-12-21T17:43Z",
-    "2026-12-21T17:41Z"
-   ],
-   "Eli Heidenreich": [
-    "Active",
-    "2026-12-21T17:43Z",
-    "2026-12-21T17:41Z"
+    "2026-12-21T17:44Z",
+    "2026-12-21T17:40Z"
    ],
    "Ja'Tavion Sanders": [
     "Active",
@@ -1778,11 +1781,6 @@
     "Active",
     "2026-12-21T05:53Z",
     "2026-12-14T05:04Z"
-   ],
-   "Kaden Wetjen": [
-    "Active",
-    "2026-12-21T17:43Z",
-    "2026-12-21T17:41Z"
    ],
    "Tai Felton": [
     "Active",
