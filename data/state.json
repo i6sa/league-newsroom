@@ -189,10 +189,6 @@
     "Active",
     "2026-12-16T03:51Z"
    ],
-   "CJ Williams": [
-    "Active",
-    "2026-12-21T17:24Z"
-   ],
    "Cade Klubnik": [
     "Active",
     "2026-12-21T15:02Z"
@@ -260,6 +256,10 @@
    "Carter Bradley": [
     "Active",
     "2026-12-20T01:42Z"
+   ],
+   "Carter Runyon": [
+    "Out",
+    "2026-12-20T19:58Z"
    ],
    "Case Keenum": [
     "Active",
@@ -848,6 +848,10 @@
    "Joe Burrow": [
     "Active",
     "2026-12-21T01:42Z"
+   ],
+   "Joe Fagnano": [
+    "Active",
+    "2026-12-21T17:15Z"
    ],
    "Joe Milton III": [
     "Doubtful",
@@ -1687,6 +1691,11 @@
    ]
   },
   "injuries_gone": {
+   "CJ Williams": [
+    "Active",
+    "2026-12-21T17:29Z",
+    "2026-12-21T17:24Z"
+   ],
    "Chig Okonkwo": [
     "Active",
     "2026-12-21T15:10Z",
@@ -1706,11 +1715,6 @@
     "Active",
     "2026-12-21T17:13Z",
     "2026-12-14T03:48Z"
-   ],
-   "Joe Fagnano": [
-    "Active",
-    "2026-12-21T17:27Z",
-    "2026-12-21T17:15Z"
    ],
    "Josh Oliver": [
     "Injured Reserve",
