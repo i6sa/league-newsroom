@@ -213,6 +213,10 @@
     "Active",
     "2026-12-20T23:13Z"
    ],
+   "Cam Ward": [
+    "Active",
+    "2026-12-21T01:02Z"
+   ],
    "Cameron Dicker": [
     "Active",
     "2026-12-19T01:52Z"
@@ -519,7 +523,7 @@
    ],
    "Elic Ayomanor": [
     "Active",
-    "2026-12-14T16:11Z"
+    "2026-12-21T01:06Z"
    ],
    "Emanuel Wilson": [
     "Active",
@@ -592,6 +596,10 @@
    "Greg Dulcich": [
     "Active",
     "2026-12-18T21:22Z"
+   ],
+   "Gunnar Helm": [
+    "Active",
+    "2026-12-21T01:10Z"
    ],
    "Harold Fannin Jr.": [
     "Active",
@@ -800,10 +808,6 @@
    "Joe Milton III": [
     "Doubtful",
     "2026-12-20T23:19Z"
-   ],
-   "Joey Slye": [
-    "Active",
-    "2026-12-15T02:05Z"
    ],
    "John Bates": [
     "Active",
@@ -1541,10 +1545,6 @@
     "Injured Reserve",
     "2026-12-17T17:28Z"
    ],
-   "Xavier Restrepo": [
-    "Active",
-    "2026-12-14T16:14Z"
-   ],
    "Xavier Smith": [
     "Active",
     "2026-12-16T03:57Z"
@@ -1619,11 +1619,6 @@
     "2026-12-20T16:40Z",
     "2026-12-15T12:02Z"
    ],
-   "Cam Ward": [
-    "Active",
-    "2026-12-20T16:44Z",
-    "2026-12-14T00:15Z"
-   ],
    "Carter Runyon": [
     "Active",
     "2026-12-20T20:07Z",
@@ -1689,11 +1684,6 @@
     "2026-12-21T00:57Z",
     "2026-12-09T02:32Z"
    ],
-   "Gunnar Helm": [
-    "Active",
-    "2026-12-20T18:45Z",
-    "2026-12-14T01:57Z"
-   ],
    "Harrison Wallace III": [
     "Active",
     "2026-12-20T22:56Z",
@@ -1743,6 +1733,11 @@
     "Active",
     "2026-12-20T19:38Z",
     "2026-12-06T19:48Z"
+   ],
+   "Joey Slye": [
+    "Active",
+    "2026-12-21T01:15Z",
+    "2026-12-15T02:05Z"
    ],
    "Jonnu Smith": [
     "Active",
@@ -1878,6 +1873,11 @@
     "Active",
     "2026-12-20T22:11Z",
     "2026-12-09T02:18Z"
+   ],
+   "Xavier Restrepo": [
+    "Active",
+    "2026-12-21T01:15Z",
+    "2026-12-14T16:14Z"
    ]
   },
   "news": [
