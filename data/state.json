@@ -270,8 +270,8 @@
     "2026-12-20T01:42Z"
    ],
    "Carter Runyon": [
-    "Out",
-    "2026-12-20T19:58Z"
+    "Active",
+    "2026-12-21T17:28Z"
    ],
    "Case Keenum": [
     "Active",
@@ -518,8 +518,8 @@
     "2026-12-16T02:36Z"
    ],
    "Dont'e Thornton Jr.": [
-    "Out",
-    "2026-12-20T19:58Z"
+    "Active",
+    "2026-12-21T17:28Z"
    ],
    "Drake Dabney": [
     "Active",
@@ -719,7 +719,7 @@
    ],
    "Jack Bech": [
     "Out",
-    "2026-12-20T20:03Z"
+    "2026-12-21T17:28Z"
    ],
    "Jack Endries": [
     "Active",
@@ -760,6 +760,10 @@
    "Jake Briningstool": [
     "Active",
     "2026-12-16T02:50Z"
+   ],
+   "Jake Browning": [
+    "Active",
+    "2026-12-21T17:31Z"
    ],
    "Jake Elliott": [
     "Active",
@@ -854,16 +858,12 @@
     "2026-12-21T00:20Z"
    ],
    "Jaylen Wright": [
-    "Active",
-    "2026-12-20T23:54Z"
+    "Questionable",
+    "2026-12-21T17:30Z"
    ],
    "Jeremiyah Love": [
     "Injured Reserve",
     "2026-12-19T21:06Z"
-   ],
-   "Jeshaun Jones": [
-    "Active",
-    "2026-12-21T17:33Z"
    ],
    "Joe Burrow": [
     "Active",
@@ -1071,7 +1071,7 @@
    ],
    "Kimani Vidal": [
     "Out",
-    "2026-12-17T23:50Z"
+    "2026-12-21T17:30Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1200,10 +1200,6 @@
    "Matthew Stafford": [
     "Active",
     "2026-12-21T03:45Z"
-   ],
-   "Max Brosmer": [
-    "Active",
-    "2026-12-21T17:33Z"
    ],
    "Max Hurleman": [
     "Active",
@@ -1559,7 +1555,7 @@
    ],
    "Tre' Harris": [
     "Out",
-    "2026-12-17T23:50Z"
+    "2026-12-21T17:31Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
@@ -1735,6 +1731,11 @@
     "2026-12-21T17:13Z",
     "2026-12-14T03:48Z"
    ],
+   "Jeshaun Jones": [
+    "Active",
+    "2026-12-21T17:38Z",
+    "2026-12-21T17:33Z"
+   ],
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-21T05:50Z",
@@ -1744,6 +1745,11 @@
     "Active",
     "2026-12-21T05:53Z",
     "2026-12-14T05:04Z"
+   ],
+   "Max Brosmer": [
+    "Active",
+    "2026-12-21T17:38Z",
+    "2026-12-21T17:33Z"
    ],
    "Tai Felton": [
     "Active",
