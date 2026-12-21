@@ -69,10 +69,6 @@
     "Active",
     "2026-12-14T16:35Z"
    ],
-   "Austin Ekeler": [
-    "Active",
-    "2026-12-14T02:21Z"
-   ],
    "Baker Mayfield": [
     "Active",
     "2026-12-13T22:39Z"
@@ -663,7 +659,7 @@
    ],
    "Ja'Marr Chase": [
     "Active",
-    "2026-12-13T22:10Z"
+    "2026-12-20T23:51Z"
    ],
    "Ja'Tavion Sanders": [
     "Active",
@@ -853,10 +849,6 @@
     "Active",
     "2026-12-20T22:13Z"
    ],
-   "Jordan Mason": [
-    "Active",
-    "2026-12-11T04:37Z"
-   ],
    "Jordan Watkins": [
     "Active",
     "2026-12-19T00:52Z"
@@ -904,10 +896,6 @@
    "Justin Herbert": [
     "Active",
     "2026-12-18T04:50Z"
-   ],
-   "Justin Jefferson": [
-    "Active",
-    "2026-12-11T04:31Z"
    ],
    "Justin Joly": [
     "Active",
@@ -1124,10 +1112,6 @@
    "Matthew Stafford": [
     "Active",
     "2026-12-14T15:18Z"
-   ],
-   "Max Brosmer": [
-    "Active",
-    "2026-12-14T16:42Z"
    ],
    "Max Hurleman": [
     "Active",
@@ -1349,13 +1333,17 @@
     "Active",
     "2026-12-19T17:05Z"
    ],
+   "Stefon Diggs": [
+    "Active",
+    "2026-12-20T23:51Z"
+   ],
    "Stephen Carlson": [
     "Injured Reserve",
     "2026-12-15T22:31Z"
    ],
    "T.J. Hockenson": [
-    "Questionable",
-    "2026-12-20T12:20Z"
+    "Active",
+    "2026-12-20T23:56Z"
    ],
    "Tahj Brooks": [
     "Active",
@@ -1391,7 +1379,7 @@
    ],
    "Tee Higgins": [
     "Active",
-    "2026-12-13T23:25Z"
+    "2026-12-20T23:56Z"
    ],
    "Tetairoa McMillan": [
     "Active",
@@ -1615,6 +1603,11 @@
     "2026-12-20T16:45Z",
     "2026-12-14T16:50Z"
    ],
+   "Austin Ekeler": [
+    "Active",
+    "2026-12-21T00:04Z",
+    "2026-12-14T02:21Z"
+   ],
    "Brennan Presley": [
     "Active",
     "2026-12-20T20:09Z",
@@ -1750,6 +1743,11 @@
     "2026-12-20T23:57Z",
     "2026-12-14T16:36Z"
    ],
+   "Jordan Mason": [
+    "Active",
+    "2026-12-21T00:04Z",
+    "2026-12-11T04:37Z"
+   ],
    "Josh Cameron": [
     "Active",
     "2026-12-20T20:56Z",
@@ -1759,6 +1757,11 @@
     "Active",
     "2026-12-20T19:41Z",
     "2026-12-03T16:05Z"
+   ],
+   "Justin Jefferson": [
+    "Active",
+    "2026-12-21T00:04Z",
+    "2026-12-11T04:31Z"
    ],
    "Kaden Wetjen": [
     "Active",
@@ -1789,6 +1792,11 @@
     "Active",
     "2026-12-20T21:18Z",
     "2026-12-14T03:17Z"
+   ],
+   "Max Brosmer": [
+    "Active",
+    "2026-12-21T00:04Z",
+    "2026-12-14T16:42Z"
    ],
    "Mitchell Tinsley": [
     "Active",
@@ -1839,11 +1847,6 @@
     "Active",
     "2026-12-20T23:56Z",
     "2026-12-07T17:21Z"
-   ],
-   "Stefon Diggs": [
-    "Active",
-    "2026-12-20T19:56Z",
-    "2026-12-14T00:40Z"
    ],
    "Tanner Arkin": [
     "Active",
