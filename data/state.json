@@ -465,10 +465,6 @@
     "Active",
     "2026-12-20T02:24Z"
    ],
-   "DeeJay Dallas": [
-    "Active",
-    "2026-12-12T01:29Z"
-   ],
    "Deebo Samuel Sr.": [
     "Questionable",
     "2026-12-18T21:57Z"
@@ -1705,10 +1701,6 @@
     "Injured Reserve",
     "2026-12-19T22:35Z"
    ],
-   "Will Reichard": [
-    "Active",
-    "2026-12-12T01:11Z"
-   ],
    "Will Shipley": [
     "Questionable",
     "2026-12-20T00:48Z"
@@ -1782,6 +1774,11 @@
     "2026-12-21T19:49Z",
     "2026-12-16T00:12Z"
    ],
+   "DeeJay Dallas": [
+    "Active",
+    "2026-12-21T20:48Z",
+    "2026-12-12T01:29Z"
+   ],
    "Devin Duvernay": [
     "Active",
     "2026-12-21T19:46Z",
@@ -1811,6 +1808,11 @@
     "Active",
     "2026-12-21T20:31Z",
     "2026-12-16T04:01Z"
+   ],
+   "Will Reichard": [
+    "Active",
+    "2026-12-21T20:48Z",
+    "2026-12-12T01:11Z"
    ]
   },
   "news": [
