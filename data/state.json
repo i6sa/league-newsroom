@@ -9,6 +9,10 @@
     "Active",
     "2026-12-20T17:50Z"
    ],
+   "Aaron Jones Sr.": [
+    "Active",
+    "2026-12-21T05:34Z"
+   ],
    "Adam Trautman": [
     "Active",
     "2026-12-15T03:00Z"
@@ -845,6 +849,10 @@
     "Active",
     "2026-12-20T22:13Z"
    ],
+   "Jordan Mason": [
+    "Active",
+    "2026-12-21T05:35Z"
+   ],
    "Jordan Watkins": [
     "Active",
     "2026-12-19T00:52Z"
@@ -868,10 +876,6 @@
    "Josh Jacobs": [
     "Questionable",
     "2026-12-20T21:54Z"
-   ],
-   "Josh Oliver": [
-    "Injured Reserve",
-    "2026-12-11T22:07Z"
    ],
    "Josh Whyle": [
     "Injured Reserve",
@@ -1347,15 +1351,11 @@
    ],
    "T.J. Hockenson": [
     "Active",
-    "2026-12-20T23:56Z"
+    "2026-12-21T05:35Z"
    ],
    "Tahj Brooks": [
     "Active",
     "2026-12-09T01:57Z"
-   ],
-   "Tai Felton": [
-    "Active",
-    "2026-12-12T01:08Z"
    ],
    "Tank Bigsby": [
     "Active",
@@ -1591,11 +1591,6 @@
    ]
   },
   "injuries_gone": {
-   "Aaron Jones Sr.": [
-    "Active",
-    "2026-12-21T04:49Z",
-    "2026-12-11T04:41Z"
-   ],
    "Anthony Gould": [
     "Active",
     "2026-12-21T00:15Z",
@@ -1701,11 +1696,6 @@
     "2026-12-20T23:57Z",
     "2026-12-14T16:36Z"
    ],
-   "Jordan Mason": [
-    "Active",
-    "2026-12-21T00:04Z",
-    "2026-12-11T04:37Z"
-   ],
    "Josh Cameron": [
     "Active",
     "2026-12-20T20:56Z",
@@ -1715,6 +1705,11 @@
     "Active",
     "2026-12-20T19:41Z",
     "2026-12-03T16:05Z"
+   ],
+   "Josh Oliver": [
+    "Injured Reserve",
+    "2026-12-21T05:50Z",
+    "2026-12-11T22:07Z"
    ],
    "Lamar Jackson": [
     "Injured Reserve",
@@ -1765,6 +1760,11 @@
     "Active",
     "2026-12-20T23:56Z",
     "2026-12-07T17:21Z"
+   ],
+   "Tai Felton": [
+    "Active",
+    "2026-12-21T05:50Z",
+    "2026-12-12T01:08Z"
    ],
    "Tim Patrick": [
     "Active",
