@@ -441,10 +441,6 @@
     "Injured Reserve",
     "2026-12-18T20:18Z"
    ],
-   "DeAndre Carter": [
-    "Questionable",
-    "2026-12-22T12:23Z"
-   ],
    "DeMario Douglas": [
     "Active",
     "2026-12-21T23:53Z"
@@ -971,7 +967,7 @@
    ],
    "Josh Jacobs": [
     "Questionable",
-    "2026-12-20T21:54Z"
+    "2026-12-22T21:45Z"
    ],
    "Josh Johnson": [
     "Active",
@@ -1521,6 +1517,10 @@
     "Active",
     "2026-12-22T14:19Z"
    ],
+   "Tay Martin": [
+    "Active",
+    "2026-12-08T17:17Z"
+   ],
    "Taylen Green": [
     "Active",
     "2026-12-21T17:11Z"
@@ -1764,6 +1764,11 @@
     "Active",
     "2026-12-22T15:00Z",
     "2026-12-18T21:50Z"
+   ],
+   "DeAndre Carter": [
+    "Questionable",
+    "2026-12-22T21:57Z",
+    "2026-12-22T12:23Z"
    ],
    "Jawhar Jordan": [
     "Active",
