@@ -49,10 +49,6 @@
     "Active",
     "2026-12-20T22:56Z"
    ],
-   "Anthony Gould": [
-    "Active",
-    "2026-12-22T03:00Z"
-   ],
    "Anthony Richardson Sr.": [
     "Active",
     "2026-12-21T00:04Z"
@@ -385,6 +381,10 @@
     "Active",
     "2026-12-20T05:31Z"
    ],
+   "DJ Giddens": [
+    "Active",
+    "2026-12-16T02:56Z"
+   ],
    "DJ Moore": [
     "Active",
     "2026-12-20T05:37Z"
@@ -472,6 +472,10 @@
    "Deebo Samuel Sr.": [
     "Questionable",
     "2026-12-18T21:57Z"
+   ],
+   "Deion Burks": [
+    "Active",
+    "2026-12-16T02:59Z"
    ],
    "Demarcus Robinson": [
     "Active",
@@ -839,7 +843,7 @@
    ],
    "Jason Sanders": [
     "Active",
-    "2026-12-14T04:44Z"
+    "2026-12-22T03:05Z"
    ],
    "Javonte Williams": [
     "Active",
@@ -1148,10 +1152,6 @@
    "Ladd McConkey": [
     "Active",
     "2026-12-18T05:14Z"
-   ],
-   "Laquon Treadwell": [
-    "Active",
-    "2026-12-22T03:03Z"
    ],
    "LeQuint Allen Jr.": [
     "Questionable",
@@ -1748,6 +1748,11 @@
     "2026-12-22T02:21Z",
     "2026-12-16T00:45Z"
    ],
+   "Anthony Gould": [
+    "Active",
+    "2026-12-22T03:14Z",
+    "2026-12-22T03:00Z"
+   ],
    "Ben Sinnott": [
     "Active",
     "2026-12-22T01:59Z",
@@ -1763,20 +1768,10 @@
     "2026-12-21T18:17Z",
     "2026-12-21T17:53Z"
    ],
-   "DJ Giddens": [
-    "Active",
-    "2026-12-22T03:13Z",
-    "2026-12-16T02:56Z"
-   ],
    "DeeJay Dallas": [
     "Active",
     "2026-12-21T20:50Z",
     "2026-12-12T01:29Z"
-   ],
-   "Deion Burks": [
-    "Active",
-    "2026-12-22T03:13Z",
-    "2026-12-16T02:59Z"
    ],
    "Devin Duvernay": [
     "Active",
@@ -1817,6 +1812,11 @@
     "Active",
     "2026-12-21T20:24Z",
     "2026-12-15T15:18Z"
+   ],
+   "Laquon Treadwell": [
+    "Active",
+    "2026-12-22T03:14Z",
+    "2026-12-22T03:03Z"
    ],
    "Mark Redman": [
     "Active",
