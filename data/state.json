@@ -33,10 +33,6 @@
     "Active",
     "2026-12-18T19:58Z"
    ],
-   "Ameer Abdullah": [
-    "Active",
-    "2026-12-16T00:45Z"
-   ],
    "Amon-Ra St. Brown": [
     "Questionable",
     "2026-12-21T23:12Z"
@@ -1461,10 +1457,6 @@
     "Active",
     "2026-12-21T17:18Z"
    ],
-   "Shawn Bowman": [
-    "Active",
-    "2026-12-20T01:08Z"
-   ],
    "Shedeur Sanders": [
     "Active",
     "2026-12-21T01:31Z"
@@ -1580,6 +1572,10 @@
    "Travis Homer": [
     "Injured Reserve",
     "2026-12-16T20:10Z"
+   ],
+   "Travis Hunter": [
+    "Active",
+    "2026-12-22T02:02Z"
    ],
    "Travis Kelce": [
     "Active",
@@ -1743,6 +1739,11 @@
    ]
   },
   "injuries_gone": {
+   "Ameer Abdullah": [
+    "Active",
+    "2026-12-22T02:13Z",
+    "2026-12-16T00:45Z"
+   ],
    "Ben Sinnott": [
     "Active",
     "2026-12-22T01:59Z",
@@ -1818,10 +1819,10 @@
     "2026-12-21T20:31Z",
     "2026-12-16T04:01Z"
    ],
-   "Travis Hunter": [
+   "Shawn Bowman": [
     "Active",
-    "2026-12-22T01:13Z",
-    "2026-12-16T00:25Z"
+    "2026-12-22T02:13Z",
+    "2026-12-20T01:08Z"
    ],
    "Van Jefferson": [
     "Active",
