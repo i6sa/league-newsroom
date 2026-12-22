@@ -289,10 +289,6 @@
     "Active",
     "2026-12-21T03:24Z"
    ],
-   "Chad Ryland": [
-    "Active",
-    "2026-12-22T03:20Z"
-   ],
    "Charlie Kolar": [
     "Active",
     "2026-12-18T05:32Z"
@@ -316,6 +312,10 @@
    "Chris Bell": [
     "Active",
     "2026-12-21T15:44Z"
+   ],
+   "Chris Blair": [
+    "Active",
+    "2026-12-22T03:19Z"
    ],
    "Chris Boswell": [
     "Out",
@@ -421,10 +421,6 @@
     "Active",
     "2026-12-22T02:42Z"
    ],
-   "Daniel Jones": [
-    "Active",
-    "2026-12-19T22:12Z"
-   ],
    "Darius Cooper": [
     "Out",
     "2026-12-22T01:00Z"
@@ -444,6 +440,10 @@
    "Davante Adams": [
     "Injured Reserve",
     "2026-12-21T16:43Z"
+   ],
+   "David Moore": [
+    "Active",
+    "2026-12-20T00:57Z"
    ],
    "David Njoku": [
     "Active",
@@ -720,10 +720,6 @@
    "Ja'Marr Chase": [
     "Active",
     "2026-12-20T23:51Z"
-   ],
-   "Ja'Tavion Sanders": [
-    "Active",
-    "2026-12-13T17:32Z"
    ],
    "Jabari Small": [
     "Active",
@@ -1771,15 +1767,20 @@
     "2026-12-21T18:17Z",
     "2026-12-21T17:53Z"
    ],
+   "Chad Ryland": [
+    "Active",
+    "2026-12-22T03:34Z",
+    "2026-12-22T03:20Z"
+   ],
    "DJ Giddens": [
     "Active",
     "2026-12-22T03:15Z",
     "2026-12-16T02:56Z"
    ],
-   "David Moore": [
+   "Daniel Jones": [
     "Active",
-    "2026-12-22T03:28Z",
-    "2026-12-20T00:57Z"
+    "2026-12-22T03:34Z",
+    "2026-12-19T22:12Z"
    ],
    "DeeJay Dallas": [
     "Active",
@@ -1815,6 +1816,11 @@
     "Active",
     "2026-12-22T00:03Z",
     "2026-12-16T23:05Z"
+   ],
+   "Ja'Tavion Sanders": [
+    "Active",
+    "2026-12-22T03:34Z",
+    "2026-12-13T17:32Z"
    ],
    "Jalen Tolbert": [
     "Active",
