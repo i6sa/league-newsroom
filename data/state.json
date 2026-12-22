@@ -57,10 +57,6 @@
     "Active",
     "2026-12-21T00:04Z"
    ],
-   "Anthony Smith": [
-    "Active",
-    "2026-12-21T17:12Z"
-   ],
    "Antonio Williams": [
     "Active",
     "2026-12-20T23:54Z"
@@ -445,10 +441,6 @@
     "Injured Reserve",
     "2026-12-21T16:43Z"
    ],
-   "David Moore": [
-    "Active",
-    "2026-12-20T00:57Z"
-   ],
    "David Njoku": [
     "Active",
     "2026-12-19T00:25Z"
@@ -725,6 +717,10 @@
     "Active",
     "2026-12-20T23:51Z"
    ],
+   "Ja'Tavion Sanders": [
+    "Active",
+    "2026-12-13T17:32Z"
+   ],
    "Jabari Small": [
     "Active",
     "2026-12-20T01:03Z"
@@ -832,10 +828,6 @@
    "Jared Goff": [
     "Active",
     "2026-12-21T04:44Z"
-   ],
-   "Jashaun Corbin": [
-    "Active",
-    "2026-12-19T23:54Z"
    ],
    "Jason Myers": [
     "Active",
@@ -1283,7 +1275,7 @@
    ],
    "Mitchell Evans": [
     "Active",
-    "2026-12-15T04:22Z"
+    "2026-12-22T03:31Z"
    ],
    "Mitchell Tinsley": [
     "Active",
@@ -1756,6 +1748,11 @@
     "2026-12-22T02:21Z",
     "2026-12-16T00:45Z"
    ],
+   "Anthony Smith": [
+    "Active",
+    "2026-12-22T03:40Z",
+    "2026-12-21T17:12Z"
+   ],
    "Ben Sinnott": [
     "Active",
     "2026-12-22T01:59Z",
@@ -1780,6 +1777,11 @@
     "Active",
     "2026-12-22T03:36Z",
     "2026-12-19T22:12Z"
+   ],
+   "David Moore": [
+    "Active",
+    "2026-12-22T03:40Z",
+    "2026-12-20T00:57Z"
    ],
    "DeeJay Dallas": [
     "Active",
@@ -1816,15 +1818,15 @@
     "2026-12-22T00:03Z",
     "2026-12-16T23:05Z"
    ],
-   "Ja'Tavion Sanders": [
-    "Active",
-    "2026-12-22T03:37Z",
-    "2026-12-13T17:32Z"
-   ],
    "Jalen Tolbert": [
     "Active",
     "2026-12-21T16:01Z",
     "2026-12-15T03:15Z"
+   ],
+   "Jashaun Corbin": [
+    "Active",
+    "2026-12-22T03:40Z",
+    "2026-12-19T23:54Z"
    ],
    "John Bates": [
     "Active",
