@@ -161,10 +161,6 @@
     "Active",
     "2026-12-21T05:13Z"
    ],
-   "Brevin Jordan": [
-    "Active",
-    "2026-12-14T16:34Z"
-   ],
    "Brevyn Spann-Ford": [
     "Active",
     "2026-12-09T00:07Z"
@@ -588,10 +584,6 @@
    "Emanuel Wilson": [
     "Active",
     "2026-12-20T02:34Z"
-   ],
-   "Emari Demercado": [
-    "Active",
-    "2026-12-16T02:56Z"
    ],
    "Emeka Egbuka": [
     "Active",
@@ -1747,6 +1739,11 @@
    ]
   },
   "injuries_gone": {
+   "Brevin Jordan": [
+    "Active",
+    "2026-12-22T00:58Z",
+    "2026-12-14T16:34Z"
+   ],
    "Bucky Irving": [
     "Out",
     "2026-12-21T18:17Z",
@@ -1771,6 +1768,11 @@
     "Active",
     "2026-12-21T19:46Z",
     "2026-12-20T00:32Z"
+   ],
+   "Emari Demercado": [
+    "Active",
+    "2026-12-22T00:58Z",
+    "2026-12-16T02:56Z"
    ],
    "Erik Ezukanma": [
     "Active",
