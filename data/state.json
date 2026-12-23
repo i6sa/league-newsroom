@@ -1,10 +1,6 @@
 {
  "wire": {
   "injuries": {
-   "A.J. Brown": [
-    "Injured Reserve",
-    "2026-12-15T21:18Z"
-   ],
    "AJ Barner": [
     "Active",
     "2026-12-20T17:50Z"
@@ -564,6 +560,10 @@
    "Eddy Pineiro": [
     "Active",
     "2026-12-19T01:50Z"
+   ],
+   "Efton Chism III": [
+    "Active",
+    "2026-12-23T03:12Z"
    ],
    "Eli Heidenreich": [
     "Active",
@@ -1799,6 +1799,11 @@
    ]
   },
   "injuries_gone": {
+   "A.J. Brown": [
+    "Injured Reserve",
+    "2026-12-23T03:31Z",
+    "2026-12-15T21:18Z"
+   ],
    "Carter Bradley": [
     "Active",
     "2026-12-23T00:30Z",
@@ -1828,11 +1833,6 @@
     "Injured Reserve",
     "2026-12-22T23:07Z",
     "2026-12-19T21:58Z"
-   ],
-   "Efton Chism III": [
-    "Active",
-    "2026-12-23T03:26Z",
-    "2026-12-23T03:12Z"
    ],
    "Erik Ezukanma": [
     "Active",
