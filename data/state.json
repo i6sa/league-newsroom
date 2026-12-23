@@ -381,6 +381,10 @@
     "Active",
     "2026-12-20T05:31Z"
    ],
+   "DJ Giddens": [
+    "Active",
+    "2026-12-23T01:46Z"
+   ],
    "DJ Moore": [
     "Active",
     "2026-12-20T05:37Z"
@@ -645,10 +649,6 @@
     "Active",
     "2026-12-20T23:21Z"
    ],
-   "Harrison Bryant": [
-    "Active",
-    "2026-12-17T00:19Z"
-   ],
    "Harrison Butker": [
     "Active",
     "2026-12-22T12:23Z"
@@ -805,10 +805,6 @@
     "Questionable",
     "2026-12-21T19:59Z"
    ],
-   "Jalen Tolbert": [
-    "Active",
-    "2026-12-23T01:47Z"
-   ],
    "Jam Miller": [
     "Active",
     "2026-12-21T17:03Z"
@@ -872,10 +868,6 @@
    "Jeremiyah Love": [
     "Injured Reserve",
     "2026-12-21T21:49Z"
-   ],
-   "Jeremy Ruckert": [
-    "Active",
-    "2026-12-23T01:45Z"
    ],
    "Jerry Jeudy": [
     "Active",
@@ -1000,10 +992,6 @@
    "Justin Jefferson": [
     "Active",
     "2026-12-21T04:36Z"
-   ],
-   "Justin Joly": [
-    "Active",
-    "2026-12-23T01:51Z"
    ],
    "Justin Tucker": [
     "Active",
@@ -1583,7 +1571,7 @@
    ],
    "Tory Horton": [
     "Active",
-    "2026-12-16T03:44Z"
+    "2026-12-23T01:51Z"
    ],
    "Travis Etienne Jr.": [
     "Active",
@@ -1782,11 +1770,6 @@
     "2026-12-22T15:00Z",
     "2026-12-18T21:50Z"
    ],
-   "DJ Giddens": [
-    "Active",
-    "2026-12-23T01:59Z",
-    "2026-12-23T01:46Z"
-   ],
    "DeAndre Carter": [
     "Questionable",
     "2026-12-22T22:00Z",
@@ -1817,10 +1800,30 @@
     "2026-12-22T23:10Z",
     "2026-12-08T16:07Z"
    ],
+   "Harrison Bryant": [
+    "Active",
+    "2026-12-23T02:00Z",
+    "2026-12-17T00:19Z"
+   ],
    "Jalen Moreno-Cropper": [
     "Active",
     "2026-12-23T00:36Z",
     "2026-12-19T23:09Z"
+   ],
+   "Jalen Tolbert": [
+    "Active",
+    "2026-12-23T02:00Z",
+    "2026-12-23T01:47Z"
+   ],
+   "Jeremy Ruckert": [
+    "Active",
+    "2026-12-23T02:00Z",
+    "2026-12-23T01:45Z"
+   ],
+   "Justin Joly": [
+    "Active",
+    "2026-12-23T02:00Z",
+    "2026-12-23T01:51Z"
    ],
    "Michael Badgley": [
     "Active",
