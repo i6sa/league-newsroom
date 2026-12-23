@@ -261,10 +261,6 @@
     "Questionable",
     "2026-12-22T23:43Z"
    ],
-   "Carter Bradley": [
-    "Active",
-    "2026-12-20T01:42Z"
-   ],
    "Carter Runyon": [
     "Active",
     "2026-12-21T17:28Z"
@@ -453,10 +449,6 @@
     "Questionable",
     "2026-12-18T21:57Z"
    ],
-   "Deion Burks": [
-    "Active",
-    "2026-12-16T02:59Z"
-   ],
    "Demarcus Robinson": [
     "Active",
     "2026-12-19T00:41Z"
@@ -476,10 +468,6 @@
    "Devaughn Vele": [
     "Active",
     "2026-12-21T16:11Z"
-   ],
-   "Deven Thompkins": [
-    "Active",
-    "2026-12-20T00:40Z"
    ],
    "Devin Culp": [
     "Active",
@@ -832,6 +820,10 @@
    "Javonte Williams": [
     "Active",
     "2026-12-21T03:18Z"
+   ],
+   "Jawhar Jordan": [
+    "Active",
+    "2026-12-23T00:09Z"
    ],
    "Jaxon Smith-Njigba": [
     "Active",
@@ -1277,6 +1269,10 @@
     "Active",
     "2026-12-22T05:05Z"
    ],
+   "Nate Boerkircher": [
+    "Active",
+    "2026-12-16T01:02Z"
+   ],
    "Nick Mullens": [
     "Active",
     "2026-12-21T17:43Z"
@@ -1440,6 +1436,10 @@
    "Savion Williams": [
     "Active",
     "2026-12-21T02:50Z"
+   ],
+   "Sean McKeon": [
+    "Active",
+    "2026-12-19T22:42Z"
    ],
    "Sean Tucker": [
     "Active",
@@ -1743,6 +1743,11 @@
    ]
   },
   "injuries_gone": {
+   "Carter Bradley": [
+    "Active",
+    "2026-12-23T00:27Z",
+    "2026-12-20T01:42Z"
+   ],
    "Cole Kmet": [
     "Injured Reserve",
     "2026-12-22T20:50Z",
@@ -1757,6 +1762,16 @@
     "Questionable",
     "2026-12-22T22:00Z",
     "2026-12-22T12:23Z"
+   ],
+   "Deion Burks": [
+    "Active",
+    "2026-12-23T00:27Z",
+    "2026-12-16T02:59Z"
+   ],
+   "Deven Thompkins": [
+    "Active",
+    "2026-12-23T00:27Z",
+    "2026-12-20T00:40Z"
    ],
    "Drake Dabney": [
     "Active",
@@ -1773,11 +1788,6 @@
     "2026-12-22T23:10Z",
     "2026-12-08T16:07Z"
    ],
-   "Jawhar Jordan": [
-    "Active",
-    "2026-12-23T00:26Z",
-    "2026-12-23T00:09Z"
-   ],
    "Justin Joly": [
     "Active",
     "2026-12-22T21:41Z",
@@ -1787,11 +1797,6 @@
     "Active",
     "2026-12-22T16:32Z",
     "2026-12-21T23:18Z"
-   ],
-   "Sean McKeon": [
-    "Active",
-    "2026-12-23T00:26Z",
-    "2026-12-19T22:42Z"
    ],
    "Stephen Carlson": [
     "Injured Reserve",
