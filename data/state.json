@@ -5,10 +5,6 @@
     "Active",
     "2026-12-20T17:50Z"
    ],
-   "AJ Dillon": [
-    "Active",
-    "2026-12-23T22:32Z"
-   ],
    "Aaron Jones Sr.": [
     "Questionable",
     "2026-12-23T22:13Z"
@@ -1221,6 +1217,10 @@
     "Active",
     "2026-12-22T05:38Z"
    ],
+   "Makai Lemon": [
+    "Active",
+    "2026-12-20T02:48Z"
+   ],
    "Malachi Corley": [
     "Active",
     "2026-12-23T02:10Z"
@@ -1571,7 +1571,7 @@
    ],
    "Tank Dell": [
     "Questionable",
-    "2026-12-23T00:47Z"
+    "2026-12-23T22:27Z"
    ],
    "Tanner Arkin": [
     "Active",
@@ -1823,10 +1823,10 @@
    ]
   },
   "injuries_gone": {
-   "Makai Lemon": [
+   "AJ Dillon": [
     "Active",
-    "2026-12-23T22:44Z",
-    "2026-12-20T02:48Z"
+    "2026-12-23T22:45Z",
+    "2026-12-23T22:32Z"
    ],
    "Travis Homer": [
     "Injured Reserve",
