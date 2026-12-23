@@ -885,6 +885,10 @@
     "Active",
     "2026-12-20T02:20Z"
    ],
+   "Jaxson Dart": [
+    "Injured Reserve",
+    "2026-12-23T20:41Z"
+   ],
    "Jaydn Ott": [
     "Active",
     "2026-12-19T23:45Z"
@@ -1818,13 +1822,7 @@
     "2026-12-20T23:30Z"
    ]
   },
-  "injuries_gone": {
-   "Jaxson Dart": [
-    "Injured Reserve",
-    "2026-12-23T20:55Z",
-    "2026-12-23T20:41Z"
-   ]
-  },
+  "injuries_gone": {},
   "news": [
    "50656167",
    "50656723",
