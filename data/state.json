@@ -21,6 +21,10 @@
     "Active",
     "2026-12-22T02:18Z"
    ],
+   "Aidan O'Connell": [
+    "Active",
+    "2026-12-23T20:04Z"
+   ],
    "Alec Pierce": [
     "Injured Reserve",
     "2026-12-22T16:45Z"
@@ -384,6 +388,10 @@
    "Courtland Sutton": [
     "Active",
     "2026-12-21T04:34Z"
+   ],
+   "Craig Reynolds": [
+    "Active",
+    "2026-12-23T20:02Z"
    ],
    "Cyrus Allen": [
     "Active",
@@ -1810,13 +1818,7 @@
     "2026-12-20T23:30Z"
    ]
   },
-  "injuries_gone": {
-   "Craig Reynolds": [
-    "Active",
-    "2026-12-23T20:16Z",
-    "2026-12-23T20:02Z"
-   ]
-  },
+  "injuries_gone": {},
   "news": [
    "50655351",
    "50656072",
