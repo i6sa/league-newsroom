@@ -1,10 +1,6 @@
 {
  "wire": {
   "injuries": {
-   "A.J. Brown": [
-    "Injured Reserve",
-    "2026-12-15T21:18Z"
-   ],
    "AJ Barner": [
     "Active",
     "2026-12-20T17:50Z"
@@ -564,6 +560,10 @@
    "Eddy Pineiro": [
     "Active",
     "2026-12-19T01:50Z"
+   ],
+   "Efton Chism III": [
+    "Active",
+    "2026-12-23T03:12Z"
    ],
    "Eli Heidenreich": [
     "Active",
@@ -1159,7 +1159,7 @@
    ],
    "Kyle Williams": [
     "Active",
-    "2026-12-22T00:06Z"
+    "2026-12-23T03:06Z"
    ],
    "Kyler Murray": [
     "Active",
@@ -1172,6 +1172,10 @@
    "Ladd McConkey": [
     "Active",
     "2026-12-18T05:14Z"
+   ],
+   "Lan Larison": [
+    "Active",
+    "2026-12-23T03:05Z"
    ],
    "Laquon Treadwell": [
     "Active",
@@ -1795,6 +1799,11 @@
    ]
   },
   "injuries_gone": {
+   "A.J. Brown": [
+    "Injured Reserve",
+    "2026-12-23T03:18Z",
+    "2026-12-15T21:18Z"
+   ],
    "Carter Bradley": [
     "Active",
     "2026-12-23T00:30Z",
