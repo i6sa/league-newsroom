@@ -753,10 +753,6 @@
     "Active",
     "2026-12-23T22:38Z"
    ],
-   "Jack Endries": [
-    "Active",
-    "2026-12-16T02:20Z"
-   ],
    "Jack Strand": [
     "Active",
     "2026-12-21T17:03Z"
@@ -1808,10 +1804,6 @@
    "Zavion Thomas": [
     "Active",
     "2026-12-23T02:20Z"
-   ],
-   "Zay Flowers": [
-    "Active",
-    "2026-12-20T23:30Z"
    ]
   },
   "injuries_gone": {
@@ -1819,6 +1811,11 @@
     "Active",
     "2026-12-23T22:58Z",
     "2026-12-20T22:45Z"
+   ],
+   "Jack Endries": [
+    "Active",
+    "2026-12-23T23:03Z",
+    "2026-12-16T02:20Z"
    ],
    "Justice Hill": [
     "Active",
@@ -1834,6 +1831,11 @@
     "Injured Reserve",
     "2026-12-23T22:32Z",
     "2026-12-16T20:10Z"
+   ],
+   "Zay Flowers": [
+    "Active",
+    "2026-12-23T23:03Z",
+    "2026-12-20T23:30Z"
    ]
   },
   "news": [
