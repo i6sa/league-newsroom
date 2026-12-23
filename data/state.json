@@ -505,10 +505,6 @@
     "Active",
     "2026-12-19T00:35Z"
    ],
-   "Derrick Henry": [
-    "Active",
-    "2026-12-20T22:45Z"
-   ],
    "Devaughn Vele": [
     "Active",
     "2026-12-21T16:11Z"
@@ -1036,10 +1032,6 @@
    "Joshua Palmer": [
     "Injured Reserve",
     "2026-12-15T20:18Z"
-   ],
-   "Justice Hill": [
-    "Active",
-    "2026-12-20T22:04Z"
    ],
    "Justin Herbert": [
     "Active",
@@ -1823,6 +1815,16 @@
    ]
   },
   "injuries_gone": {
+   "Derrick Henry": [
+    "Active",
+    "2026-12-23T22:56Z",
+    "2026-12-20T22:45Z"
+   ],
+   "Justice Hill": [
+    "Active",
+    "2026-12-23T22:56Z",
+    "2026-12-20T22:04Z"
+   ],
    "Makai Lemon": [
     "Active",
     "2026-12-23T22:49Z",
