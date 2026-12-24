@@ -715,7 +715,7 @@
    ],
    "Ja'Kobi Lane": [
     "Active",
-    "2026-12-21T01:41Z"
+    "2026-12-24T15:32Z"
    ],
    "Ja'Marr Chase": [
     "Active",
@@ -732,6 +732,10 @@
    "Jack Strand": [
     "Active",
     "2026-12-21T17:03Z"
+   ],
+   "Jack Westover": [
+    "Active",
+    "2026-12-24T15:41Z"
    ],
    "Jacob Cowing": [
     "Active",
@@ -1774,13 +1778,7 @@
     "2026-12-23T02:20Z"
    ]
   },
-  "injuries_gone": {
-   "Jack Westover": [
-    "Active",
-    "2026-12-24T15:48Z",
-    "2026-12-24T15:41Z"
-   ]
-  },
+  "injuries_gone": {},
   "news": [
    "50665450",
    "50665830",
