@@ -341,10 +341,6 @@
     "Questionable",
     "2026-12-23T21:37Z"
    ],
-   "Christian McCaffrey": [
-    "Active",
-    "2026-12-18T04:34Z"
-   ],
    "Christian Watson": [
     "Questionable",
     "2026-12-23T20:45Z"
@@ -688,6 +684,10 @@
    "Irv Charles": [
     "Questionable",
     "2026-12-23T23:38Z"
+   ],
+   "Isaac Guerendo": [
+    "Out",
+    "2026-12-24T00:31Z"
    ],
    "Isaac TeSlaa": [
     "Active",
@@ -1805,6 +1805,11 @@
     "Active",
     "2026-12-23T23:37Z",
     "2026-12-11T23:43Z"
+   ],
+   "Christian McCaffrey": [
+    "Active",
+    "2026-12-24T00:45Z",
+    "2026-12-18T04:34Z"
    ],
    "Derrick Henry": [
     "Active",
