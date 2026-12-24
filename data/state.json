@@ -185,10 +185,6 @@
     "Questionable",
     "2026-12-23T22:34Z"
    ],
-   "Brock Purdy": [
-    "Active",
-    "2026-12-18T04:43Z"
-   ],
    "Bryce Lance": [
     "Active",
     "2026-12-21T17:37Z"
@@ -641,10 +637,6 @@
     "Injured Reserve",
     "2026-12-22T00:25Z"
    ],
-   "George Kittle": [
-    "Active",
-    "2026-12-18T05:00Z"
-   ],
    "George Pickens": [
     "Active",
     "2026-12-21T03:30Z"
@@ -1088,10 +1080,6 @@
    "Kedon Slovis": [
     "Questionable",
     "2026-12-21T22:15Z"
-   ],
-   "Keenan Allen": [
-    "Active",
-    "2026-12-18T05:09Z"
    ],
    "Keleki Latu": [
     "Questionable",
@@ -1787,6 +1775,11 @@
    ]
   },
   "injuries_gone": {
+   "Brock Purdy": [
+    "Active",
+    "2026-12-24T02:35Z",
+    "2026-12-18T04:43Z"
+   ],
    "CJ Donaldson": [
     "Injured Reserve",
     "2026-12-23T23:37Z",
@@ -1817,6 +1810,11 @@
     "2026-12-23T23:15Z",
     "2026-12-14T16:30Z"
    ],
+   "George Kittle": [
+    "Active",
+    "2026-12-24T02:35Z",
+    "2026-12-18T05:00Z"
+   ],
    "Harold Fannin Jr.": [
     "Active",
     "2026-12-23T23:19Z",
@@ -1836,6 +1834,11 @@
     "Active",
     "2026-12-23T22:58Z",
     "2026-12-20T22:04Z"
+   ],
+   "Keenan Allen": [
+    "Active",
+    "2026-12-24T02:35Z",
+    "2026-12-18T05:09Z"
    ],
    "Makai Lemon": [
     "Active",
