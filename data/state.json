@@ -533,10 +533,6 @@
     "Active",
     "2026-12-23T21:58Z"
    ],
-   "Drew Sample": [
-    "Active",
-    "2026-12-16T02:45Z"
-   ],
    "Drew Stevens": [
     "Injured Reserve",
     "2026-12-21T22:03Z"
@@ -902,7 +898,7 @@
     "2026-12-21T17:33Z"
    ],
    "Joe Burrow": [
-    "Questionable",
+    "Active",
     "2026-12-23T21:59Z"
    ],
    "Joe Fagnano": [
@@ -1778,7 +1774,13 @@
     "2026-12-23T02:20Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Drew Sample": [
+    "Active",
+    "2026-12-24T20:20Z",
+    "2026-12-16T02:45Z"
+   ]
+  },
   "news": [
    "50666108",
    "50666481",
