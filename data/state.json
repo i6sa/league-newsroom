@@ -225,6 +225,10 @@
     "Active",
     "2026-12-22T02:17Z"
    ],
+   "Caleb Williams": [
+    "Active",
+    "2026-12-25T22:14Z"
+   ],
    "Calvin Ridley": [
     "Active",
     "2026-12-22T02:32Z"
@@ -377,6 +381,10 @@
     "Active",
     "2026-12-23T00:31Z"
    ],
+   "D'Andre Swift": [
+    "Active",
+    "2026-12-25T22:10Z"
+   ],
    "DJ Giddens": [
     "Active",
     "2026-12-23T01:46Z"
@@ -435,7 +443,7 @@
    ],
    "David Njoku": [
     "Questionable",
-    "2026-12-25T21:33Z"
+    "2026-12-25T22:05Z"
    ],
    "Dawson Knox": [
     "Active",
@@ -1091,7 +1099,7 @@
    ],
    "Kimani Vidal": [
     "Questionable",
-    "2026-12-23T23:12Z"
+    "2026-12-25T22:08Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1152,10 +1160,6 @@
    "Luke Schoonmaker": [
     "Active",
     "2026-12-23T02:50Z"
-   ],
-   "Luther Burden III": [
-    "Active",
-    "2026-12-20T05:41Z"
    ],
    "Mack Hollins": [
     "Active",
@@ -1393,10 +1397,6 @@
     "Active",
     "2026-12-23T02:22Z"
    ],
-   "Rome Odunze": [
-    "Active",
-    "2026-12-20T05:44Z"
-   ],
    "Romeo Doubs": [
     "Active",
     "2026-12-23T00:10Z"
@@ -1563,7 +1563,7 @@
    ],
    "Tre' Harris": [
     "Out",
-    "2026-12-25T21:34Z"
+    "2026-12-25T22:02Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
@@ -1737,11 +1737,6 @@
     "2026-12-25T16:42Z",
     "2026-12-21T17:10Z"
    ],
-   "D'Andre Swift": [
-    "Active",
-    "2026-12-25T22:20Z",
-    "2026-12-25T22:10Z"
-   ],
    "Dallen Bentley": [
     "Active",
     "2026-12-25T20:18Z",
@@ -1772,10 +1767,20 @@
     "2026-12-25T16:42Z",
     "2026-12-23T02:05Z"
    ],
+   "Luther Burden III": [
+    "Active",
+    "2026-12-25T22:22Z",
+    "2026-12-20T05:41Z"
+   ],
    "Mark Redman": [
     "Active",
     "2026-12-25T16:47Z",
     "2026-12-14T16:43Z"
+   ],
+   "Rome Odunze": [
+    "Active",
+    "2026-12-25T22:22Z",
+    "2026-12-20T05:44Z"
    ],
    "Salvon Ahmed": [
     "Active",
