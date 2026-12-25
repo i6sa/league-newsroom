@@ -281,10 +281,6 @@
     "Active",
     "2026-12-21T17:10Z"
    ],
-   "Caullin Lacy": [
-    "Active",
-    "2026-12-25T00:21Z"
-   ],
    "CeeDee Lamb": [
     "Active",
     "2026-12-21T03:24Z"
@@ -696,6 +692,10 @@
    "Isaiah Likely": [
     "Active",
     "2026-12-21T04:23Z"
+   ],
+   "Isaiah Williams": [
+    "Active",
+    "2026-12-16T02:44Z"
    ],
    "Isiah Pacheco": [
     "Questionable",
@@ -1772,6 +1772,11 @@
     "2026-12-24T21:50Z",
     "2026-12-20T05:22Z"
    ],
+   "Caullin Lacy": [
+    "Active",
+    "2026-12-25T00:29Z",
+    "2026-12-25T00:21Z"
+   ],
    "Dallas Goedert": [
     "Active",
     "2026-12-24T23:52Z",
@@ -1786,11 +1791,6 @@
     "Active",
     "2026-12-24T20:20Z",
     "2026-12-16T02:45Z"
-   ],
-   "Isaiah Williams": [
-    "Active",
-    "2026-12-25T00:28Z",
-    "2026-12-16T02:44Z"
    ],
    "Jake Elliott": [
     "Active",
