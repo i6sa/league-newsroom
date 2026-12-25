@@ -225,10 +225,6 @@
     "Active",
     "2026-12-22T02:17Z"
    ],
-   "Caleb Williams": [
-    "Active",
-    "2026-12-25T22:14Z"
-   ],
    "Calvin Ridley": [
     "Active",
     "2026-12-22T02:32Z"
@@ -1397,6 +1393,10 @@
     "Active",
     "2026-12-23T02:22Z"
    ],
+   "Rome Odunze": [
+    "Active",
+    "2026-12-20T05:44Z"
+   ],
    "Romeo Doubs": [
     "Active",
     "2026-12-23T00:10Z"
@@ -1727,6 +1727,11 @@
    ]
   },
   "injuries_gone": {
+   "Caleb Williams": [
+    "Active",
+    "2026-12-25T22:27Z",
+    "2026-12-25T22:14Z"
+   ],
    "Carson Steele": [
     "Active",
     "2026-12-25T18:43Z",
@@ -1776,11 +1781,6 @@
     "Active",
     "2026-12-25T16:47Z",
     "2026-12-14T16:43Z"
-   ],
-   "Rome Odunze": [
-    "Active",
-    "2026-12-25T22:26Z",
-    "2026-12-20T05:44Z"
    ],
    "Salvon Ahmed": [
     "Active",
