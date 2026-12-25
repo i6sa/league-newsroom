@@ -217,13 +217,13 @@
     "Active",
     "2026-12-22T00:33Z"
    ],
-   "Cairo Santos": [
-    "Active",
-    "2026-12-20T16:22Z"
-   ],
    "Caleb Douglas": [
     "Active",
     "2026-12-22T02:17Z"
+   ],
+   "Caleb Williams": [
+    "Active",
+    "2026-12-25T22:14Z"
    ],
    "Calvin Ridley": [
     "Active",
@@ -355,7 +355,7 @@
    ],
    "Colston Loveland": [
     "Active",
-    "2026-12-24T18:45Z"
+    "2026-12-25T22:25Z"
    ],
    "Cooper Kupp": [
     "Active",
@@ -1025,10 +1025,6 @@
     "Active",
     "2026-12-21T17:41Z"
    ],
-   "Kalif Raymond": [
-    "Active",
-    "2026-12-20T16:27Z"
-   ],
    "Kameron Johnson": [
     "Injured Reserve",
     "2026-12-23T19:39Z"
@@ -1156,6 +1152,10 @@
    "Luke Schoonmaker": [
     "Active",
     "2026-12-23T02:50Z"
+   ],
+   "Luther Burden III": [
+    "Active",
+    "2026-12-25T22:20Z"
    ],
    "Mack Hollins": [
     "Active",
@@ -1395,7 +1395,7 @@
    ],
    "Rome Odunze": [
     "Active",
-    "2026-12-20T05:44Z"
+    "2026-12-25T22:17Z"
    ],
    "Romeo Doubs": [
     "Active",
@@ -1727,10 +1727,10 @@
    ]
   },
   "injuries_gone": {
-   "Caleb Williams": [
+   "Cairo Santos": [
     "Active",
-    "2026-12-25T22:27Z",
-    "2026-12-25T22:14Z"
+    "2026-12-25T22:28Z",
+    "2026-12-20T16:22Z"
    ],
    "Carson Steele": [
     "Active",
@@ -1772,10 +1772,10 @@
     "2026-12-25T16:42Z",
     "2026-12-23T02:05Z"
    ],
-   "Luther Burden III": [
+   "Kalif Raymond": [
     "Active",
-    "2026-12-25T22:22Z",
-    "2026-12-20T05:41Z"
+    "2026-12-25T22:28Z",
+    "2026-12-20T16:27Z"
    ],
    "Mark Redman": [
     "Active",
