@@ -287,7 +287,7 @@
    ],
    "Chase Brown": [
     "Out",
-    "2026-12-26T19:10Z"
+    "2026-12-26T20:08Z"
    ],
    "Chase McLaughlin": [
     "Active",
@@ -342,8 +342,8 @@
     "2026-12-23T02:57Z"
    ],
    "Colbie Young": [
-    "Questionable",
-    "2026-12-24T20:31Z"
+    "Out",
+    "2026-12-26T20:06Z"
    ],
    "Colby Parkinson": [
     "Active",
@@ -1425,10 +1425,6 @@
     "Active",
     "2026-12-21T00:12Z"
    ],
-   "Shane Buechele": [
-    "Active",
-    "2026-12-21T17:18Z"
-   ],
    "Shedeur Sanders": [
     "Active",
     "2026-12-21T01:31Z"
@@ -1649,10 +1645,6 @@
     "Active",
     "2026-12-19T01:10Z"
    ],
-   "Will Mallory": [
-    "Injured Reserve",
-    "2026-12-19T22:35Z"
-   ],
    "Will Reichard": [
     "Active",
     "2026-12-22T03:34Z"
@@ -1720,6 +1712,16 @@
     "Active",
     "2026-12-26T16:34Z",
     "2026-12-23T02:13Z"
+   ],
+   "Shane Buechele": [
+    "Active",
+    "2026-12-26T20:16Z",
+    "2026-12-21T17:18Z"
+   ],
+   "Will Mallory": [
+    "Injured Reserve",
+    "2026-12-26T20:16Z",
+    "2026-12-19T22:35Z"
    ]
   },
   "news": [
