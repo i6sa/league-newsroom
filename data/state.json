@@ -413,10 +413,6 @@
     "Active",
     "2026-12-22T21:26Z"
    ],
-   "Daniel Jones": [
-    "Active",
-    "2026-12-26T21:05Z"
-   ],
    "Darius Cooper": [
     "Out",
     "2026-12-24T23:48Z"
@@ -1707,6 +1703,11 @@
    ]
   },
   "injuries_gone": {
+   "Daniel Jones": [
+    "Active",
+    "2026-12-26T21:18Z",
+    "2026-12-26T21:05Z"
+   ],
    "Hayden Large": [
     "Active",
     "2026-12-26T16:23Z",
