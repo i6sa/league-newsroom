@@ -261,10 +261,6 @@
     "Active",
     "2026-12-21T21:42Z"
    ],
-   "Carson Wentz": [
-    "Active",
-    "2026-12-24T00:28Z"
-   ],
    "Carter Runyon": [
     "Active",
     "2026-12-21T17:28Z"
@@ -857,10 +853,6 @@
     "Active",
     "2026-12-22T01:54Z"
    ],
-   "Jeshaun Jones": [
-    "Active",
-    "2026-12-21T17:33Z"
-   ],
    "Joe Burrow": [
     "Active",
     "2026-12-24T20:22Z"
@@ -1216,10 +1208,6 @@
    "Matthew Stafford": [
     "Active",
     "2026-12-26T06:15Z"
-   ],
-   "Max Brosmer": [
-    "Active",
-    "2026-12-21T17:33Z"
    ],
    "Max Hurleman": [
     "Active",
@@ -1715,6 +1703,11 @@
    ]
   },
   "injuries_gone": {
+   "Carson Wentz": [
+    "Active",
+    "2026-12-26T23:49Z",
+    "2026-12-24T00:28Z"
+   ],
    "Hayden Large": [
     "Active",
     "2026-12-26T16:23Z",
@@ -1734,6 +1727,16 @@
     "Active",
     "2026-12-26T16:34Z",
     "2026-12-23T02:13Z"
+   ],
+   "Jeshaun Jones": [
+    "Active",
+    "2026-12-26T23:49Z",
+    "2026-12-21T17:33Z"
+   ],
+   "Max Brosmer": [
+    "Active",
+    "2026-12-26T23:49Z",
+    "2026-12-21T17:33Z"
    ],
    "Shane Buechele": [
     "Active",
