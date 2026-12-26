@@ -641,10 +641,6 @@
     "Active",
     "2026-12-21T03:35Z"
    ],
-   "Hayden Large": [
-    "Active",
-    "2026-12-23T02:03Z"
-   ],
    "Haynes King": [
     "Active",
     "2026-12-21T17:05Z"
@@ -1008,6 +1004,10 @@
    "Kaden Wetjen": [
     "Active",
     "2026-12-21T17:41Z"
+   ],
+   "Kalif Raymond": [
+    "Active",
+    "2026-12-26T16:14Z"
    ],
    "Kameron Johnson": [
     "Injured Reserve",
@@ -1707,6 +1707,11 @@
    ]
   },
   "injuries_gone": {
+   "Hayden Large": [
+    "Active",
+    "2026-12-26T16:19Z",
+    "2026-12-23T02:03Z"
+   ],
    "Isaiah Williams": [
     "Active",
     "2026-12-26T04:36Z",
