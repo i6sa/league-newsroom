@@ -161,10 +161,6 @@
     "Active",
     "2026-12-21T01:11Z"
    ],
-   "Brennan Presley": [
-    "Active",
-    "2026-12-21T17:32Z"
-   ],
    "Brenton Strange": [
     "Active",
     "2026-12-21T05:13Z"
@@ -1727,6 +1723,11 @@
    ]
   },
   "injuries_gone": {
+   "Brennan Presley": [
+    "Active",
+    "2026-12-26T00:00Z",
+    "2026-12-21T17:32Z"
+   ],
    "Cairo Santos": [
     "Active",
     "2026-12-25T22:36Z",
