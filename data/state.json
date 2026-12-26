@@ -161,10 +161,6 @@
     "Active",
     "2026-12-21T01:11Z"
    ],
-   "Brennan Presley": [
-    "Active",
-    "2026-12-21T17:32Z"
-   ],
    "Brenton Strange": [
     "Active",
     "2026-12-21T05:13Z"
@@ -585,6 +581,10 @@
     "Active",
     "2026-12-22T20:00Z"
    ],
+   "Erik Ezukanma": [
+    "Active",
+    "2026-12-24T21:13Z"
+   ],
    "Evan Engram": [
     "Active",
     "2026-12-22T02:49Z"
@@ -969,6 +969,10 @@
     "Injured Reserve",
     "2026-12-24T21:46Z"
    ],
+   "Josh Pitsenberger": [
+    "Active",
+    "2026-12-24T20:25Z"
+   ],
    "Josh Williams": [
     "Active",
     "2026-12-21T02:43Z"
@@ -1272,6 +1276,10 @@
    "Nicholas Singleton": [
     "Active",
     "2026-12-23T01:34Z"
+   ],
+   "Nick Mullens": [
+    "Active",
+    "2026-12-21T17:43Z"
    ],
    "Nico Collins": [
     "Active",
@@ -1593,10 +1601,6 @@
     "Active",
     "2026-12-20T16:19Z"
    ],
-   "Ty Simpson": [
-    "Active",
-    "2026-12-20T20:21Z"
-   ],
    "Tylan Wallace": [
     "Active",
     "2026-12-23T02:06Z"
@@ -1719,6 +1723,11 @@
    ]
   },
   "injuries_gone": {
+   "Brennan Presley": [
+    "Active",
+    "2026-12-26T00:02Z",
+    "2026-12-21T17:32Z"
+   ],
    "Cairo Santos": [
     "Active",
     "2026-12-25T22:36Z",
@@ -1739,11 +1748,6 @@
     "2026-12-25T20:18Z",
     "2026-12-21T17:13Z"
    ],
-   "Erik Ezukanma": [
-    "Active",
-    "2026-12-26T00:01Z",
-    "2026-12-24T21:13Z"
-   ],
    "Jalen Milroe": [
     "Active",
     "2026-12-25T22:07Z",
@@ -1753,11 +1757,6 @@
     "Injured Reserve",
     "2026-12-25T17:41Z",
     "2026-12-23T21:47Z"
-   ],
-   "Josh Pitsenberger": [
-    "Active",
-    "2026-12-26T00:01Z",
-    "2026-12-24T20:25Z"
    ],
    "Josh Whyle": [
     "Injured Reserve",
@@ -1784,11 +1783,6 @@
     "2026-12-25T16:47Z",
     "2026-12-14T16:43Z"
    ],
-   "Nick Mullens": [
-    "Active",
-    "2026-12-26T00:01Z",
-    "2026-12-21T17:43Z"
-   ],
    "Salvon Ahmed": [
     "Active",
     "2026-12-25T16:42Z",
@@ -1813,6 +1807,11 @@
     "Active",
     "2026-12-25T19:31Z",
     "2026-12-21T00:43Z"
+   ],
+   "Ty Simpson": [
+    "Active",
+    "2026-12-26T00:02Z",
+    "2026-12-20T20:21Z"
    ]
   },
   "news": [
