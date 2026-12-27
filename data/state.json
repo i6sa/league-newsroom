@@ -77,6 +77,10 @@
     "Active",
     "2026-12-24T21:15Z"
    ],
+   "Antwane Wells Jr.": [
+    "Active",
+    "2026-12-27T00:17Z"
+   ],
    "Ashton Dulin": [
     "Active",
     "2026-12-23T01:44Z"
@@ -1121,10 +1125,6 @@
     "Out",
     "2026-12-26T01:29Z"
    ],
-   "Luke Grimm": [
-    "Active",
-    "2026-12-27T00:24Z"
-   ],
    "Luke Schoonmaker": [
     "Active",
     "2026-12-23T02:50Z"
@@ -1691,11 +1691,6 @@
    ]
   },
   "injuries_gone": {
-   "Antwane Wells Jr.": [
-    "Active",
-    "2026-12-27T00:35Z",
-    "2026-12-27T00:17Z"
-   ],
    "Athan Kaliakmanis": [
     "Active",
     "2026-12-26T23:55Z",
@@ -1745,6 +1740,11 @@
     "Active",
     "2026-12-27T00:17Z",
     "2026-12-21T00:00Z"
+   ],
+   "Luke Grimm": [
+    "Active",
+    "2026-12-27T00:36Z",
+    "2026-12-27T00:24Z"
    ],
    "Max Brosmer": [
     "Active",
