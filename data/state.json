@@ -237,10 +237,6 @@
     "Out",
     "2026-12-27T19:40Z"
    ],
-   "Carson Beck": [
-    "Active",
-    "2026-12-21T21:42Z"
-   ],
    "Carter Runyon": [
     "Active",
     "2026-12-21T17:28Z"
@@ -444,6 +440,10 @@
    "Demarcus Robinson": [
     "Active",
     "2026-12-25T22:30Z"
+   ],
+   "Denzel Boston": [
+    "Questionable",
+    "2026-12-27T20:55Z"
    ],
    "Derius Davis": [
     "Active",
@@ -1594,6 +1594,11 @@
     "2026-12-27T16:45Z",
     "2026-12-23T01:45Z"
    ],
+   "Carson Beck": [
+    "Active",
+    "2026-12-27T20:58Z",
+    "2026-12-21T21:42Z"
+   ],
    "Chris Bell": [
     "Active",
     "2026-12-27T20:31Z",
@@ -1603,11 +1608,6 @@
     "Active",
     "2026-12-27T16:54Z",
     "2026-12-27T00:05Z"
-   ],
-   "Denzel Boston": [
-    "Questionable",
-    "2026-12-27T20:57Z",
-    "2026-12-27T20:55Z"
    ],
    "Devontez Walker": [
     "Injured Reserve",
