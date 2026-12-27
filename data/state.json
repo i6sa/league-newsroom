@@ -49,10 +49,6 @@
     "Active",
     "2026-12-22T03:43Z"
    ],
-   "Andrei Iosivas": [
-    "Active",
-    "2026-12-27T22:19Z"
-   ],
    "Andy Borregales": [
     "Active",
     "2026-12-23T01:05Z"
@@ -469,6 +465,10 @@
     "Active",
     "2026-12-23T02:18Z"
    ],
+   "Dohnte Meyers": [
+    "Active",
+    "2026-12-22T02:33Z"
+   ],
    "Dominic Zvada": [
     "Active",
     "2026-12-27T14:54Z"
@@ -524,6 +524,10 @@
    "Emari Demercado": [
     "Active",
     "2026-12-25T06:02Z"
+   ],
+   "Emeka Egbuka": [
+    "Active",
+    "2026-12-27T22:12Z"
    ],
    "Emmett Johnson": [
     "Active",
@@ -860,10 +864,6 @@
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-24T21:46Z"
-   ],
-   "Josh Williams": [
-    "Active",
-    "2026-12-21T02:43Z"
    ],
    "Joshua Palmer": [
     "Injured Reserve",
@@ -1568,6 +1568,11 @@
     "2026-12-27T16:39Z",
     "2026-12-21T17:03Z"
    ],
+   "Andrei Iosivas": [
+    "Active",
+    "2026-12-27T22:31Z",
+    "2026-12-27T22:19Z"
+   ],
    "Behren Morton": [
     "Active",
     "2026-12-27T20:12Z",
@@ -1608,11 +1613,6 @@
     "2026-12-27T20:45Z",
     "2026-12-21T19:22Z"
    ],
-   "Dohnte Meyers": [
-    "Active",
-    "2026-12-27T22:29Z",
-    "2026-12-22T02:33Z"
-   ],
    "Dont'e Thornton Jr.": [
     "Active",
     "2026-12-27T19:44Z",
@@ -1637,11 +1637,6 @@
     "Active",
     "2026-12-27T20:57Z",
     "2026-12-22T05:20Z"
-   ],
-   "Emeka Egbuka": [
-    "Active",
-    "2026-12-27T22:29Z",
-    "2026-12-27T22:12Z"
    ],
    "Garrett Nussmeier": [
     "Active",
@@ -1697,6 +1692,11 @@
     "Active",
     "2026-12-27T16:40Z",
     "2026-12-21T17:02Z"
+   ],
+   "Josh Williams": [
+    "Active",
+    "2026-12-27T22:31Z",
+    "2026-12-21T02:43Z"
    ],
    "Justin Herbert": [
     "Active",
