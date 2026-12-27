@@ -341,10 +341,6 @@
     "Active",
     "2026-12-26T15:42Z"
    ],
-   "Cooper Rush": [
-    "Active",
-    "2026-12-27T00:05Z"
-   ],
    "Corey Kiner": [
     "Active",
     "2026-12-24T00:06Z"
@@ -525,10 +521,6 @@
     "Active",
     "2026-12-23T03:12Z"
    ],
-   "Eli Heidenreich": [
-    "Active",
-    "2026-12-21T17:41Z"
-   ],
    "Eli Raridon": [
     "Active",
     "2026-12-22T05:20Z"
@@ -620,6 +612,10 @@
    "Harrison Butker": [
     "Active",
     "2026-12-22T12:23Z"
+   ],
+   "Haynes King": [
+    "Active",
+    "2026-12-21T17:05Z"
    ],
    "Hunter Henry": [
     "Active",
@@ -817,17 +813,13 @@
     "Active",
     "2026-12-25T21:57Z"
    ],
-   "Jelani Woods": [
-    "Active",
-    "2026-12-21T17:38Z"
-   ],
    "Jeremiyah Love": [
     "Active",
     "2026-12-25T22:08Z"
    ],
    "Jeremy Ruckert": [
-    "Questionable",
-    "2026-12-25T23:07Z"
+    "Active",
+    "2026-12-27T16:41Z"
    ],
    "Jerry Jeudy": [
     "Active",
@@ -929,6 +921,10 @@
     "Injured Reserve",
     "2026-12-15T20:18Z"
    ],
+   "Justin Herbert": [
+    "Active",
+    "2026-12-18T04:50Z"
+   ],
    "Justin Jefferson": [
     "Active",
     "2026-12-27T04:21Z"
@@ -960,10 +956,6 @@
    "KaVontae Turpin": [
     "Active",
     "2026-12-23T02:46Z"
-   ],
-   "Kaden Wetjen": [
-    "Active",
-    "2026-12-21T17:41Z"
    ],
    "Kalel Mullings": [
     "Active",
@@ -1159,7 +1151,7 @@
    ],
    "Mason Rudolph": [
     "Out",
-    "2026-12-23T16:02Z"
+    "2026-12-27T16:40Z"
    ],
    "Mason Taylor": [
     "Active",
@@ -1248,6 +1240,10 @@
    "Omar Cooper Jr.": [
     "Active",
     "2026-12-21T05:31Z"
+   ],
+   "Omarion Hampton": [
+    "Active",
+    "2026-12-18T04:55Z"
    ],
    "Oronde Gadsden": [
     "Active",
@@ -1448,10 +1444,6 @@
    "Theo Johnson": [
     "Active",
     "2026-12-20T16:52Z"
-   ],
-   "Tim Patrick": [
-    "Active",
-    "2026-12-21T17:38Z"
    ],
    "Tommy DeVito": [
     "Active",
@@ -1671,6 +1663,11 @@
     "2026-12-27T16:45Z",
     "2026-12-23T01:45Z"
    ],
+   "Cooper Rush": [
+    "Active",
+    "2026-12-27T16:46Z",
+    "2026-12-27T00:05Z"
+   ],
    "Denzel Boston": [
     "Active",
     "2026-12-27T16:43Z",
@@ -1681,10 +1678,10 @@
     "2026-12-27T16:43Z",
     "2026-12-21T17:44Z"
    ],
-   "Haynes King": [
+   "Eli Heidenreich": [
     "Active",
-    "2026-12-27T16:45Z",
-    "2026-12-21T17:05Z"
+    "2026-12-27T16:46Z",
+    "2026-12-21T17:41Z"
    ],
    "Isaiah Bond": [
     "Active",
@@ -1696,15 +1693,20 @@
     "2026-12-27T16:43Z",
     "2026-12-21T17:31Z"
    ],
+   "Jelani Woods": [
+    "Active",
+    "2026-12-27T16:46Z",
+    "2026-12-21T17:38Z"
+   ],
    "Joey Aguilar": [
     "Active",
     "2026-12-27T16:40Z",
     "2026-12-21T17:02Z"
    ],
-   "Justin Herbert": [
+   "Kaden Wetjen": [
     "Active",
-    "2026-12-27T16:45Z",
-    "2026-12-18T04:50Z"
+    "2026-12-27T16:46Z",
+    "2026-12-21T17:41Z"
    ],
    "Lake McRee": [
     "Active",
@@ -1715,11 +1717,6 @@
     "Active",
     "2026-12-27T07:02Z",
     "2026-12-21T17:10Z"
-   ],
-   "Omarion Hampton": [
-    "Active",
-    "2026-12-27T16:45Z",
-    "2026-12-18T04:55Z"
    ],
    "Reggie Virgil": [
     "Active",
@@ -1740,6 +1737,11 @@
     "Active",
     "2026-12-27T16:43Z",
     "2026-12-21T01:31Z"
+   ],
+   "Tim Patrick": [
+    "Active",
+    "2026-12-27T16:46Z",
+    "2026-12-21T17:38Z"
    ],
    "Will Kacmarek": [
     "Active",
