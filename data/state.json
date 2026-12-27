@@ -426,8 +426,8 @@
     "2026-12-26T17:48Z"
    ],
    "Darren Waller": [
-    "Doubtful",
-    "2026-12-25T23:12Z"
+    "Out",
+    "2026-12-27T16:39Z"
    ],
    "Davante Adams": [
     "Injured Reserve",
@@ -637,10 +637,6 @@
     "Active",
     "2026-12-22T12:23Z"
    ],
-   "Haynes King": [
-    "Active",
-    "2026-12-21T17:05Z"
-   ],
    "Hunter Henry": [
     "Active",
     "2026-12-22T05:29Z"
@@ -762,8 +758,8 @@
     "2026-12-21T05:07Z"
    ],
    "Jalen Coker": [
-    "Questionable",
-    "2026-12-25T20:53Z"
+    "Active",
+    "2026-12-27T16:39Z"
    ],
    "Jalen McMillan": [
     "Active",
@@ -872,10 +868,6 @@
    "Joe Mixon": [
     "Active",
     "2026-12-26T22:09Z"
-   ],
-   "Joey Aguilar": [
-    "Active",
-    "2026-12-21T17:02Z"
    ],
    "Joey Slye": [
     "Active",
@@ -1022,8 +1014,8 @@
     "2026-12-21T01:55Z"
    ],
    "Ke'Shawn Williams": [
-    "Questionable",
-    "2026-12-24T00:10Z"
+    "Active",
+    "2026-12-27T16:33Z"
    ],
    "KeAndre Lambert-Smith": [
     "Active",
@@ -1035,7 +1027,7 @@
    ],
    "Kedon Slovis": [
     "Out",
-    "2026-12-25T19:22Z"
+    "2026-12-27T16:33Z"
    ],
    "Keenan Allen": [
     "Active",
@@ -1116,10 +1108,6 @@
    "Ladd McConkey": [
     "Active",
     "2026-12-18T05:14Z"
-   ],
-   "Lake McRee": [
-    "Active",
-    "2026-12-24T00:24Z"
    ],
    "Lamar Jackson": [
     "Injured Reserve",
@@ -1356,10 +1344,6 @@
    "Ray Davis": [
     "Active",
     "2026-12-26T16:41Z"
-   ],
-   "Reggie Virgil": [
-    "Active",
-    "2026-12-21T03:41Z"
    ],
    "Rhamondre Stevenson": [
     "Questionable",
@@ -1717,10 +1701,30 @@
     "2026-12-27T16:36Z",
     "2026-12-21T17:37Z"
    ],
+   "Haynes King": [
+    "Active",
+    "2026-12-27T16:40Z",
+    "2026-12-21T17:05Z"
+   ],
+   "Joey Aguilar": [
+    "Active",
+    "2026-12-27T16:40Z",
+    "2026-12-21T17:02Z"
+   ],
+   "Lake McRee": [
+    "Active",
+    "2026-12-27T16:40Z",
+    "2026-12-24T00:24Z"
+   ],
    "Mitchell Tinsley": [
     "Active",
     "2026-12-27T07:02Z",
     "2026-12-21T17:10Z"
+   ],
+   "Reggie Virgil": [
+    "Active",
+    "2026-12-27T16:40Z",
+    "2026-12-21T03:41Z"
    ],
    "Riley Patterson": [
     "Active",
