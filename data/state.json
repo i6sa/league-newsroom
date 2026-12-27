@@ -438,8 +438,8 @@
     "2026-12-26T22:32Z"
    ],
    "David Njoku": [
-    "Questionable",
-    "2026-12-25T22:05Z"
+    "Active",
+    "2026-12-27T16:39Z"
    ],
    "Dawson Knox": [
     "Active",
@@ -468,10 +468,6 @@
    "Demarcus Robinson": [
     "Active",
     "2026-12-25T22:30Z"
-   ],
-   "Denzel Boston": [
-    "Active",
-    "2026-12-21T05:38Z"
    ],
    "Derius Davis": [
     "Active",
@@ -653,10 +649,6 @@
     "Active",
     "2026-12-22T02:56Z"
    ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-21T17:11Z"
-   ],
    "Isaiah Davis": [
     "Active",
     "2026-12-23T01:37Z"
@@ -736,10 +728,6 @@
    "Jake Briningstool": [
     "Active",
     "2026-12-16T02:50Z"
-   ],
-   "Jake Browning": [
-    "Active",
-    "2026-12-21T17:31Z"
    ],
    "Jake Elliott": [
     "Active",
@@ -953,10 +941,6 @@
     "Injured Reserve",
     "2026-12-15T20:18Z"
    ],
-   "Justin Herbert": [
-    "Active",
-    "2026-12-18T04:50Z"
-   ],
    "Justin Jefferson": [
     "Active",
     "2026-12-27T04:21Z"
@@ -1070,8 +1054,8 @@
     "2026-12-26T02:59Z"
    ],
    "Kimani Vidal": [
-    "Questionable",
-    "2026-12-25T22:08Z"
+    "Active",
+    "2026-12-27T16:39Z"
    ],
    "Kirk Cousins": [
     "Active",
@@ -1277,10 +1261,6 @@
     "Active",
     "2026-12-21T05:31Z"
    ],
-   "Omarion Hampton": [
-    "Active",
-    "2026-12-18T04:55Z"
-   ],
    "Oronde Gadsden": [
     "Active",
     "2026-12-19T00:59Z"
@@ -1346,8 +1326,8 @@
     "2026-12-26T16:41Z"
    ],
    "Rhamondre Stevenson": [
-    "Questionable",
-    "2026-12-27T15:41Z"
+    "Active",
+    "2026-12-27T16:36Z"
    ],
    "Rico Dowdle": [
     "Active",
@@ -1404,10 +1384,6 @@
    "Sean Tucker": [
     "Active",
     "2026-12-25T21:12Z"
-   ],
-   "Shedeur Sanders": [
-    "Active",
-    "2026-12-21T01:31Z"
    ],
    "Simi Fehoko": [
     "Active",
@@ -1523,7 +1499,7 @@
    ],
    "Tre' Harris": [
     "Out",
-    "2026-12-25T22:02Z"
+    "2026-12-27T16:39Z"
    ],
    "TreVeyon Henderson": [
     "Injured Reserve",
@@ -1701,15 +1677,35 @@
     "2026-12-27T16:36Z",
     "2026-12-21T17:37Z"
    ],
+   "Denzel Boston": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-21T05:38Z"
+   ],
    "Haynes King": [
     "Active",
     "2026-12-27T16:40Z",
     "2026-12-21T17:05Z"
    ],
+   "Isaiah Bond": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-21T17:11Z"
+   ],
+   "Jake Browning": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-21T17:31Z"
+   ],
    "Joey Aguilar": [
     "Active",
     "2026-12-27T16:40Z",
     "2026-12-21T17:02Z"
+   ],
+   "Justin Herbert": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-18T04:50Z"
    ],
    "Lake McRee": [
     "Active",
@@ -1720,6 +1716,11 @@
     "Active",
     "2026-12-27T07:02Z",
     "2026-12-21T17:10Z"
+   ],
+   "Omarion Hampton": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-18T04:55Z"
    ],
    "Reggie Virgil": [
     "Active",
@@ -1735,6 +1736,11 @@
     "Active",
     "2026-12-27T07:12Z",
     "2026-12-21T00:12Z"
+   ],
+   "Shedeur Sanders": [
+    "Active",
+    "2026-12-27T16:41Z",
+    "2026-12-21T01:31Z"
    ]
   },
   "news": [
