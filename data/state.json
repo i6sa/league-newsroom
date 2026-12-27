@@ -185,10 +185,6 @@
     "Active",
     "2026-12-24T22:04Z"
    ],
-   "Bryce Lance": [
-    "Active",
-    "2026-12-21T17:37Z"
-   ],
    "Bryce Young": [
     "Active",
     "2026-12-20T23:45Z"
@@ -1715,6 +1711,11 @@
    ]
   },
   "injuries_gone": {
+   "Bryce Lance": [
+    "Active",
+    "2026-12-27T16:36Z",
+    "2026-12-21T17:37Z"
+   ],
    "Mitchell Tinsley": [
     "Active",
     "2026-12-27T07:02Z",
