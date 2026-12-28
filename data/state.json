@@ -137,10 +137,6 @@
     "Active",
     "2026-12-26T03:13Z"
    ],
-   "Brady Cook": [
-    "Active",
-    "2026-12-28T18:35Z"
-   ],
    "Braelon Allen": [
     "Active",
     "2026-12-27T21:50Z"
@@ -365,6 +361,10 @@
     "Active",
     "2026-12-26T15:42Z"
    ],
+   "Cooper Rush": [
+    "Active",
+    "2026-12-28T18:41Z"
+   ],
    "Corey Kiner": [
     "Active",
     "2026-12-24T00:06Z"
@@ -542,8 +542,8 @@
     "2026-12-23T03:12Z"
    ],
    "Eli Heidenreich": [
-    "Out",
-    "2026-12-27T16:40Z"
+    "Active",
+    "2026-12-28T18:41Z"
    ],
    "Eli Raridon": [
     "Active",
@@ -858,8 +858,8 @@
     "2026-12-28T17:20Z"
    ],
    "Jelani Woods": [
-    "Out",
-    "2026-12-27T16:41Z"
+    "Active",
+    "2026-12-28T18:39Z"
    ],
    "Jeremiyah Love": [
     "Active",
@@ -998,8 +998,8 @@
     "2026-12-23T02:46Z"
    ],
    "Kaden Wetjen": [
-    "Out",
-    "2026-12-27T16:40Z"
+    "Active",
+    "2026-12-28T18:41Z"
    ],
    "Kaleb Johnson": [
     "Active",
@@ -1183,7 +1183,7 @@
    ],
    "Mason Rudolph": [
     "Out",
-    "2026-12-27T16:40Z"
+    "2026-12-28T18:41Z"
    ],
    "Mason Taylor": [
     "Active",
@@ -1287,7 +1287,7 @@
    ],
    "Pat Freiermuth": [
     "Out",
-    "2026-12-28T16:52Z"
+    "2026-12-28T18:41Z"
    ],
    "Patrick Mahomes": [
     "Active",
@@ -1501,6 +1501,10 @@
     "Active",
     "2026-12-20T16:52Z"
    ],
+   "Tim Patrick": [
+    "Active",
+    "2026-12-28T18:39Z"
+   ],
    "Tommy DeVito": [
     "Active",
     "2026-12-28T00:36Z"
@@ -1711,6 +1715,11 @@
    ]
   },
   "injuries_gone": {
+   "Brady Cook": [
+    "Active",
+    "2026-12-28T18:43Z",
+    "2026-12-28T18:35Z"
+   ],
    "Justin Joly": [
     "Active",
     "2026-12-28T18:14Z",
