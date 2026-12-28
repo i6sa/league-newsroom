@@ -645,10 +645,6 @@
     "Active",
     "2026-12-22T02:56Z"
    ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-28T18:27Z"
-   ],
    "Isaiah Davis": [
     "Active",
     "2026-12-23T01:37Z"
@@ -1325,10 +1321,6 @@
     "Active",
     "2026-12-28T05:22Z"
    ],
-   "Salvon Ahmed": [
-    "Active",
-    "2026-12-28T18:24Z"
-   ],
    "Sam Darnold": [
     "Active",
     "2026-12-26T06:10Z"
@@ -1416,10 +1408,6 @@
    "Tanner McKee": [
     "Active",
     "2026-12-25T05:55Z"
-   ],
-   "Taylen Green": [
-    "Active",
-    "2026-12-28T18:27Z"
    ],
    "Ted Hurst III": [
     "Active",
@@ -1647,6 +1635,11 @@
    ]
   },
   "injuries_gone": {
+   "Isaiah Bond": [
+    "Active",
+    "2026-12-28T18:32Z",
+    "2026-12-28T18:27Z"
+   ],
    "Justin Joly": [
     "Active",
     "2026-12-28T18:14Z",
@@ -1656,6 +1649,16 @@
     "Active",
     "2026-12-28T17:59Z",
     "2026-12-23T03:05Z"
+   ],
+   "Salvon Ahmed": [
+    "Active",
+    "2026-12-28T18:32Z",
+    "2026-12-28T18:24Z"
+   ],
+   "Taylen Green": [
+    "Active",
+    "2026-12-28T18:32Z",
+    "2026-12-28T18:27Z"
    ],
    "Teagan Quitoriano": [
     "Injured Reserve",
