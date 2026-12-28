@@ -89,6 +89,10 @@
     "Active",
     "2026-12-28T02:24Z"
    ],
+   "Athan Kaliakmanis": [
+    "Out",
+    "2026-12-27T00:01Z"
+   ],
    "Audric Estime": [
     "Active",
     "2026-12-28T00:43Z"
@@ -188,10 +192,6 @@
    "Brock Purdy": [
     "Active",
     "2026-12-28T01:20Z"
-   ],
-   "Bryce Lance": [
-    "Active",
-    "2026-12-28T18:38Z"
    ],
    "Bryce Young": [
     "Active",
@@ -544,6 +544,10 @@
    "Dylan Sampson": [
     "Active",
     "2026-12-28T02:18Z"
+   ],
+   "Easton Stick": [
+    "Out",
+    "2026-12-27T16:57Z"
    ],
    "Eddy Pineiro": [
     "Active",
@@ -1385,6 +1389,10 @@
     "Active",
     "2026-12-27T18:53Z"
    ],
+   "Robert Henry Jr.": [
+    "Out",
+    "2026-12-26T23:47Z"
+   ],
    "Roman Wilson": [
     "Active",
     "2026-12-23T02:22Z"
@@ -1747,6 +1755,11 @@
    ]
   },
   "injuries_gone": {
+   "Bryce Lance": [
+    "Active",
+    "2026-12-28T18:51Z",
+    "2026-12-28T18:38Z"
+   ],
    "Justin Joly": [
     "Active",
     "2026-12-28T18:14Z",
