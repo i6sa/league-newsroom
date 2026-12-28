@@ -107,7 +107,7 @@
    ],
    "Barion Brown": [
     "Out",
-    "2026-12-27T16:35Z"
+    "2026-12-28T18:38Z"
    ],
    "Bauer Sharp": [
     "Active",
@@ -189,6 +189,10 @@
     "Active",
     "2026-12-28T01:20Z"
    ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-28T18:38Z"
+   ],
    "Bryce Young": [
     "Active",
     "2026-12-27T21:54Z"
@@ -259,15 +263,11 @@
    ],
    "Carnell Tate": [
     "Out",
-    "2026-12-27T19:40Z"
+    "2026-12-28T18:46Z"
    ],
    "Carson Beck": [
     "Active",
     "2026-12-27T23:36Z"
-   ],
-   "Carson Wentz": [
-    "Active",
-    "2026-12-28T18:36Z"
    ],
    "Carter Runyon": [
     "Active",
@@ -368,6 +368,10 @@
    "Cooper Kupp": [
     "Active",
     "2026-12-26T15:42Z"
+   ],
+   "Cooper Rush": [
+    "Active",
+    "2026-12-28T18:41Z"
    ],
    "Corey Kiner": [
     "Active",
@@ -1101,6 +1105,10 @@
     "Active",
     "2026-12-26T06:19Z"
    ],
+   "Kurtis Rourke": [
+    "Out",
+    "2026-12-27T20:02Z"
+   ],
    "Kyle Monangai": [
     "Doubtful",
     "2026-12-27T16:15Z"
@@ -1631,7 +1639,7 @@
    ],
    "Tyler Shough": [
     "Out",
-    "2026-12-27T16:35Z"
+    "2026-12-28T18:38Z"
    ],
    "Tyler Warren": [
     "Active",
@@ -1735,10 +1743,10 @@
    ]
   },
   "injuries_gone": {
-   "Cooper Rush": [
+   "Carson Wentz": [
     "Active",
-    "2026-12-28T18:47Z",
-    "2026-12-28T18:41Z"
+    "2026-12-28T18:49Z",
+    "2026-12-28T18:36Z"
    ],
    "Justin Joly": [
     "Active",
