@@ -365,10 +365,6 @@
     "Active",
     "2026-12-26T15:42Z"
    ],
-   "Cooper Rush": [
-    "Active",
-    "2026-12-28T18:41Z"
-   ],
    "Corey Kiner": [
     "Active",
     "2026-12-24T00:06Z"
@@ -636,10 +632,6 @@
    "Germie Bernard": [
     "Active",
     "2026-12-27T23:38Z"
-   ],
-   "Grant Calcaterra": [
-    "Active",
-    "2026-12-28T18:40Z"
    ],
    "Greg Desrosiers Jr.": [
     "Active",
@@ -1257,6 +1249,10 @@
     "Active",
     "2026-12-26T21:24Z"
    ],
+   "Nick Mullens": [
+    "Out",
+    "2026-12-25T23:56Z"
+   ],
    "Nico Collins": [
     "Active",
     "2026-12-25T04:57Z"
@@ -1723,6 +1719,16 @@
    ]
   },
   "injuries_gone": {
+   "Cooper Rush": [
+    "Active",
+    "2026-12-28T18:47Z",
+    "2026-12-28T18:41Z"
+   ],
+   "Grant Calcaterra": [
+    "Active",
+    "2026-12-28T18:47Z",
+    "2026-12-28T18:40Z"
+   ],
    "Justin Joly": [
     "Active",
     "2026-12-28T18:14Z",
