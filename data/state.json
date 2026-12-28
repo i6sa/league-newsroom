@@ -229,6 +229,10 @@
     "Injured Reserve",
     "2026-12-26T19:13Z"
    ],
+   "Cameron Dicker": [
+    "Active",
+    "2026-12-28T03:32Z"
+   ],
    "Cameron Latu": [
     "Active",
     "2026-12-23T16:19Z"
@@ -941,10 +945,6 @@
     "Active",
     "2026-12-27T17:06Z"
    ],
-   "KeAndre Lambert-Smith": [
-    "Active",
-    "2026-12-19T02:00Z"
-   ],
    "Keaton Mitchell": [
     "Active",
     "2026-12-28T02:44Z"
@@ -1625,11 +1625,6 @@
     "2026-12-27T16:36Z",
     "2026-12-21T17:37Z"
    ],
-   "Cameron Dicker": [
-    "Active",
-    "2026-12-28T02:56Z",
-    "2026-12-19T01:52Z"
-   ],
    "Carlos Washington Jr.": [
     "Active",
     "2026-12-27T16:45Z",
@@ -1764,6 +1759,11 @@
     "Active",
     "2026-12-27T16:46Z",
     "2026-12-21T17:41Z"
+   ],
+   "KeAndre Lambert-Smith": [
+    "Active",
+    "2026-12-28T03:42Z",
+    "2026-12-19T02:00Z"
    ],
    "Kevin Coleman Jr.": [
     "Active",
