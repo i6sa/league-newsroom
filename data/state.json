@@ -281,10 +281,6 @@
     "Active",
     "2026-12-28T18:24Z"
    ],
-   "Cedrick Wilson Jr.": [
-    "Active",
-    "2026-12-28T21:41Z"
-   ],
    "CeeDee Lamb": [
     "Questionable",
     "2026-12-28T05:06Z"
@@ -1341,6 +1337,10 @@
     "Active",
     "2026-12-27T01:09Z"
    ],
+   "Puka Nacua": [
+    "Injured Reserve",
+    "2026-12-14T22:39Z"
+   ],
    "Quentin Johnston": [
     "Active",
     "2026-12-27T23:11Z"
@@ -1764,6 +1764,11 @@
     "2026-12-28T21:25Z",
     "2026-12-28T18:35Z"
    ],
+   "Cedrick Wilson Jr.": [
+    "Active",
+    "2026-12-28T21:51Z",
+    "2026-12-28T21:41Z"
+   ],
    "Josh Cuevas": [
     "Active",
     "2026-12-28T21:32Z",
@@ -1778,11 +1783,6 @@
     "Active",
     "2026-12-28T17:59Z",
     "2026-12-23T03:05Z"
-   ],
-   "Puka Nacua": [
-    "Injured Reserve",
-    "2026-12-28T21:46Z",
-    "2026-12-14T22:39Z"
    ],
    "Teagan Quitoriano": [
     "Injured Reserve",
