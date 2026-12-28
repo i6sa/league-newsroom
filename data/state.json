@@ -90,8 +90,8 @@
     "2026-12-28T02:24Z"
    ],
    "Athan Kaliakmanis": [
-    "Out",
-    "2026-12-27T00:01Z"
+    "Active",
+    "2026-12-28T18:47Z"
    ],
    "Audric Estime": [
     "Active",
@@ -192,6 +192,10 @@
    "Brock Purdy": [
     "Active",
     "2026-12-28T01:20Z"
+   ],
+   "Bryce Lance": [
+    "Active",
+    "2026-12-28T18:38Z"
    ],
    "Bryce Young": [
     "Active",
@@ -1390,8 +1394,8 @@
     "2026-12-27T18:53Z"
    ],
    "Robert Henry Jr.": [
-    "Out",
-    "2026-12-26T23:47Z"
+    "Active",
+    "2026-12-28T18:47Z"
    ],
    "Roman Wilson": [
     "Active",
@@ -1607,7 +1611,7 @@
    ],
    "Treylon Burks": [
     "Out",
-    "2026-12-26T23:47Z"
+    "2026-12-28T18:47Z"
    ],
    "Troy Franklin": [
     "Active",
@@ -1755,11 +1759,6 @@
    ]
   },
   "injuries_gone": {
-   "Bryce Lance": [
-    "Active",
-    "2026-12-28T18:51Z",
-    "2026-12-28T18:38Z"
-   ],
    "Justin Joly": [
     "Active",
     "2026-12-28T18:14Z",
