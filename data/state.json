@@ -833,9 +833,17 @@
     "Active",
     "2026-12-23T02:13Z"
    ],
+   "Jameis Winston": [
+    "Active",
+    "2026-12-29T05:21Z"
+   ],
    "James Cook III": [
     "Active",
     "2026-12-26T02:23Z"
+   ],
+   "Jameson Williams": [
+    "Active",
+    "2026-12-29T05:08Z"
    ],
    "Jason Myers": [
     "Active",
@@ -1437,10 +1445,6 @@
     "Active",
     "2026-12-08T17:03Z"
    ],
-   "Sam LaPorta": [
-    "Active",
-    "2026-12-21T04:45Z"
-   ],
    "Sam Roush": [
     "Active",
     "2026-12-26T16:06Z"
@@ -1701,10 +1705,6 @@
     "Active",
     "2026-12-25T05:32Z"
    ],
-   "Xavier Gipson": [
-    "Active",
-    "2026-12-19T01:27Z"
-   ],
    "Xavier Hutchinson": [
     "Active",
     "2026-12-25T15:37Z"
@@ -1806,11 +1806,6 @@
     "2026-12-29T03:29Z",
     "2026-12-23T02:42Z"
    ],
-   "Jameson Williams": [
-    "Active",
-    "2026-12-29T05:23Z",
-    "2026-12-29T05:08Z"
-   ],
    "Jared Goff": [
     "Active",
     "2026-12-29T05:11Z",
@@ -1866,6 +1861,11 @@
     "2026-12-28T21:52Z",
     "2026-12-14T22:39Z"
    ],
+   "Sam LaPorta": [
+    "Active",
+    "2026-12-29T05:24Z",
+    "2026-12-21T04:45Z"
+   ],
    "Teagan Quitoriano": [
     "Injured Reserve",
     "2026-12-29T01:56Z",
@@ -1880,6 +1880,11 @@
     "Active",
     "2026-12-29T00:48Z",
     "2026-12-26T23:25Z"
+   ],
+   "Xavier Gipson": [
+    "Active",
+    "2026-12-29T05:24Z",
+    "2026-12-19T01:27Z"
    ],
    "Zamir White": [
     "Active",
