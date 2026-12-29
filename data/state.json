@@ -773,10 +773,6 @@
     "Active",
     "2026-12-27T23:54Z"
    ],
-   "Jacory Croskey-Merritt": [
-    "Active",
-    "2026-12-27T04:28Z"
-   ],
    "Jahan Dotson": [
     "Active",
     "2026-12-27T22:30Z"
@@ -1506,8 +1502,8 @@
     "2026-12-27T18:27Z"
    ],
    "Stefon Diggs": [
-    "Active",
-    "2026-12-27T05:25Z"
+    "Questionable",
+    "2026-12-29T23:18Z"
    ],
    "T.J. Hockenson": [
     "Active",
@@ -1763,6 +1759,11 @@
    ]
   },
   "injuries_gone": {
+   "Jacory Croskey-Merritt": [
+    "Active",
+    "2026-12-29T23:31Z",
+    "2026-12-27T04:28Z"
+   ],
    "Jalen Tolbert": [
     "Active",
     "2026-12-29T22:47Z",
