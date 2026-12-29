@@ -505,10 +505,6 @@
     "Active",
     "2026-12-29T01:04Z"
    ],
-   "Devin Culp": [
-    "Active",
-    "2026-12-17T00:21Z"
-   ],
    "Devin Singletary": [
     "Active",
     "2026-12-23T02:18Z"
@@ -1136,6 +1132,10 @@
    "Kyle Williams": [
     "Active",
     "2026-12-23T03:06Z"
+   ],
+   "Kyler Murray": [
+    "Active",
+    "2026-12-29T03:16Z"
    ],
    "Kyren Williams": [
     "Active",
@@ -1779,6 +1779,11 @@
     "Active",
     "2026-12-29T00:27Z",
     "2026-12-26T22:32Z"
+   ],
+   "Devin Culp": [
+    "Active",
+    "2026-12-29T03:21Z",
+    "2026-12-17T00:21Z"
    ],
    "Dominic Zvada": [
     "Active",
