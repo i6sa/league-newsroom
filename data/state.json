@@ -781,10 +781,6 @@
     "Questionable",
     "2026-12-29T05:15Z"
    ],
-   "Jake Bates": [
-    "Active",
-    "2026-12-22T02:24Z"
-   ],
    "Jake Browning": [
     "Active",
     "2026-12-28T18:34Z"
@@ -1449,6 +1445,10 @@
     "Active",
     "2026-12-08T17:03Z"
    ],
+   "Sam LaPorta": [
+    "Active",
+    "2026-12-29T05:35Z"
+   ],
    "Sam Roush": [
     "Active",
     "2026-12-26T16:06Z"
@@ -1810,6 +1810,11 @@
     "2026-12-29T03:29Z",
     "2026-12-23T02:42Z"
    ],
+   "Jake Bates": [
+    "Active",
+    "2026-12-29T05:42Z",
+    "2026-12-22T02:24Z"
+   ],
    "Josh Cuevas": [
     "Active",
     "2026-12-28T21:32Z",
@@ -1859,11 +1864,6 @@
     "Injured Reserve",
     "2026-12-28T21:52Z",
     "2026-12-14T22:39Z"
-   ],
-   "Sam LaPorta": [
-    "Active",
-    "2026-12-29T05:26Z",
-    "2026-12-21T04:45Z"
    ],
    "Teagan Quitoriano": [
     "Injured Reserve",
