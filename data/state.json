@@ -9,10 +9,6 @@
     "Active",
     "2026-12-25T06:07Z"
    ],
-   "AJ Henning": [
-    "Active",
-    "2026-12-27T00:21Z"
-   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-27T05:12Z"
@@ -1049,6 +1045,10 @@
     "Active",
     "2026-12-27T17:06Z"
    ],
+   "KeAndre Lambert-Smith": [
+    "Active",
+    "2026-12-19T02:00Z"
+   ],
    "Keaton Mitchell": [
     "Active",
     "2026-12-28T02:44Z"
@@ -1152,10 +1152,6 @@
    "Lucky Jackson": [
     "Active",
     "2026-12-28T21:32Z"
-   ],
-   "Luke Grimm": [
-    "Active",
-    "2026-12-27T00:24Z"
    ],
    "Luke Schoonmaker": [
     "Out",
@@ -1751,6 +1747,11 @@
    ]
   },
   "injuries_gone": {
+   "AJ Henning": [
+    "Active",
+    "2026-12-29T00:29Z",
+    "2026-12-27T00:21Z"
+   ],
    "Antwane Wells Jr.": [
     "Active",
     "2026-12-28T23:51Z",
@@ -1795,6 +1796,11 @@
     "Active",
     "2026-12-28T17:59Z",
     "2026-12-23T03:05Z"
+   ],
+   "Luke Grimm": [
+    "Active",
+    "2026-12-29T00:29Z",
+    "2026-12-27T00:24Z"
    ],
    "Phillip Dorsett II": [
     "Active",
