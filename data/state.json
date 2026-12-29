@@ -761,10 +761,6 @@
     "Active",
     "2026-12-21T17:42Z"
    ],
-   "Jacob Saylors": [
-    "Active",
-    "2026-12-22T02:54Z"
-   ],
    "Jacoby Brissett": [
     "Active",
     "2026-12-27T23:54Z"
@@ -784,6 +780,10 @@
    "Jahmyr Gibbs": [
     "Questionable",
     "2026-12-29T05:15Z"
+   ],
+   "Jake Bates": [
+    "Active",
+    "2026-12-29T18:19Z"
    ],
    "Jake Browning": [
     "Active",
@@ -1483,7 +1483,7 @@
    ],
    "Sione Vaki": [
     "Active",
-    "2026-12-22T15:50Z"
+    "2026-12-29T18:14Z"
    ],
    "Skyler Bell": [
     "Active",
@@ -1758,9 +1758,14 @@
     "2026-12-29T02:13Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jacob Saylors": [
+    "Active",
+    "2026-12-29T18:30Z",
+    "2026-12-22T02:54Z"
+   ]
+  },
   "news": [
-   "50733667",
    "50733764",
    "50733756",
    "50734003",
@@ -2059,7 +2064,8 @@
    "50910489",
    "50910559",
    "50910655",
-   "50910974"
+   "50910974",
+   "50911343"
   ],
   "trades": [
    "2026-08-24:Deion Jones-Zamir White",
