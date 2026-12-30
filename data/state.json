@@ -25,10 +25,6 @@
     "Active",
     "2026-12-28T18:01Z"
    ],
-   "Aidan O'Connell": [
-    "Active",
-    "2026-12-23T20:04Z"
-   ],
    "Alec Pierce": [
     "Injured Reserve",
     "2026-12-22T16:45Z"
@@ -1259,7 +1255,7 @@
    ],
    "Michael Mayer": [
     "Injured Reserve",
-    "2026-12-29T23:51Z"
+    "2026-12-30T00:02Z"
    ],
    "Michael Penix Jr.": [
     "Injured Reserve",
@@ -1755,6 +1751,11 @@
    ]
   },
   "injuries_gone": {
+   "Aidan O'Connell": [
+    "Active",
+    "2026-12-30T00:17Z",
+    "2026-12-23T20:04Z"
+   ],
    "Jacory Croskey-Merritt": [
     "Active",
     "2026-12-29T23:31Z",
