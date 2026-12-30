@@ -1501,10 +1501,6 @@
     "Active",
     "2026-12-29T03:23Z"
    ],
-   "Tank Bigsby": [
-    "Active",
-    "2026-12-25T05:39Z"
-   ],
    "Tank Dell": [
     "Questionable",
     "2026-12-29T12:07Z"
@@ -1512,10 +1508,6 @@
    "Tanner Arkin": [
     "Active",
     "2026-12-21T17:16Z"
-   ],
-   "Tanner McKee": [
-    "Active",
-    "2026-12-25T05:55Z"
    ],
    "Taylen Green": [
     "Active",
@@ -1814,6 +1806,16 @@
     "Active",
     "2026-12-30T21:08Z",
     "2026-12-27T23:48Z"
+   ],
+   "Tank Bigsby": [
+    "Active",
+    "2026-12-30T23:19Z",
+    "2026-12-25T05:39Z"
+   ],
+   "Tanner McKee": [
+    "Active",
+    "2026-12-30T23:19Z",
+    "2026-12-25T05:55Z"
    ],
    "Tyrell Shavers": [
     "Active",
