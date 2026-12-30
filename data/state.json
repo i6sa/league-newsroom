@@ -1629,10 +1629,6 @@
     "Active",
     "2026-12-28T05:44Z"
    ],
-   "Trey Lance": [
-    "Injured Reserve",
-    "2026-12-30T15:40Z"
-   ],
    "Trey McBride": [
     "Active",
     "2026-12-27T23:10Z"
@@ -1786,7 +1782,13 @@
     "2026-12-29T02:13Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Trey Lance": [
+    "Injured Reserve",
+    "2026-12-30T15:51Z",
+    "2026-12-30T15:40Z"
+   ]
+  },
   "news": [
    "50735695",
    "50736417",
