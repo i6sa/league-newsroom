@@ -5,10 +5,6 @@
     "Active",
     "2026-12-26T06:25Z"
    ],
-   "AJ Dillon": [
-    "Active",
-    "2026-12-25T06:07Z"
-   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-27T05:12Z"
@@ -1743,6 +1739,11 @@
    ]
   },
   "injuries_gone": {
+   "AJ Dillon": [
+    "Active",
+    "2026-12-30T23:32Z",
+    "2026-12-25T06:07Z"
+   ],
    "Andy Dalton": [
     "Active",
     "2026-12-30T21:55Z",
