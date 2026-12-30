@@ -5,10 +5,6 @@
     "Active",
     "2026-12-26T06:25Z"
    ],
-   "AJ Dillon": [
-    "Active",
-    "2026-12-25T06:07Z"
-   ],
    "Aaron Jones Sr.": [
     "Active",
     "2026-12-27T05:12Z"
@@ -478,8 +474,8 @@
     "2026-12-30T22:53Z"
    ],
    "DeeJay Dallas": [
-    "Active",
-    "2026-12-29T03:20Z"
+    "Questionable",
+    "2026-12-30T23:11Z"
    ],
    "Deebo Samuel Sr.": [
     "Questionable",
@@ -988,10 +984,6 @@
    "Justin Herbert": [
     "Active",
     "2026-12-27T23:07Z"
-   ],
-   "Justin Jefferson": [
-    "Active",
-    "2026-12-27T04:21Z"
    ],
    "Justin Joly": [
     "Active",
@@ -1747,6 +1739,11 @@
    ]
   },
   "injuries_gone": {
+   "AJ Dillon": [
+    "Active",
+    "2026-12-30T23:21Z",
+    "2026-12-25T06:07Z"
+   ],
    "Andy Dalton": [
     "Active",
     "2026-12-30T21:55Z",
@@ -1781,6 +1778,11 @@
     "Injured Reserve",
     "2026-12-30T21:40Z",
     "2026-12-24T21:46Z"
+   ],
+   "Justin Jefferson": [
+    "Active",
+    "2026-12-30T23:21Z",
+    "2026-12-27T04:21Z"
    ],
    "Kameron Johnson": [
     "Injured Reserve",
