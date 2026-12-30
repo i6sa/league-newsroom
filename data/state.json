@@ -141,6 +141,10 @@
     "Active",
     "2026-12-30T02:28Z"
    ],
+   "Brandon Aiyuk": [
+    "Active",
+    "2026-12-30T17:32Z"
+   ],
    "Brandon Aubrey": [
     "Active",
     "2026-12-28T05:37Z"
@@ -868,10 +872,6 @@
    "Jaxson Dart": [
     "Injured Reserve",
     "2026-12-29T21:02Z"
-   ],
-   "Jayden Daniels": [
-    "Active",
-    "2026-12-27T04:43Z"
    ],
    "Jaydn Ott": [
     "Active",
@@ -1791,10 +1791,10 @@
    ]
   },
   "injuries_gone": {
-   "Brandon Aiyuk": [
+   "Jayden Daniels": [
     "Active",
-    "2026-12-30T17:48Z",
-    "2026-12-30T17:32Z"
+    "2026-12-30T17:49Z",
+    "2026-12-27T04:43Z"
    ]
   },
   "news": [
