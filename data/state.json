@@ -1561,10 +1561,6 @@
     "Active",
     "2026-12-30T00:30Z"
    ],
-   "Theo Johnson": [
-    "Active",
-    "2026-12-20T16:52Z"
-   ],
    "Thomas Fidone II": [
     "Active",
     "2026-12-29T12:06Z"
@@ -1725,6 +1721,10 @@
     "Active",
     "2026-12-25T05:32Z"
    ],
+   "Xavier Gipson": [
+    "Active",
+    "2026-12-30T02:33Z"
+   ],
    "Xavier Hutchinson": [
     "Active",
     "2026-12-25T15:37Z"
@@ -1820,6 +1820,11 @@
     "Active",
     "2026-12-29T23:32Z",
     "2026-12-28T21:32Z"
+   ],
+   "Theo Johnson": [
+    "Active",
+    "2026-12-30T02:41Z",
+    "2026-12-20T16:52Z"
    ]
   },
   "news": [
