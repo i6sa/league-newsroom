@@ -153,10 +153,6 @@
     "Active",
     "2026-12-27T21:55Z"
    ],
-   "Brenen Thompson": [
-    "Injured Reserve",
-    "2026-12-30T15:46Z"
-   ],
    "Brennan Presley": [
     "Active",
     "2026-12-28T18:34Z"
@@ -1790,7 +1786,13 @@
     "2026-12-29T02:13Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Brenen Thompson": [
+    "Injured Reserve",
+    "2026-12-30T15:58Z",
+    "2026-12-30T15:46Z"
+   ]
+  },
   "news": [
    "50735695",
    "50736417",
