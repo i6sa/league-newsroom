@@ -221,10 +221,6 @@
     "Active",
     "2026-12-28T21:39Z"
    ],
-   "Carson Wentz": [
-    "Active",
-    "2026-12-31T19:06Z"
-   ],
    "Case Keenum": [
     "Active",
     "2026-12-28T18:24Z"
@@ -872,6 +868,10 @@
    "Jordan Love": [
     "Active",
     "2026-12-25T21:32Z"
+   ],
+   "Jordan Mason": [
+    "Active",
+    "2026-12-27T05:16Z"
    ],
    "Jordan Watkins": [
     "Active",
@@ -1647,6 +1647,11 @@
     "2026-12-31T21:41Z",
     "2026-12-27T22:17Z"
    ],
+   "Carson Wentz": [
+    "Active",
+    "2026-12-31T21:57Z",
+    "2026-12-31T19:06Z"
+   ],
    "D'Andre Swift": [
     "Active",
     "2026-12-31T20:40Z",
@@ -1656,11 +1661,6 @@
     "Active",
     "2026-12-31T20:50Z",
     "2026-12-28T02:33Z"
-   ],
-   "Jordan Mason": [
-    "Active",
-    "2026-12-31T21:53Z",
-    "2026-12-27T05:16Z"
    ],
    "Mike Gesicki": [
     "Active",
