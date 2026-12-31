@@ -17,10 +17,6 @@
     "Active",
     "2026-12-28T18:01Z"
    ],
-   "Alec Pierce": [
-    "Injured Reserve",
-    "2026-12-22T16:45Z"
-   ],
    "Alvin Kamara": [
     "Active",
     "2026-12-27T23:52Z"
@@ -1655,6 +1651,11 @@
    ]
   },
   "injuries_gone": {
+   "Alec Pierce": [
+    "Injured Reserve",
+    "2026-12-31T15:36Z",
+    "2026-12-22T16:45Z"
+   ],
    "Caleb Douglas": [
     "Active",
     "2026-12-31T03:38Z",
