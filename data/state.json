@@ -301,10 +301,6 @@
     "Active",
     "2026-12-28T00:27Z"
    ],
-   "Chris Manhertz": [
-    "Active",
-    "2026-12-26T21:13Z"
-   ],
    "Chris Olave": [
     "Active",
     "2026-12-28T00:28Z"
@@ -1712,6 +1708,11 @@
     "Active",
     "2026-12-31T02:25Z",
     "2026-12-28T05:09Z"
+   ],
+   "Chris Manhertz": [
+    "Active",
+    "2026-12-31T02:48Z",
+    "2026-12-26T21:13Z"
    ],
    "Dallas Goedert": [
     "Active",
