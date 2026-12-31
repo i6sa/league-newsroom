@@ -201,10 +201,6 @@
     "Active",
     "2026-12-28T02:51Z"
    ],
-   "Camden Brown": [
-    "Injured Reserve",
-    "2026-12-26T19:13Z"
-   ],
    "Cameron Dicker": [
     "Active",
     "2026-12-28T03:32Z"
@@ -1165,6 +1161,10 @@
     "Active",
     "2026-12-28T01:19Z"
    ],
+   "Michael Trigg": [
+    "Active",
+    "2026-12-31T23:17Z"
+   ],
    "Mike Evans": [
     "Questionable",
     "2026-12-31T21:19Z"
@@ -1647,6 +1647,11 @@
     "Active",
     "2026-12-31T23:35Z",
     "2026-12-28T01:20Z"
+   ],
+   "Camden Brown": [
+    "Injured Reserve",
+    "2026-12-31T23:36Z",
+    "2026-12-26T19:13Z"
    ],
    "Carson Wentz": [
     "Active",
