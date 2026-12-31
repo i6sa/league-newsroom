@@ -509,10 +509,6 @@
     "Active",
     "2026-12-29T01:58Z"
    ],
-   "Dylan Sampson": [
-    "Active",
-    "2026-12-28T02:18Z"
-   ],
    "Easton Stick": [
     "Active",
     "2026-12-28T18:45Z"
@@ -917,10 +913,6 @@
     "Active",
     "2026-12-25T21:36Z"
    ],
-   "Josh Johnson": [
-    "Active",
-    "2026-12-27T16:47Z"
-   ],
    "Josh Oliver": [
     "Injured Reserve",
     "2026-12-31T00:19Z"
@@ -944,10 +936,6 @@
    "Juwan Johnson": [
     "Active",
     "2026-12-27T23:41Z"
-   ],
-   "KC Concepcion": [
-    "Active",
-    "2026-12-28T00:00Z"
    ],
    "Ka'imi Fairbairn": [
     "Active",
@@ -1722,6 +1710,11 @@
     "2026-12-31T03:12Z",
     "2026-12-29T12:06Z"
    ],
+   "Dylan Sampson": [
+    "Active",
+    "2026-12-31T04:03Z",
+    "2026-12-28T02:18Z"
+   ],
    "Eli Stowers": [
     "Active",
     "2026-12-30T23:34Z",
@@ -1767,6 +1760,11 @@
     "2026-12-31T01:54Z",
     "2026-12-19T23:45Z"
    ],
+   "Josh Johnson": [
+    "Active",
+    "2026-12-31T04:03Z",
+    "2026-12-27T16:47Z"
+   ],
    "Justin Herbert": [
     "Active",
     "2026-12-31T02:32Z",
@@ -1776,6 +1774,11 @@
     "Active",
     "2026-12-30T23:25Z",
     "2026-12-27T04:21Z"
+   ],
+   "KC Concepcion": [
+    "Active",
+    "2026-12-31T04:03Z",
+    "2026-12-28T00:00Z"
    ],
    "Kameron Johnson": [
     "Injured Reserve",
