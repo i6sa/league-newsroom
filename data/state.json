@@ -95,7 +95,7 @@
    ],
    "Blake Whiteheart": [
     "Questionable",
-    "2027-01-01T18:51Z"
+    "2027-01-01T22:56Z"
    ],
    "Bo Nix": [
     "Active",
@@ -713,6 +713,10 @@
     "Active",
     "2026-12-28T17:13Z"
    ],
+   "Jalen Milroe": [
+    "Questionable",
+    "2027-01-01T23:02Z"
+   ],
    "Jalen Moreno-Cropper": [
     "Active",
     "2026-12-27T00:38Z"
@@ -1297,10 +1301,6 @@
     "Active",
     "2026-12-28T18:24Z"
    ],
-   "Sam Darnold": [
-    "Active",
-    "2026-12-26T06:10Z"
-   ],
    "Sam Ehlinger": [
     "Active",
     "2026-12-28T18:28Z"
@@ -1628,11 +1628,6 @@
     "2027-01-01T18:52Z",
     "2026-12-28T18:27Z"
    ],
-   "Jalen Milroe": [
-    "Questionable",
-    "2027-01-01T23:05Z",
-    "2027-01-01T23:02Z"
-   ],
    "Jordan Mason": [
     "Active",
     "2027-01-01T20:16Z",
@@ -1647,6 +1642,11 @@
     "Active",
     "2027-01-01T22:03Z",
     "2026-12-29T05:22Z"
+   ],
+   "Sam Darnold": [
+    "Active",
+    "2027-01-01T23:07Z",
+    "2026-12-26T06:10Z"
    ],
    "Sean Tucker": [
     "Active",
