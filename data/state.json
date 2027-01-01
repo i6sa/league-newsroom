@@ -93,6 +93,10 @@
     "Active",
     "2026-12-26T05:20Z"
    ],
+   "Blake Whiteheart": [
+    "Questionable",
+    "2027-01-01T18:51Z"
+   ],
    "Bo Nix": [
     "Active",
     "2026-12-26T03:13Z"
@@ -612,10 +616,6 @@
    "Isaac TeSlaa": [
     "Active",
     "2026-12-29T05:22Z"
-   ],
-   "Isaiah Bond": [
-    "Active",
-    "2026-12-28T18:27Z"
    ],
    "Isaiah Davis": [
     "Active",
@@ -1621,6 +1621,11 @@
     "Active",
     "2027-01-01T18:22Z",
     "2026-12-27T20:14Z"
+   ],
+   "Isaiah Bond": [
+    "Active",
+    "2027-01-01T18:52Z",
+    "2026-12-28T18:27Z"
    ]
   },
   "news": [
