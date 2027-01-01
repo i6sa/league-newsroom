@@ -213,6 +213,10 @@
     "Active",
     "2026-12-28T21:39Z"
    ],
+   "Carson Wentz": [
+    "Active",
+    "2027-01-01T21:26Z"
+   ],
    "Case Keenum": [
     "Active",
     "2026-12-28T18:24Z"
@@ -626,8 +630,8 @@
     "2026-12-30T22:42Z"
    ],
    "J.J. McCarthy": [
-    "Out",
-    "2026-12-29T20:42Z"
+    "Injured Reserve",
+    "2027-01-01T21:52Z"
    ],
    "J.K. Dobbins": [
     "Active",
@@ -1060,10 +1064,6 @@
    "Malachi Fields": [
     "Active",
     "2026-12-29T18:11Z"
-   ],
-   "Malik Nabers": [
-    "Active",
-    "2026-12-29T05:22Z"
    ],
    "Malik Willis": [
     "Injured Reserve",
@@ -1624,6 +1624,11 @@
     "Active",
     "2027-01-01T20:16Z",
     "2026-12-27T05:16Z"
+   ],
+   "Malik Nabers": [
+    "Active",
+    "2027-01-01T22:03Z",
+    "2026-12-29T05:22Z"
    ],
    "Sean Tucker": [
     "Active",
