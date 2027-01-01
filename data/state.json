@@ -410,8 +410,8 @@
     "2027-01-01T17:23Z"
    ],
    "DeeJay Dallas": [
-    "Questionable",
-    "2026-12-30T23:11Z"
+    "Active",
+    "2027-01-01T20:04Z"
    ],
    "Deebo Samuel Sr.": [
     "Questionable",
@@ -602,7 +602,7 @@
     "2026-12-28T00:53Z"
    ],
    "Ian Thomas": [
-    "Out",
+    "Questionable",
     "2026-12-31T22:40Z"
    ],
    "Irv Charles": [
@@ -844,10 +844,6 @@
    "Jordan Love": [
     "Active",
     "2026-12-25T21:32Z"
-   ],
-   "Jordan Mason": [
-    "Active",
-    "2026-12-27T05:16Z"
    ],
    "Jordan Watkins": [
     "Active",
@@ -1626,6 +1622,11 @@
     "Active",
     "2027-01-01T18:52Z",
     "2026-12-28T18:27Z"
+   ],
+   "Jordan Mason": [
+    "Active",
+    "2027-01-01T20:16Z",
+    "2026-12-27T05:16Z"
    ]
   },
   "news": [
