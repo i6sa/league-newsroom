@@ -545,10 +545,6 @@
     "Active",
     "2026-12-31T22:14Z"
    ],
-   "Garrett Nussmeier": [
-    "Active",
-    "2026-12-27T20:15Z"
-   ],
    "Garrett Wilson": [
     "Active",
     "2026-12-27T21:23Z"
@@ -1018,7 +1014,7 @@
     "2026-12-29T21:36Z"
    ],
    "Kyle Pitts Sr.": [
-    "Questionable",
+    "Active",
     "2026-12-31T21:04Z"
    ],
    "Kyle Williams": [
@@ -1611,15 +1607,15 @@
    ]
   },
   "injuries_gone": {
-   "Adam Randall": [
-    "Active",
-    "2027-01-01T06:24Z",
-    "2026-12-28T18:21Z"
-   ],
    "Chris Bell": [
     "Active",
     "2027-01-01T15:52Z",
     "2026-12-28T00:01Z"
+   ],
+   "Garrett Nussmeier": [
+    "Active",
+    "2027-01-01T18:24Z",
+    "2026-12-27T20:15Z"
    ],
    "Harrison Butker": [
     "Active",
