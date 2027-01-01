@@ -21,6 +21,10 @@
     "Active",
     "2026-12-31T22:35Z"
    ],
+   "Andrei Iosivas": [
+    "Active",
+    "2026-12-27T22:19Z"
+   ],
    "Andy Borregales": [
     "Active",
     "2026-12-28T04:21Z"
@@ -275,7 +279,7 @@
    ],
    "Christian McCaffrey": [
     "Out",
-    "2027-01-01T20:52Z"
+    "2027-01-01T22:06Z"
    ],
    "Christian Watson": [
     "Active",
@@ -536,10 +540,6 @@
    "Evan Hull": [
     "Active",
     "2026-12-28T18:19Z"
-   ],
-   "Evan McPherson": [
-    "Active",
-    "2027-01-01T22:06Z"
    ],
    "Feleipe Franks": [
     "Injured Reserve",
@@ -1247,7 +1247,7 @@
    ],
    "Rhamondre Stevenson": [
     "Questionable",
-    "2027-01-01T17:07Z"
+    "2027-01-01T22:04Z"
    ],
    "Rico Dowdle": [
     "Active",
@@ -1595,15 +1595,15 @@
    ]
   },
   "injuries_gone": {
-   "Andrei Iosivas": [
-    "Active",
-    "2027-01-01T22:14Z",
-    "2026-12-27T22:19Z"
-   ],
    "Chris Bell": [
     "Active",
     "2027-01-01T15:52Z",
     "2026-12-28T00:01Z"
+   ],
+   "Evan McPherson": [
+    "Active",
+    "2027-01-01T22:15Z",
+    "2027-01-01T22:06Z"
    ],
    "Garrett Nussmeier": [
     "Active",
