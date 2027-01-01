@@ -5,10 +5,6 @@
     "Active",
     "2026-12-26T06:25Z"
    ],
-   "Adam Randall": [
-    "Active",
-    "2026-12-28T18:21Z"
-   ],
    "Adam Trautman": [
     "Active",
     "2026-12-26T16:56Z"
@@ -673,6 +669,10 @@
     "Active",
     "2026-12-29T18:33Z"
    ],
+   "Jacoby Brissett": [
+    "Active",
+    "2027-01-01T06:08Z"
+   ],
    "Jahan Dotson": [
     "Active",
     "2026-12-27T22:30Z"
@@ -900,6 +900,10 @@
    "Joshua Palmer": [
     "Injured Reserve",
     "2026-12-30T19:12Z"
+   ],
+   "Justice Hill": [
+    "Active",
+    "2027-01-01T06:15Z"
    ],
    "Justin Fields": [
     "Active",
@@ -1615,6 +1619,11 @@
    ]
   },
   "injuries_gone": {
+   "Adam Randall": [
+    "Active",
+    "2027-01-01T06:24Z",
+    "2026-12-28T18:21Z"
+   ],
    "Andre Szmyt": [
     "Active",
     "2026-12-31T20:50Z",
@@ -1669,11 +1678,6 @@
     "Active",
     "2026-12-31T23:57Z",
     "2026-12-28T00:34Z"
-   ],
-   "Jacoby Brissett": [
-    "Active",
-    "2027-01-01T06:23Z",
-    "2027-01-01T06:08Z"
    ],
    "Jerry Jeudy": [
     "Active",
