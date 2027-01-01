@@ -437,10 +437,6 @@
     "Active",
     "2026-12-30T00:59Z"
    ],
-   "Derrick Henry": [
-    "Active",
-    "2027-01-01T05:48Z"
-   ],
    "Devaughn Vele": [
     "Active",
     "2026-12-29T01:04Z"
@@ -540,10 +536,6 @@
    "Evan Hull": [
     "Active",
     "2026-12-28T18:19Z"
-   ],
-   "Evan McPherson": [
-    "Active",
-    "2026-12-27T18:22Z"
    ],
    "Feleipe Franks": [
     "Injured Reserve",
@@ -656,6 +648,10 @@
    "J.K. Dobbins": [
     "Active",
     "2026-12-28T06:13Z"
+   ],
+   "Ja'Marr Chase": [
+    "Active",
+    "2027-01-01T05:39Z"
    ],
    "Jack Bech": [
     "Active",
@@ -1088,6 +1084,10 @@
    "MarShawn Lloyd": [
     "Active",
     "2026-12-26T16:00Z"
+   ],
+   "Mark Andrews": [
+    "Active",
+    "2026-12-28T02:08Z"
    ],
    "Marlin Klein": [
     "Questionable",
@@ -1651,6 +1651,16 @@
     "2026-12-31T20:40Z",
     "2026-12-25T22:10Z"
    ],
+   "Derrick Henry": [
+    "Active",
+    "2027-01-01T05:56Z",
+    "2027-01-01T05:48Z"
+   ],
+   "Evan McPherson": [
+    "Active",
+    "2027-01-01T05:56Z",
+    "2026-12-27T18:22Z"
+   ],
    "Isaiah Likely": [
     "Active",
     "2026-12-31T22:00Z",
@@ -1660,11 +1670,6 @@
     "Active",
     "2026-12-31T23:57Z",
     "2026-12-28T00:34Z"
-   ],
-   "Ja'Marr Chase": [
-    "Active",
-    "2027-01-01T05:51Z",
-    "2027-01-01T05:39Z"
    ],
    "Jerry Jeudy": [
     "Active",
@@ -1680,11 +1685,6 @@
     "Active",
     "2027-01-01T04:50Z",
     "2026-12-27T23:09Z"
-   ],
-   "Mark Andrews": [
-    "Active",
-    "2027-01-01T05:54Z",
-    "2026-12-28T02:08Z"
    ],
    "Zach Ertz": [
     "Active",
