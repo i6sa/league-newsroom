@@ -181,10 +181,6 @@
     "Active",
     "2026-12-27T17:57Z"
    ],
-   "Caleb Williams": [
-    "Active",
-    "2026-12-25T22:14Z"
-   ],
    "Calvin Ridley": [
     "Active",
     "2027-01-01T20:53Z"
@@ -1585,6 +1581,10 @@
     "Active",
     "2026-12-28T16:26Z"
    ],
+   "Zavier Scott": [
+    "Injured Reserve",
+    "2027-01-02T00:08Z"
+   ],
    "Zavion Thomas": [
     "Active",
     "2026-12-29T02:13Z"
@@ -1595,6 +1595,11 @@
    ]
   },
   "injuries_gone": {
+   "Caleb Williams": [
+    "Active",
+    "2027-01-02T00:21Z",
+    "2026-12-25T22:14Z"
+   ],
    "Chris Bell": [
     "Active",
     "2027-01-01T15:52Z",
