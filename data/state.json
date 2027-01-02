@@ -605,10 +605,6 @@
     "Out",
     "2027-01-02T02:08Z"
    ],
-   "Isaac TeSlaa": [
-    "Active",
-    "2026-12-29T05:22Z"
-   ],
    "Isaiah Davis": [
     "Active",
     "2026-12-30T01:45Z"
@@ -732,10 +728,6 @@
    "James Cook III": [
     "Active",
     "2026-12-26T02:23Z"
-   ],
-   "Jared Goff": [
-    "Active",
-    "2026-12-29T05:13Z"
    ],
    "Jason Myers": [
     "Active",
@@ -1632,6 +1624,11 @@
     "2027-01-01T21:55Z",
     "2026-12-28T00:53Z"
    ],
+   "Isaac TeSlaa": [
+    "Active",
+    "2027-01-02T03:08Z",
+    "2026-12-29T05:22Z"
+   ],
    "Isaiah Bond": [
     "Active",
     "2027-01-01T18:52Z",
@@ -1641,6 +1638,11 @@
     "Active",
     "2027-01-02T02:53Z",
     "2026-12-29T05:08Z"
+   ],
+   "Jared Goff": [
+    "Active",
+    "2027-01-02T03:08Z",
+    "2026-12-29T05:13Z"
    ],
    "Jordan Mason": [
     "Active",
