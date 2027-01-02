@@ -137,6 +137,10 @@
     "Active",
     "2026-12-28T06:14Z"
    ],
+   "Brian Robinson Jr.": [
+    "Active",
+    "2027-01-02T15:13Z"
+   ],
    "Brian Thomas Jr.": [
     "Out",
     "2026-12-31T21:37Z"
@@ -652,10 +656,6 @@
    "Jacoby Brissett": [
     "Active",
     "2027-01-01T06:08Z"
-   ],
-   "Jahan Dotson": [
-    "Active",
-    "2026-12-27T22:30Z"
    ],
    "Jahdae Walker": [
     "Active",
@@ -1578,7 +1578,13 @@
     "2027-01-01T05:55Z"
    ]
   },
-  "injuries_gone": {},
+  "injuries_gone": {
+   "Jahan Dotson": [
+    "Active",
+    "2027-01-02T15:27Z",
+    "2026-12-27T22:30Z"
+   ]
+  },
   "news": [
    "50775063",
    "50775182",
