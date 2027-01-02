@@ -1,6 +1,10 @@
 {
  "wire": {
   "injuries": {
+   "AJ Barner": [
+    "Active",
+    "2026-12-26T06:25Z"
+   ],
    "Adam Trautman": [
     "Active",
     "2026-12-26T16:56Z"
@@ -1575,11 +1579,6 @@
    ]
   },
   "injuries_gone": {
-   "AJ Barner": [
-    "Active",
-    "2027-01-02T03:37Z",
-    "2026-12-26T06:25Z"
-   ],
    "Bhayshul Tuten": [
     "Active",
     "2027-01-02T01:09Z",
@@ -1589,11 +1588,6 @@
     "Active",
     "2027-01-02T00:21Z",
     "2026-12-25T22:14Z"
-   ],
-   "Chris Bell": [
-    "Active",
-    "2027-01-01T15:52Z",
-    "2026-12-28T00:01Z"
    ],
    "Colbie Young": [
     "Active",
