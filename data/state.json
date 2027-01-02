@@ -57,6 +57,10 @@
     "Active",
     "2026-12-28T18:20Z"
    ],
+   "Austin Trammell": [
+    "Active",
+    "2027-01-02T01:01Z"
+   ],
    "Baker Mayfield": [
     "Active",
     "2026-12-27T22:06Z"
@@ -80,10 +84,6 @@
    "Ben Yurosek": [
     "Active",
     "2026-12-29T03:25Z"
-   ],
-   "Bhayshul Tuten": [
-    "Active",
-    "2026-12-28T05:28Z"
    ],
    "Bijan Robinson": [
     "Active",
@@ -1595,6 +1595,11 @@
    ]
   },
   "injuries_gone": {
+   "Bhayshul Tuten": [
+    "Active",
+    "2027-01-02T01:07Z",
+    "2026-12-28T05:28Z"
+   ],
    "Caleb Williams": [
     "Active",
     "2027-01-02T00:21Z",
